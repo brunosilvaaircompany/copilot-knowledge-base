@@ -1,5 +1,11 @@
 # About GitHub Copilot Fusion
 
+
+> [!NOTE]
+> Through December 31, 2026, users on paid Copilot plans receive a 30% discount on model costs when using Copilot Fusion.
+
+
+
 ## Overview
 
 Copilot Fusion is an intelligent runtime model router and orchestrator. It chooses models and execution patterns for your task, then returns a single response. For example, it can choose one model to draft a solution and a separate model for review.
@@ -117,7 +123,7 @@ If none of the models Copilot Fusion uses are available to you, Copilot Fusion d
 
 
 > [!NOTE]
-> Through November 30, 2026, users on paid Copilot plans receive a 30% discount on model costs when using Copilot Fusion.
+> Through December 31, 2026, users on paid Copilot plans receive a 30% discount on model costs when using Copilot Fusion.
 
 
 

@@ -7,7 +7,7 @@ GitHub Actions is enabled for your enterprise by default. To get started using G
 Before you get started, you should make a plan for how you'll introduce GitHub Actions to your enterprise. For more information, see [Introducing GitHub Actions To Your Enterprise](https://docs.github.com/en/admin/managing-github-actions-for-your-enterprise/getting-started-with-github-actions-for-your-enterprise/introducing-github-actions-to-your-enterprise).
 
 
-If you're migrating your enterprise to GitHub Actions from another provider, there are additional considerations. For more information, see [Migrating Your Enterprise To GitHub Actions](https://docs.github.com/en/admin/managing-github-actions-for-your-enterprise/getting-started-with-github-actions-for-your-enterprise/migrating-your-enterprise-to-github-actions).
+If you're migrating your enterprise to GitHub Actions from another provider, there are additional considerations. For more information, see [Migrate An Enterprise](https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/migrate-an-enterprise).
 
 
 ## Managing policies for GitHub Actions

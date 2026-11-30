@@ -63,8 +63,8 @@ Hooks allow you to extend and customize the behavior of GitHub Copilot agents by
 
      For a full reference on the input JSON from agent sessions along with sample scripts, see [Hooks Reference](https://docs.github.com/en/copilot/reference/hooks-reference).
 
-1. Commit the file to the repository and merge it into the default branch. Your hooks will now run during agent sessions.
 
+1. Commit the file to the repository and merge it into the default branch. Your hooks will now run during agent sessions.
 
 ## Troubleshooting
 
@@ -92,6 +92,9 @@ You can debug hooks using the following methods:
   ```
 
 * **Test hooks locally** by piping test input into your hook to validate its behavior:
+
+  > [!WARNING]
+  > Hook input can include sensitive data (for example, prompts, tool arguments, or credentials). Use sanitized test payloads, avoid real secrets, and remove or redact any temporary full-input logging after debugging.
 
   ```shell copy
   # Create test input

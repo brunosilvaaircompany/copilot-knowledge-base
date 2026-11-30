@@ -32,7 +32,7 @@ For more information, see [Exclude Content From Copilot](https://docs.github.com
 
 Content exclusion can be configured at the repository, organization, and enterprise level. The scope of the exclusion is determined by the level at which the rule is set:
 
-* **Repository administrators** can exclude content for their own repositories. This affects any Copilot users in the enterprise working within those specific repositories.
+* **Repository administrators** can exclude content for any organization-owned repositories that they administer. This affects any Copilot users working within those specific repositories.
 * **Organization owners** can exclude content for users assigned a Copilot seat through their organization.
 
 

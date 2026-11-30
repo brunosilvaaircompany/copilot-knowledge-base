@@ -360,10 +360,11 @@ on:
 
 
 > [!NOTE]
-> Issue statuses are in preview and only available to accounts enrolled in the preview. Webhook payloads and the `status_changed` activity type are subject to change.
+> Issue statuses are in public preview and subject to change.
+ Webhook payloads and the `status_changed` activity type might also change.
 
 
-You can also run a workflow when the status of an issue changes. A workflow that uses the `status_changed` activity type runs whenever an issue's status changes, including when an issue is created, closed, or reopened. In the workflow, the following properties of the `github.event` context describe the change.
+You can also run a workflow when the status of an issue changes. A workflow that uses the `status_changed` activity type runs whenever an issue's status changes. This includes status changes caused by creating, closing, reopening, or assigning an issue, or by changes to a linked pull request. In the workflow, the following properties of the `github.event` context describe the change.
 
 * `github.event.status` contains the status the issue changed to.
 * `github.event.changes.status.from` contains the previous status, or `null` if the issue didn't have one.
@@ -372,10 +373,7 @@ You can also run a workflow when the status of an issue changes. A workflow that
 For more information, see [Issue Status Webhooks And Workflows](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/issue-status-webhooks-and-workflows).
 
 > [!IMPORTANT]
-> Workflows that use the `issues` event without `types` also run for `status_changed`. These workflows run whenever someone changes the status of an issue, and run an extra time when an issue is created, closed, or reopened, because GitHub sends `status_changed` as well as `opened`, `closed`, or `reopened`. To avoid unexpected runs, list the activity types that your workflow needs.
-
-
-During the preview, editors that validate workflow files, such as the workflow editor on GitHub, may report `status_changed` as an invalid activity type. You can ignore this error.
+> Workflows that use the `issues` event without `types` also run for `status_changed`. These workflows run whenever the status of an issue changes, including automatic changes. They also run an extra time when an issue is created, closed, or reopened, and when assigning an issue changes its status, because GitHub sends `status_changed` as well as `opened`, `closed`, `reopened`, or `assigned`. To avoid unexpected runs, list the activity types that your workflow needs.
 
 
 To match one status, use its ID. You can find the ID of a status in the `status` object of a `status_changed` payload. For example, if the ID of the In review status is `8`, the following workflow runs when an issue moves to In review.

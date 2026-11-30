@@ -12,6 +12,12 @@ You may also be able to assign Copilot to an issue, see [Start Copilot Sessions]
 
 Both issues and pull requests support up to 10 assignees.
 
+
+
+Assigning someone to an issue can also change its status, for example from Backlog to Todo. For more information, see [About Issue Statuses](https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issue-statuses#automatic-status-changes).
+
+
+
 ## Assigning an individual issue or pull request
 
 1. On GitHub, navigate to the main page of the repository.

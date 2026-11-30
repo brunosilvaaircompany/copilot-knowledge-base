@@ -141,7 +141,7 @@ For more information, see [Schedule Prompts](https://docs.github.com/en/copilot/
 You can use the `--resume` command-line option or the `/resume` slash command to select and resume an interactive CLI session, allowing you to pick up right where you left off, with the saved context. You can kick off a Copilot cloud agent session on GitHub, and then use GitHub Copilot CLI to bring that session to your local environment.
 
 > [!TIP]
-> To quickly resume the most recently closed local session, enter this in your terminal:
+> To quickly resume your most recent local session, preferring one from the current repository or directory, enter this in your terminal:
 >
 > ```shell
 > copilot --continue

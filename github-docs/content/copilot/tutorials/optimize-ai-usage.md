@@ -42,7 +42,7 @@ Copilot Fusion keeps your main conversation on the same model whenever possible,
 
 
 > [!NOTE]
-> Through November 30, 2026, users on paid Copilot plans receive a 30% discount on model costs when using Copilot Fusion.
+> Through December 31, 2026, users on paid Copilot plans receive a 30% discount on model costs when using Copilot Fusion.
 
 
 

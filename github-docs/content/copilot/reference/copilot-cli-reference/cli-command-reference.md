@@ -416,14 +416,14 @@ This restore behavior is temporarily opt-in while its startup dialog is reworked
 
 ## Session picker shortcuts
 
-When the session picker is open (opened via `/resume` or `--continue`):
+When the session picker is open (opened via `/resume` or `--resume`):
 
 | Shortcut | Purpose |
 |----------|---------|
 | <kbd>↑</kbd>/<kbd>↓</kbd> | Move selection up or down. |
 | <kbd>Enter</kbd> | Open the selected session. |
-| `s` | Cycle the sort order: relevance → created → name → last used. |
-| <kbd>Tab</kbd> | Switch between the local and remote tabs. |
+| `s` | Cycle the sort order: relevance → last used → created → name. |
+| <kbd>←</kbd>/<kbd>→</kbd> | Change which sessions are listed, for example **All**, **Local**, or **Remote**. |
 | `x` | Delete the selected session. |
 | <kbd>Esc</kbd> | Close the picker. |
 
@@ -700,7 +700,7 @@ Use `/collect-debug-logs [file|gist|share] [PATH]` to gather debug logs for trou
 | `--connect[=SESSION-ID]`           | Connect directly to a remote session (optionally specify a session ID or task ID). Conflicts with `--resume` and `--continue`. |
 | `--context TIER`.                  | Set the context window tier for tiered-pricing models (overrides the persisted setting and is honored in fresh interactive sessions). Choices: "default", "long_context". |
 | `--config-dir=DIRECTORY`           | This option for setting the configuration directory is deprecated. Use the `COPILOT_HOME` environment variable instead. | 
-| `--continue`                       | Resume the most recent session in the current working directory, falling back to the globally most recent session. Conflicts with `--resume`. |
+| `--continue`                       | Resume the most recent session for the current repository and branch, falling back to the current repository, then the current working directory, then the globally most recent session. Conflicts with `--resume`. |
 | `--deny-tool=TOOL ...`             | Tools the CLI does not have permission to use. Will not prompt for permission. For multiple tools, use a quoted, comma-separated list. |
 | `--deny-url=URL ...`               | Deny access to specific URLs or domains, takes precedence over `--allow-url`. For multiple URLs, use a quoted, comma-separated list. |
 | `--disable-builtin-mcps`           | Disable the built-in server set for this run. This does not disable every plugin-provided server. See [Built-in MCP servers](#built-in-mcp-servers) for the affected servers and how to disable computer use. |
@@ -1288,7 +1288,9 @@ MCP servers from different sources are merged in priority order (highest first).
 > [!NOTE]
 > Workspace MCP servers (`.mcp.json` and `.github/mcp.json`) are loaded in both interactive and SDK server-mode sessions, provided the working directory is trusted. For more information about folder trust, see [Allowing Tools](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/allowing-tools).
 
-If a workspace configuration file contains an invalid server entry, the CLI skips only that entry and keeps loading its valid siblings, printing `Warning: workspace MCP config "<path>": <message>` for each skipped entry. A malformed or unreadable file (invalid JSON or an invalid top-level structure) is still skipped entirely.
+Workspace `.mcp.json` and `.github/mcp.json` files support comments and trailing commas.
+
+If a workspace configuration file contains an invalid server entry, the CLI skips only that entry and keeps loading its valid siblings, printing `Warning: workspace MCP config "<path>": <message>` for each skipped entry. The CLI ignores the current contents of a file it cannot read or that has invalid syntax or an invalid top-level structure.
 
 ### Enterprise MCP allowlist
 
@@ -1416,25 +1418,23 @@ Commands are an alternative to skills stored as individual `.md` files in `.clau
 > GitHub Copilot CLI extensions are currently an experimental feature and are subject to change.
 
 
-In an interactive session, `/extensions mode` controls whether extensions run and whether Copilot can manage them.
+Extensions have an **Enabled** or **Disabled** control. Enabling extensions loads them and lets Copilot manage them, subject to activation, trust, and permission requirements.
+
+Each extension requires approval before it launches because extensions run arbitrary code. The permission prompt includes a disclosure and approval scope choices, such as session or location. Denying the launch prevents the extension from running, and the CLI does not use another copy of the extension as a fallback.
 
 | Mode | Extensions run | Agent can manage extensions |
 | --- | --- | --- |
-| **Load & Augment** (default) | Yes | Yes |
-| **Load Only** | Yes | No |
+| **Enabled** | Yes | Yes |
 | **Disabled** | No | No |
 
-In **Load & Augment** mode, the agent has tools to list discovered extensions, inspect their status and logs, scaffold a starter extension, and reload extensions after code changes. This lets the agent create and load extension code as part of your request.
+When extensions are enabled, the agent has tools to list discovered extensions, inspect their status and logs, scaffold a starter extension, and reload extensions after code changes. This lets the agent create and load extension code as part of your request.
 
-Choose **Load Only** to run an existing set of trusted extensions without giving the agent extension-management tools. The agent can still call tools supplied by running extensions.
-
-Mode changes take effect immediately in the current session:
+Changes take effect immediately in the current session:
 
 * Switching to **Disabled** stops running extension processes and removes their tools.
-* Switching from **Disabled** to either loading mode starts extensions.
-* Switching between **Load Only** and **Load & Augment** changes access to extension-management tools without stopping the extensions.
+* Switching to **Enabled** starts extensions, subject to activation, trust, and permission requirements.
 
-Disabling extensions persists for future sessions until you choose a loading mode. Other sessions that are already running are not affected.
+Disabling extensions persists for future sessions until you enable them again. Other sessions that are already running are not affected. For the setting and migration behavior, see [CLI Config Dir Reference](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-config-dir-reference#extensions).
 
 To inspect extensions and their status, use `/extensions manage`. For discovery locations and implementation examples, see [Create An Extension](https://docs.github.com/en/copilot/tutorials/create-an-extension).
 

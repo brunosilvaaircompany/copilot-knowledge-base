@@ -8,6 +8,7 @@ Session data helps you understand and return to work performed with Copilot. You
 
 * **Query your session history**: Ask natural-language questions about work from your previous sessions.
 * **Resume sessions**: Pick up where you left off in any previous session.
+* **Fork or rewind** a session: Make a copy of a session to try a different approach, or return a session to an earlier point in the conversation.
 * **Review or share** a session.
 * **Generate insights** such as standup reports, workflow tips, and cost analysis.
 
@@ -35,7 +36,9 @@ Cloud sessions using sandbox run in an isolated environment hosted by GitHub. Wh
 
 By default, locally-run sessions created with Copilot CLI or the GitHub Copilot app are synced to your GitHub account.
 
-You can control syncing for Copilot CLI and the GitHub Copilot app.  See `remoteExport` in [CLI Config Dir Reference](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-config-dir-reference).
+For Copilot CLI, syncing uploads the session's conversation history to your account. It does not allow anyone to control the session remotely. Turning syncing off does not delete a copy of a session that has already been uploaded.
+
+You can control syncing for Copilot CLI and the GitHub Copilot app.  See `remoteExport` in [CLI Config Dir Reference](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-config-dir-reference). In Copilot CLI, you can also turn syncing on or off for a single run. See [Chronicle](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/chronicle#controlling-session-syncing).
 
 ### Policy governing session syncing
 
@@ -44,6 +47,8 @@ For Copilot Enterprise and Copilot Business users, the applicable "**Store local
 ## Privacy and sharing
 
 Local sessions are unshared by default. You can share an individual local session with people who have access to the repository. Recipients have view-only access, and shared sessions are not included in queries of the recipient's own session history. See [Sharing a session](/copilot/how-tos/copilot-cli/use-copilot-cli/chronicle#sharing-a-session).
+
+In Copilot CLI, you can also share a session as a secret gist. Anyone with the link to a secret gist can read it.
 
 Synced session data is tied to your personal account and is accessible only to you by default. Administrators can control whether syncing is available, but enabling syncing does not give them access to your session data.
 
@@ -96,17 +101,21 @@ For information about the session data controls available for Copilot in an IDE,
 
 ## Session management for Copilot CLI
 
-For Copilot CLI specifically, you can manage locally stored session data using slash commands or by manually interacting with the session store located at `~/.copilot/session-state/`.
+For Copilot CLI specifically, you can manage locally stored session data using slash commands or by manually interacting with the session files located at `~/.copilot/session-state/`. Each session has its own directory there, containing the session's conversation history and related files, such as checkpoints. The session store is a separate file, `~/.copilot/session-store.db`.
 
 ### Deleting session data
 
-You can delete local session data from your machine and from your synced session history on GitHub.com. Deleting a session removes it from your local session list, your session-history index, and your synced session list.
+You can delete local session data from your machine and from your synced session history on GitHub.com.
 
-Use the `/session` commands to delete CLI sessions or delete session data manually from `~/.copilot/session-state/`. See [Deleting sessions](/copilot/how-tos/copilot-cli/use-copilot-cli/chronicle#deleting-sessions).
+Deleting a session with the `/session` slash commands removes it from your local session list and from the session store. For a synced session, `/session delete` also asks whether you want to delete the synced copy.
+
+Deleting session directories manually from `~/.copilot/session-state/` does not remove the sessions from the session store, so they can still appear in session-history queries and `/chronicle` results.
+
+See [Chronicle](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/chronicle#deleting-sessions).
 
 ### Re-indexing the session store
 
-If local session files are moved, restored from a backup, or no longer represented in the session store, `/chronicle reindex` rebuilds the session store from the files under `~/.copilot/session-state/`. See [Reindexing the session store](/copilot/how-tos/copilot-cli/use-copilot-cli/chronicle#reindexing-the-session-store).
+If local session files are moved, restored from a backup, or no longer represented in the session store, `/chronicle reindex` rebuilds the session store from the files under `~/.copilot/session-state/`. Reindexing does not remove sessions whose directories were deleted manually. See [Chronicle](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/chronicle#reindexing-the-session-store).
 
 ## Further reading
 

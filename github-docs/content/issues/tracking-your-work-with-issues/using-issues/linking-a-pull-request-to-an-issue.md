@@ -6,6 +6,12 @@ You can link up to 10 issues to a pull request and up to 10 pull requests to an 
 
 When you link a pull request to the issue the pull request addresses, collaborators can see that someone is working on the issue.
 
+
+
+Linking a pull request can also move the issue's status to In progress or In review. For more information, see [About Issue Statuses](https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issue-statuses#automatic-status-changes).
+
+
+
 When you merge a linked pull request into the **default branch** of a repository, its linked issue is automatically closed. For more information about the default branch, see [Changing The Default Branch](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/changing-the-default-branch).
 
 > [!NOTE]

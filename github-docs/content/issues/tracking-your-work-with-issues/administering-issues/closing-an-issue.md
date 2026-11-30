@@ -3,6 +3,12 @@
 > [!NOTE]
 > You can also close issues automatically with keywords in pull requests and commit messages. For more information, see [Linking A Pull Request To An Issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword).
 
+
+
+Closing an issue also sets its status to Done, Not planned, or Duplicate, depending on the reason you choose. You can also close an issue by choosing one of these statuses. For more information, see [About Issue Statuses](https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issue-statuses).
+
+
+
 1. On GitHub, navigate to the main page of the repository.
 
 1. Under your repository name, click **{% octicon "issue-opened" aria-hidden="true" aria-label="issue-opened" %} Issues**.

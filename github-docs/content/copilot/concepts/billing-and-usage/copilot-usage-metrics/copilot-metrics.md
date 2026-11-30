@@ -50,3 +50,5 @@ Usage metrics measure activity, not license assignments. Use the Copilot user ma
 ## Analyze your metrics in more detail
 
 When you need to explain or validate your findings, use the reference articles to check metric coverage and adoption phase definitions, reconcile dashboard and API reports, and interpret industry comparisons. See [Copilot Usage Metrics](https://docs.github.com/en/copilot/reference/copilot-usage-metrics).
+
+For guidance on presenting your findings and recommendations to leadership, see [Communicate Copilot Impact](https://docs.github.com/en/copilot/tutorials/roll-out-at-scale/communicate-copilot-impact).

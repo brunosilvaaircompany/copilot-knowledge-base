@@ -52,7 +52,7 @@ One assignment creates one agent session and one pull request for the selected a
 
 Copilot validates fixes on a best-effort basis. If it can't validate a fix, or thinks the alert might be a false positive, it says so in the pull request.
 
-You can also assign an alert with the REST API. Set the alert's assignee to `copilot-swe-agent[bot]`. See [Code Scanning](https://docs.github.com/en/rest/code-scanning/code-scanning#update-a-code-scanning-alert).
+You can also assign an alert with the REST API. Set the alert's assignee to `github-agentic-autofix[bot]`. See [Code Scanning](https://docs.github.com/en/rest/code-scanning/code-scanning#update-a-code-scanning-alert).
 
 
 

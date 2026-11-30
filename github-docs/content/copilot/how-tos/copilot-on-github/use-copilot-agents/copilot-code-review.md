@@ -19,7 +19,7 @@ By default, Copilot leaves a "Comment" review, not an "Approve" review or a "Req
 
 Copilot's review comments work like comments from human reviewers. Add reactions, reply, resolve, or hide them. Any replies you add are visible to other people but not to Copilot.
 
-You can also use the GitHub REST API to request reviews from Copilot and to identify reviews and comments from Copilot code review. For more information, see [Copilot Code Review](https://docs.github.com/en/rest/pulls/copilot-code-review#request-a-copilot-code-review-for-a-pull-request), [Reviews](https://docs.github.com/en/rest/pulls/reviews), and [Comments](https://docs.github.com/en/rest/pulls/comments).
+You can also use the GitHub REST API to request reviews from Copilot and to identify reviews and comments from Copilot code review. The API includes the review effort level of each review, the agent skills, MCP servers, and custom instructions that informed each comment, and the severity level of each comment when one is available. For more information, see [Copilot Code Review](https://docs.github.com/en/rest/pulls/copilot-code-review#request-a-copilot-code-review-for-a-pull-request), [Reviews](https://docs.github.com/en/rest/pulls/reviews), and [Comments](https://docs.github.com/en/rest/pulls/comments).
 
 ## Work with suggested changes
 
