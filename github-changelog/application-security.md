@@ -1,7 +1,17 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-11-29 16:07 UTC  
+> Atualizado em: 2026-11-30 20:05 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
+
+---
+
+## [GitHub Code Quality enablement and disablement fixes](https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes)
+
+**Data:** 2026-11-30  **Categorias:** `Improvement`, `application security`, `enterprise management tools`
+
+We&#8217;ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring charges after you turned&#8230;
+
+The post [GitHub Code Quality enablement and disablement fixes](https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes) appeared first on [The GitHub Blog](https://github.blog).
 
 ---
 

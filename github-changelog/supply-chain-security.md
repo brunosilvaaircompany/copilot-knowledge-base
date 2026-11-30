@@ -1,16 +1,16 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-11-17 16:48 UTC  
+> Atualizado em: 2026-11-30 20:05 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [Dependabot alert dismissal requests now last one year](https://github.blog/changelog/2026-11-16-dependabot-alert-dismissal-requests-now-last-one-year)
+## [npm batch approval releases for staged packages](https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages)
 
-**Data:** 2026-11-17  **Categorias:** `Improvement`, `supply chain security`
+**Data:** 2026-11-30  **Categorias:** `Release`, `supply chain security`
 
-If you use delegated alert dismissal for Dependabot, dismissal requests now stay open for one year instead of one week. Reviewers have more time to respond before a request expires&#8230;
+npm&#8217;s Staged Publishing Plans let package maintainers bundle multiple staged versions&#8212;up to one version per package&#8212;into a single grouped batch and release them together under one two-factor authentication (2FA) approval.&#8230;
 
-The post [Dependabot alert dismissal requests now last one year](https://github.blog/changelog/2026-11-16-dependabot-alert-dismissal-requests-now-last-one-year) appeared first on [The GitHub Blog](https://github.blog).
+The post [npm batch approval releases for staged packages](https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages) appeared first on [The GitHub Blog](https://github.blog).
 
 ---
