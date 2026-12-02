@@ -1,16 +1,16 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-10-23 12:31 UTC  
+> Atualizado em: 2026-12-02 04:13 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [Bulk migrate branch protections to rulesets for a repository](https://github.blog/changelog/2026-10-20-bulk-migrate-branch-protections-to-rulesets-for-a-repository)
+## [Upcoming GitHub platform limits protect the customer experience](https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/)
 
-**Data:** 2026-10-20  **Categorias:** `Improvement`, `platform governance`
+**Data:** 2026-12-01  **Categorias:** `Release`, `Platform Governance`, `Enterprise Management Tools`
 
-You can now convert all branch protection rules of a repository to rulesets in a single action. This is an extension of the ability to convert a single branch protection&#8230;
+Starting January 5, 2027, GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and perf…
 
-The post [Bulk migrate branch protections to rulesets for a repository](https://github.blog/changelog/2026-10-20-bulk-migrate-branch-protections-to-rulesets-for-a-repository) appeared first on [The GitHub Blog](https://github.blog).
+The post [Upcoming GitHub platform limits protect the customer experience](https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---

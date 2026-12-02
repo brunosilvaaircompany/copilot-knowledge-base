@@ -1,16 +1,16 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-11-30 20:05 UTC  
+> Atualizado em: 2026-12-02 04:13 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [Security advisory permissions are now generally available](https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available)
+## [Targeted organization model rules are closing down](https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/)
 
-**Data:** 2026-11-20  **Categorias:** `Improvement`, `enterprise management tools`, `supply chain security`
+**Data:** 2026-12-01  **Categorias:** `Retired`, `Enterprise Management Tools`, `Copilot`
 
-Organization owners can now let people work on repository security advisories, including private vulnerability reports, through custom repository roles. You no longer have to make them repository administrators or give&#8230;
+We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12…
 
-The post [Security advisory permissions are now generally available](https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available) appeared first on [The GitHub Blog](https://github.blog).
+The post [Targeted organization model rules are closing down](https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---

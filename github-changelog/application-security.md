@@ -1,36 +1,26 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-11-30 20:05 UTC  
+> Atualizado em: 2026-12-02 04:13 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [GitHub Code Quality enablement and disablement fixes](https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes)
+## [Deprecating redirect URI fragments for OAuth and GitHub Apps](https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/)
 
-**Data:** 2026-11-30  **Categorias:** `Improvement`, `application security`, `enterprise management tools`
+**Data:** 2026-11-30  **Categorias:** `Retired`, `Application Security`
 
-We&#8217;ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring charges after you turned&#8230;
+Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di…
 
-The post [GitHub Code Quality enablement and disablement fixes](https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes) appeared first on [The GitHub Blog](https://github.blog).
-
----
-
-## [Secret scanning reduces false positives for Slack](https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack)
-
-**Data:** 2026-11-23  **Categorias:** `Improvement`, `application security`
-
-Secret scanning now reduces false-positive detections for Slack secrets. False positives reduced The following detector improvements reduce false-positive matches for supported secrets. Provider Secret type Improvement Slack slack_incoming_webhook_url Exclude URLs&#8230;
-
-The post [Secret scanning reduces false positives for Slack](https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack) appeared first on [The GitHub Blog](https://github.blog).
+The post [Deprecating redirect URI fragments for OAuth and GitHub Apps](https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
 
-## [Code coverage uploads now flag invalid report formats](https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats)
+## [GitHub Code Quality enablement and disablement fixes](https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/)
 
-**Data:** 2026-11-23  **Categorias:** `Improvement`, `application security`
+**Data:** 2026-11-30  **Categorias:** `Improvement`, `Application Security`, `Enterprise Management Tools`
 
-The GitHub Code Quality upload-code-coverage action now checks that your coverage report is in Cobertura XML format. If it isn&#8217;t in a supported format, the upload step fails and the&#8230;
+We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring cha…
 
-The post [Code coverage uploads now flag invalid report formats](https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats) appeared first on [The GitHub Blog](https://github.blog).
+The post [GitHub Code Quality enablement and disablement fixes](https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
