@@ -82,6 +82,7 @@ These commands work in {% data variables.product.prodname_copilot_short %} harne
 |---|---|
 | `/plan <task>` | Research the task and propose a plan before implementation. |
 | `/compact` | [Summarize earlier conversation context](../run/sessions/manage-sessions.md#compact-conversation-context). |
+| `/clear` | [Archive the current chat and start a new one](../run/sessions/manage-sessions.md#start-a-new-or-related-conversation) in the {% data variables.copilot.chat_view %}. Archived history stays available. |
 | `/fork` | [Copy the conversation with its history](../run/sessions/manage-sessions.md#fork-a-chat-session) to explore another approach. Forking doesn't isolate file changes. |
 | `/automate` | [Create a recurring automation from a completed task or a new idea](../run/automations.md#create-an-automation-from-chat) in the {% data variables.copilot.agents_window %}. |
 | `/<skill-name>` | [Run an installed skill](../../agent-customization/agent-skills.md#use-skills-as-slash-commands) by name. |
@@ -104,7 +105,7 @@ Run the relevant tests and summarize the change and results.
 | Balance quality, speed, and cost | Use the [model picker](../../agent-customization/language-models.md#change-the-model-for-chat) to select an available option. Follow the [model selection guide](../guides/choose-a-model.md) to choose between Fusion, Auto, and individual models. Changing the model doesn't change the harness. |
 | Compare models on the same task | For a new session in the {% data variables.copilot.agents_window %}, open the model picker and select [**Compare Models**](../run/compare-models.md#configure-a-comparison). Run the same prompt across multiple models and review their results side by side. Multiple attempts add model usage. |
 | Use another agent provider | Open **Session Target** and [choose a harness](../run/agent-harnesses.md#compare-agent-harnesses). Check its account and tool requirements. |
-| Use my own model credentials | Follow [BYOK setup](../../agent-customization/language-models.md#bring-your-own-language-model-key) for {% data variables.product.prodname_copilot_short %} sessions. `feature(agent-host-byok-models)` Inline suggestions and semantic search still require the {% data variables.product.prodname_copilot %} service. |
+| Use my own model credentials | Follow [BYOK setup](../../agent-customization/model-providers.md#bring-your-own-language-model-key) for {% data variables.product.prodname_copilot_short %} sessions. `feature(agent-host-byok-models)` Inline suggestions and semantic search still require the {% data variables.product.prodname_copilot %} service. |
 | Reuse knowledge across conversations | Ask the agent to remember a durable convention with [{% data variables.copilot.copilot_memory %}](../run/memory.md#copilot-memory). [Review and delete cloud memories](../run/memory.md#review-and-delete-cloud-memories) on {% data variables.product.prodname_github %}. |
 
 Agents can search your workspace and choose tools automatically. See [workspace context](workspace-context.md) for what they can find, and [AI credit usage guidance](../guides/optimize-usage.md) to manage conversation cost.

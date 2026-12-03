@@ -6,6 +6,8 @@ In this guide, you choose two changes in your own repository, run them in separa
 
 ## Prerequisites
 
+**Project:** Your Git repository with tests. **Harness:** {% data variables.product.prodname_copilot_short %}. **Interface:** {% data variables.copilot.agents_window %} or {% data variables.copilot.chat_view %} (Insiders with editor worktrees).
+
 To follow this guide, you need:
 
 * {% data variables.product.prodname_vscode %} with [AI features set up](https://code.visualstudio.com/docs/setup/copilot).
@@ -138,7 +140,7 @@ Use the sessions list to track each task's status. Select a session to inspect i
 * In the {% data variables.copilot.agents_window %}, use the **Changes** view.
 * In the {% data variables.copilot.chat_view %}, opening the task's chat switches the editor to its worktree. Check **Folder Location** and use Source Control to inspect its changes.
 
-Confirm which session and worktree are active before sending feedback or running commands. In the editor, existing terminals keep their working directories when the folder changes. Open a new terminal or check its directory first. For running tasks and debug sessions, review the [location-switching caveats](../run/chat-view.md#switch-between-locations).
+Confirm which session and worktree are active before sending feedback or running commands. In the editor, existing terminals keep their working directories when the folder changes. Open a new terminal or check its directory first. For running tasks and debug sessions, review the [location-switching caveats](../run/chat-view.md#switch-between-your-folder-and-worktrees).
 
 To prioritize tasks waiting for input or review, [triage sessions with Inbox mode](../run/sessions/organize-sessions.md#triage-sessions-with-inbox-mode).
 

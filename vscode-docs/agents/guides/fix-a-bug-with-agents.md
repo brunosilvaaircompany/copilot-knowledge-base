@@ -10,6 +10,8 @@ If you already have a bug to investigate, [apply the workflow to your own projec
 
 ## Prerequisites
 
+**Project:** Sample Node.js API (or your own repository). **Harness:** {% data variables.product.prodname_copilot_short %}. **Interface:** {% data variables.copilot.chat_view %}.
+
 To complete this tutorial, you need:
 
 * [Download and install {% data variables.product.prodname_vscode %}](/download).
@@ -363,6 +365,6 @@ If you can't reproduce the issue or the expected behavior is unclear, resolve th
 
 ## Next steps
 
-* Continue with the fixed API and [add an optional title filter](add-a-feature.md). Use the same repository to practice planning and testing a feature while preserving the pagination behavior you verified.
+* [Add a feature to an existing project](add-a-feature.md) by planning with `/plan`, implementing, and reviewing tests and diffs.
 * Explore more ways to [add and validate tests with AI](test-code-with-ai.md).
 * Review how to [inspect, revise, and revert agent changes](../run/review-code-edits.md).

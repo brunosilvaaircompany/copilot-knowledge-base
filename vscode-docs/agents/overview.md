@@ -1,6 +1,6 @@
 # Build with AI in {% data variables.product.prodname_vscode_shortname %}
 
-Use as much or as little AI as your task needs in {% data variables.product.prodname_vscode %}. Get suggestions as you type, collaborate with an agent beside your code, tests, and debugger, or coordinate tasks across projects in the {% data variables.copilot.agents_window %}. Combine these approaches as your work changes.
+Use as much or as little AI as your task needs in {% data variables.product.prodname_vscode %}. Get suggestions as you type, collaborate with an agent beside your code, tests, and debugger, or coordinate concurrent and multi-day tasks in the {% data variables.copilot.agents_window %}. Combine these approaches as your work changes.
 
 Choose models from multiple providers and work with the {% data variables.product.prodname_copilot_short %}, {% data variables.product.prodname_anthropic_claude_short %}, or {% data variables.product.prodname_openai_codex_short %} agent harness, using a supported account or your own API key. A harness provides the tools and workflow around a model. Customizations and plugins help you tailor agents to your work.
 
@@ -25,10 +25,14 @@ Continuity lets you pick up agent work across supported interfaces without start
     </a>
 </div>
 
+* **Need to connect an account first:** [Set up {% data variables.product.prodname_copilot %}](https://code.visualstudio.com/docs/setup/copilot) or review [other AI access options](https://code.visualstudio.com/docs/setup/copilot#other-ai-access-options).
+* **Want help as you type without starting a chat:** Try [inline suggestions](https://code.visualstudio.com/docs/editing/ai-powered-suggestions) for code completions and next-edit suggestions directly in the editor.
 * **Prefer to start with your own code:** [Explore a codebase without changing files](guides/explore-a-codebase.md), then verify the explanation against your code.
+* **Have a specific coding task:** [Find a step-by-step guide](guides/overview.md) for bugs, features, testing, refactoring, or customization.
+* **Not sure which AI feature to use:** Check the [AI features cheat sheet](reference/ai-features-cheat-sheet.md#choose-a-feature) to match a task to its feature and first action.
 * **New to {% data variables.product.prodname_vscode_shortname %}:** First [install the editor and open a workspace](https://code.visualstudio.com/docs/getstarted/overview).
 
-<video src="images/agents-overview/build-with-ai-overview.mp4" title="Video overview of building with AI in VS Code, showing inline suggestions, collaboration alongside code, and task orchestration in the Agents window." autoplay loop controls muted></video>
+<video src="images/agents-overview/build-with-ai-overview-2026112501.mp4" title="Video showing code suggestions, agent edits reviewed alongside code, parallel reviews, and a destination filter checked in the integrated browser." autoplay loop controls muted></video>
 
 <a name="what-you-can-do-with-ai"></a>
 <a name="ways-to-work-with-agents"></a>
@@ -56,16 +60,23 @@ Switch between different experiences depending on your task, and [continue agent
         <i class="codicon codicon-hubot" aria-hidden="true"></i>
         <div>
             <p><strong>Delegate and coordinate work</strong></p>
-            <p>Assign tasks and manage agent sessions across projects in the {% data variables.copilot.agents_window %}.</p>
+            <p>Juggle concurrent tasks and track multi-day agent sessions within one repository or across projects in the {% data variables.copilot.agents_window %}.</p>
         </div>
     </a>
 </div>
 
 An [agent](concepts/agents.md) uses a model and tools to find relevant code, make changes, and run checks. Both the {% data variables.copilot.chat_view %} and the {% data variables.copilot.agents_window %} run agents. You set the goal, guide the work, and review the results.
 
+| Interface | Best for | Workspace scope | Parallel tasks |
+|-----------|----------|-----------------|----------------|
+| [Inline suggestions](https://code.visualstudio.com/docs/editing/ai-powered-suggestions) | Staying in flow while typing completions and next edits. | Active editor file. | Single edit at cursor. |
+| [Inline chat](../chat/inline-chat.md) | Focused edits or terminal commands without leaving your code. | Selected code or active terminal. | One focused prompt at a time. |
+| [{% data variables.copilot.chat_view %}](run/chat-view.md) | Collaborating with an agent beside your editor, debugger, tests, and terminal on focused workspace tasks. | Current workspace. | Supports multiple chats and background sessions. |
+| [{% data variables.copilot.agents_window %}](run/agents-window.md) | Switching between concurrent tasks, tracking ongoing multi-day sessions, and coordinating work across repositories. | One repository, multiple projects, worktrees, or remote hosts. | Designed for parallel sessions, Inbox triage, worktrees, and PR review. |
+
 For routine work, save a prompt as an [automation](run/automations.md). Run it locally on a schedule, or use cloud automations `feature(cloud-automations)` for scheduled or event-triggered repository work that continues while your computer is off. Review a manual run before enabling recurring work.
 
-For a focused edit, use [inline chat](../chat/inline-chat.md) without leaving your code. To compare features for a specific task, use the [AI features cheat sheet](reference/ai-features-cheat-sheet.md#choose-a-feature).
+To compare features for a specific task, use the [AI features cheat sheet](reference/ai-features-cheat-sheet.md#choose-a-feature).
 
 ## Choose your models, agents, and tools
 
@@ -73,14 +84,14 @@ For a first agent task, [use the quickstart](quickstart.md) without configuring 
 
 | Choice | Options |
 |--------|---------|
-| **Models** | Choose [models from multiple providers](../agent-customization/language-models.md) through {% data variables.product.prodname_copilot %}, or use your own [API key (BYOK)](../agent-customization/language-models.md#bring-your-own-language-model-key) or a supported local model. For help deciding, [compare and choose models for your tasks](guides/choose-a-model.md). |
+| **Models** | Choose [models from multiple providers](../agent-customization/language-models.md) through {% data variables.product.prodname_copilot %}, or use your own [API key (BYOK)](../agent-customization/model-providers.md#bring-your-own-language-model-key) or a supported local model. For help deciding, [compare and choose models for your tasks](guides/choose-a-model.md). |
 | **Agent harnesses** | Choose between {% data variables.product.prodname_copilot_short %}, {% data variables.product.prodname_anthropic_claude_short %}, or {% data variables.product.prodname_openai_codex_short %} based on its [tools and workflows](run/agent-harnesses.md#compare-agent-harnesses). |
 | **Access and billing** | Use your existing {% data variables.product.prodname_copilot %} plan, a supported provider account, or an API key. Check [requirements for your harness](run/agent-harnesses.md#requirements-and-setup). |
 | **Customization** | Tailor agents with [plugins](../agent-customization/agent-plugins.md), [project instructions](guides/customize-copilot-guide.md), and [skills](../agent-customization/agent-skills.md). Connect external tools through [Model Context Protocol (MCP) servers](../agent-customization/mcp-servers.md). |
 
 ## Continue across interfaces and machines
 
-Continuity means picking up agent work across supported interfaces and machines without starting over. Choose where you interact with an agent while its workspace and execution stay on the host. Session support and requirements differ by harness and destination.
+You don't need remote or cloud setup to start working with agents locally. When you're ready to pick up agent work across supported interfaces and machines without starting over, choose where you interact with an agent while its workspace and execution stay on the host. Session support and requirements differ by harness and destination.
 
 | Where you want to work | Start here |
 |------------------------|------------|

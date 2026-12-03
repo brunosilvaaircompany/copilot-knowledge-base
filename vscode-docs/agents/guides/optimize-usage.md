@@ -2,13 +2,15 @@
 
 Each GitHub Copilot plan includes a monthly allowance of [AI credits](https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-individuals). Different actions consume credits at different rates, based on the model and the number of tokens processed. This guide covers practical ways to get the most out of your AI credits in {% data variables.product.prodname_vscode %}.
 
+**Project:** Any workspace. **Harness:** {% data variables.product.prodname_copilot_short %}. **Interface:** {% data variables.copilot.chat_view %} or {% data variables.copilot.agents_window %}.
+
 ## Choose models based on evidence
 
 The lowest-cost model does not always produce the lowest-cost result. A model that needs retries or creates rework can cost more than a capable model that completes the task reliably. The inverse is also true: not every task requires a complex, reasoning model, and routing simple or repetitive tasks to a lighter model avoids paying for capability you don't need.
 
 Follow the [Compare and choose models guide](choose-a-model.md) to evaluate Fusion, Auto, or explicit models on representative tasks. Compare correctness, reliability, time, and credit consumption, including retries and corrections. For current model capabilities, see the [AI model comparison table](https://docs.github.com/en/copilot/reference/ai-models/model-comparison).
 
-For a low-maintenance default, use **auto model selection** to let {% data variables.product.prodname_vscode_shortname %} route each request to an efficient model based on task complexity, model health, and availability. For repeatable workflows, configure a preferred model in a [custom agent](../../agent-customization/custom-agents.md).
+For a low-maintenance default, use [**auto model selection**](../../agent-customization/automatic-model-selection.md#use-auto-model-selection) to let {% data variables.product.prodname_vscode_shortname %} route each request to an efficient model based on task complexity, model health, and availability. If you already know which models fit different recurring tasks, configure a [model router](../../agent-customization/automatic-model-selection.md#use-model-routers) `feature(model-routers)` to route simpler work to lower-cost models automatically. For repeatable workflows, you can also configure a preferred model in a [custom agent](../../agent-customization/custom-agents.md).
 
 The model picker in chat shows cost details in the hover menu, including cost per token type and a generic cost tier label (Low, Medium, High). Use the [Agent Debug Logs](../agent-troubleshooting/chat-debug-view.md) to compare token usage, tool calls, errors, and duration across test runs.
 
@@ -127,10 +129,8 @@ Use these measurements as an optimization loop:
 1. Repeat the task and compare the results.
 1. Keep the configuration that meets your quality threshold at the lowest cost.
 
-## Related content
+## Next steps
 
 * [AI credits and model costs](../concepts/language-models.md#ai-credits-and-model-costs)
 * [Choose and configure language models](../../agent-customization/language-models.md)
-* [Best practices for GitHub Copilot](../best-practices.md)
-* [GitHub Copilot plans](https://docs.github.com/en/copilot/get-started/plans)
-* [Usage-based billing](https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-individuals)
+* [Best practices for using AI in {% data variables.product.prodname_vscode_shortname %}](../best-practices.md)

@@ -1,4 +1,4 @@
-# Use chat in {% data variables.product.prodname_vscode_shortname %}
+# Work with chat messages and responses
 
 Chat in {% data variables.product.prodname_vscode %} lets you use natural language for interacting with AI agents. Ask questions about your code, get help understanding complex logic, generate new features, fix bugs, and more, all through a conversational interface.
 
