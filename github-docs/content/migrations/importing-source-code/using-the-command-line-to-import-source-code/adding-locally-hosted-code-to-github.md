@@ -87,7 +87,7 @@ Before you can add your local repository to GitHub using Git, you must authentic
 
 {% mac %}
 
-1. Create a new repository on GitHub. To avoid errors, do not initialize the new repository with README, license, or gitignore files. You can add these files after your project has been pushed to GitHub. For more information, see [Creating A New Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
+1. Create a new repository on GitHub. To avoid errors, do not initialize the new repository with README, license, or gitignore files. You can add these files after your project has been pushed to GitHub. If you're migrating an existing Git repository, make sure the new repository uses the same hash algorithm as the source repository. For more information, see [Creating A New Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
 
 
 1. At the top of your repository on GitHub's Quick Setup page, click {% octicon "copy" aria-label="Copy to clipboard" %} to copy the remote repository URL.
@@ -122,7 +122,7 @@ Before you can add your local repository to GitHub using Git, you must authentic
 
 {% windows %}
 
-1. Create a new repository on GitHub. To avoid errors, do not initialize the new repository with README, license, or gitignore files. You can add these files after your project has been pushed to GitHub. For more information, see [Creating A New Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
+1. Create a new repository on GitHub. To avoid errors, do not initialize the new repository with README, license, or gitignore files. You can add these files after your project has been pushed to GitHub. If you're migrating an existing Git repository, make sure the new repository uses the same hash algorithm as the source repository. For more information, see [Creating A New Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
 
 
 1. At the top of your repository on GitHub's Quick Setup page, click {% octicon "copy" aria-label="Copy to clipboard" %} to copy the remote repository URL.
@@ -157,7 +157,7 @@ Before you can add your local repository to GitHub using Git, you must authentic
 
 {% linux %}
 
-1. Create a new repository on GitHub. To avoid errors, do not initialize the new repository with README, license, or gitignore files. You can add these files after your project has been pushed to GitHub. For more information, see [Creating A New Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
+1. Create a new repository on GitHub. To avoid errors, do not initialize the new repository with README, license, or gitignore files. You can add these files after your project has been pushed to GitHub. If you're migrating an existing Git repository, make sure the new repository uses the same hash algorithm as the source repository. For more information, see [Creating A New Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
 
 
 1. At the top of your repository on GitHub's Quick Setup page, click {% octicon "copy" aria-label="Copy to clipboard" %} to copy the remote repository URL.

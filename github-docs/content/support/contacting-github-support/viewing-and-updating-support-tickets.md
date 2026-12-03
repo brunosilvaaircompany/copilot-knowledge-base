@@ -15,7 +15,7 @@
 
 
 
-You can use the [GitHub Support portal](https://support.github.com/) to view current and past support tickets and respond to GitHub Support. After 120 days, resolved tickets are archived and retained for up to three years. Archived tickets can only be viewed for enterprise accounts.
+You can use the [GitHub Support portal](https://support.github.com/) to view current and past support tickets and respond to GitHub Support. After 120 days, resolved tickets are archived. Archived tickets can only be viewed for enterprise accounts.
 
 Your capabilities in the GitHub Support portal depend on the account you select when you submit a ticket. If you select an enterprise account, your role in the enterprise also affects your capabilities.
 
@@ -52,7 +52,7 @@ To open, view, and comment on support tickets associated with an enterprise acco
 
 ## Viewing your archived support tickets
 
-You can only view archived tickets for an enterprise account. Archived tickets are retained for up to three years.
+You can only view archived tickets for an enterprise account.
 
 1. Navigate to the [GitHub Support Portal](https://support.github.com/).
 1. In the header, click **My Tickets**.

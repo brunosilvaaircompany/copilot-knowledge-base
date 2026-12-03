@@ -37,7 +37,7 @@ You can monitor backup activity through the Management Console or from the comma
 
 ### Viewing backup status in the Management Console
 
-1. On the "Backup Service" page, navigate to the "Backup History" section.
+1. On the "Backup Service" page, navigate to the "Backups" section.
 1. Review the status of recent backups.
 
 ### Monitoring via SSH

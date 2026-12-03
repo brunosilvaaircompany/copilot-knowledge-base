@@ -131,9 +131,20 @@ To upgrade a multi-node GitHub Enterprise Server environment using an upgrade pa
 1. After you have upgraded the last replica node and the resync is complete, disable maintenance mode so users can use your GitHub Enterprise Server instance.
 
 
+
+
+
 ## Upgrading an instance using phased upgrade execution
 
-Phased upgrade execution allows GitHub Enterprise Server operators running versions 3.21 or greater better control over downtime-inducing actions by isolating those actions to their own phase. To use phased execution perform the following after downloading the upgrade package:
+{% ifversion ghes = 3.19 %}
+Phased upgrade execution is available on GitHub Enterprise Server 3.19.6 and later. If your instance runs an earlier 3.19 patch release, upgrade to 3.19.6 or later first.
+
+{% elsif ghes = 3.20 %}
+Phased upgrade execution is available on GitHub Enterprise Server 3.20.2 and later. If your instance runs an earlier 3.20 patch release, upgrade to 3.20.2 or later first.
+
+
+
+Phased upgrade execution allows GitHub Enterprise Server operators upgrading to version 3.21 or later better control over downtime-inducing actions by isolating those actions to their own phase. To use phased execution perform the following after downloading the upgrade package:
 1. Run the package's pre-upgrade phase
 
    ```shell
@@ -153,3 +164,6 @@ Phased upgrade execution allows GitHub Enterprise Server operators running versi
 1. For single node upgrades, perform any post-upgrade tasks including disabling maintenance mode so users can use your GitHub Enterprise Server instance.
 
     > [!NOTE] After you upgrade an instance in a high availability configuration, you should remain in maintenance mode until you have upgraded all of the replica nodes and replication is current. See [Upgrading additional nodes with an upgrade package](#upgrading-additional-nodes-with-an-upgrade-package).
+
+
+{% endif %}

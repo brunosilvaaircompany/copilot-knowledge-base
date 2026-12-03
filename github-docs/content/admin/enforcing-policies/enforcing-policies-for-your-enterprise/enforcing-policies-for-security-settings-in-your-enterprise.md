@@ -70,7 +70,7 @@ Before you require secure methods of two-factor authentication, we recommend not
 
 ## Managing SSH certificate authorities for your enterprise
 
-You can use a SSH certificate authority (CA) to allow members of any organization owned by your enterprise to access that organization's repositories using SSH certificates you provide. {% ifversion ghec %}If your enterprise uses Enterprise Managed Users, enterprise{% elsif ghes %}Enterprise members can also be allowed to use the certificate to access personally-owned repositories.{% endif %} You can require that members use SSH certificates to access organization resources, unless SSH is disabled in your repository.
+You can use an SSH certificate authority (CA) to allow members of any organization owned by your enterprise to access that organization's repositories using SSH certificates you provide. {% ifversion ghec %}If your enterprise uses Enterprise Managed Users, enterprise{% elsif ghes %}Enterprise members can also be allowed to use the certificate to access personally-owned repositories.{% endif %} You can require that members use SSH certificates to access organization resources, unless SSH is disabled in your repository.
  For more information, see [About SSH Certificate Authorities](https://docs.github.com/en/organizations/managing-git-access-to-your-organizations-repositories/about-ssh-certificate-authorities).
 
 GitHub uses OpenSSH-format SSH user certificates to authenticate Git operations over SSH by validating the certificate's signature and fields (including its validity period) against a trusted SSH certificate authority (CA) configured at the organization and/or enterprise level.

@@ -304,7 +304,7 @@ Actions that can be found in your enterprise audit log are grouped within the fo
 | `sponsors`  | Contains events related to sponsor buttons (see [Displaying A Sponsor Button In Your Repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository)). |
 |  |
 |  |
-| `ssh_certificate_authority` | Contains activities related to a SSH certificate authority in an organization or enterprise. |
+| `ssh_certificate_authority` | Contains activities related to an SSH certificate authority in an organization or enterprise. |
 | `ssh_certificate_requirement` | Contains activities related to requiring members use SSH certificates to access organization resources. |
 |  |
 |  |

@@ -10,7 +10,7 @@ To follow these steps, you must use a macOS or Linux system and have the followi
 
 ## Importing a Subversion repository
 
-1. Create a new repository on GitHub. To avoid errors, do not initialize the new repository with README, license, or gitignore files. You can add these files after your project has been pushed to GitHub. For more information, see [Creating A New Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
+1. Create a new repository on GitHub. To avoid errors, do not initialize the new repository with README, license, or gitignore files. You can add these files after your project has been pushed to GitHub. If you're migrating an existing Git repository, make sure the new repository uses the same hash algorithm as the source repository. For more information, see [Creating A New Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
 
 1. To confirm that Git is installed on your machine, run `git --version.`
 

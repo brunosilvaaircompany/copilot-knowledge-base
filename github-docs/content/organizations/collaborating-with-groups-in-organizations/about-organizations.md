@@ -7,7 +7,13 @@ Your team can collaborate on GitHub by using an organization account, which serv
 Each person that uses GitHub always signs into a personal account, and multiple personal accounts can collaborate on shared projects by joining the same organization account. A subset of these personal accounts can be given the role of organization owner, which allows those people to granularly manage access to the organization's resources using sophisticated security and administrative features.
  For more information about account types, see [Types Of GitHub Accounts](https://docs.github.com/en/get-started/learning-about-github/types-of-github-accounts).
 
-You can invite people to join your organization, then give these organization members a variety of roles that grant different levels of access to the organization and its data. For more information, see [Roles In An Organization](https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization). If an organization exceeds 100,000 members, some UI experiences and API functionality may be degraded.
+You can invite people to join your organization, then give these organization members a variety of roles that grant different levels of access to the organization and its data. See [Roles In An Organization](https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization).
+
+
+Separate safeguard limits apply to users and teams in organizations, and to users and organizations in enterprise accounts. See [Organization And Enterprise Account Limits](https://docs.github.com/en/organizations/managing-organization-settings/organization-and-enterprise-account-limits).
+{% elsif ghes %}
+If an organization exceeds 100,000 members, some UI experiences and API functionality may be degraded.
+
 
 In addition to managing access to the organization itself, you can separately manage access to your organization's repositories, projects, and apps. For more information, see [Repository Roles For An Organization](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization),  and [Managing Programmatic Access To Your Organization](https://docs.github.com/en/organizations/managing-programmatic-access-to-your-organization).
 

@@ -47,11 +47,27 @@ Some of the most common reasons people use GitHub are:
 
 ## Where do I start?
 
-If you're new to GitHub and unfamiliar with Git, we recommend working through the articles in the [Start Your Journey](https://docs.github.com/en/get-started/start-your-journey) category. The articles show you how to perform common tasks software developers do using GitHub, such as:
+The best way to learn GitHub is to use it. The hands-on tutorials in [Start Your Journey](https://docs.github.com/en/get-started/start-your-journey) walk you through building a small website, called `stargazers-log`, step by step. You don't need to know Git before you start.
 
-* **Create a repository for your software project** and store the code on GitHub, see [Creating A Repository For Your Project On GitHub](https://docs.github.com/en/get-started/start-your-journey/creating-a-repository-for-your-project-on-github).
+As you work through the tutorials, you'll:
+
+* **Create a repository for your software project** and store the code on GitHub.
 * **Plan your work** by creating issues and tracking your project work.
 * **Connect to your code on your local machine** and use the GitHub Desktop application to manage code changes with Git.
 * **Write and store your code**, optionally pair with an AI assistant, and sync your changes with GitHub.
 * **Review your proposed code changes** by creating pull requests and reviewing your own changes before you merge.
 * **Deploy your website** using automated deployment workflows, allowing you to publish a basic website for your software project.
+
+## Next steps
+
+To follow the tutorials, you need an account on GitHub.
+
+
+
+* If you don't have a personal account yet, [sign up for GitHub](https://github.com/signup?ref_product=github&ref_type=engagement&ref_style=text). For help, see [Creating An Account On GitHub](https://docs.github.com/en/account-and-profile/how-tos/account-management/creating-an-account-on-github).
+
+, contact your site administrator.
+
+{% endif %}
+
+* When you're signed in, create the repository you'll use throughout the series. Continue to [Creating A Repository For Your Project On GitHub](https://docs.github.com/en/get-started/start-your-journey/creating-a-repository-for-your-project-on-github).

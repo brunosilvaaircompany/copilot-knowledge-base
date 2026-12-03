@@ -4,6 +4,8 @@ Certain types of files are excluded from Copilot code review. These include depe
 
 If you include any of these files in a pull request, Copilot code review will not consider the file when carrying out the review. Similarly, using Copilot code review on one of these files in your IDE, will not generate review comments.
 
+On GitHub.com, when a dependency scan is enabled, Copilot code review can review `requirements.txt`, `build.sbt`, `build.gradle`, and `build.gradle.kts` in the repository root. See [Code Review](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#dependency-scans).
+
 This is an example of some of the files that are excluded from Copilot code review:
 
 * `.gitignore`

@@ -109,6 +109,10 @@ For more information, see [Cloning A Repository From GitHub To GitHub Desktop](h
 
 An empty repository contains no files. It's often made if you don't initialize the repository with a README when creating it.
 
+
+To clone an empty SHA-256 repository, use Git 2.41 or later. Git versions 2.30 to 2.40 will create a local repository that uses SHA-1, so your first push will fail. If you can't upgrade, add a file to the repository on GitHub, such as a README, before you clone it. Then use the standard [cloning steps](#cloning-a-repository).
+
+
 1. On GitHub, navigate to the main page of the repository.
 
 1. To clone your repository using the command line using HTTPS, under "Quick setup", click {% octicon "copy" aria-label="Copy to clipboard" %}. To clone the repository using an SSH key, including a certificate issued by your organization's SSH certificate authority, click **SSH**, then click {% octicon "copy" aria-label="Copy to clipboard" %}.

@@ -244,6 +244,40 @@ You can configure how Copilot code review completes code reviews for your enterp
    * **Enable for selected organizations**: Copilot approvals are enabled only for the organizations you select.
    * **Disabled everywhere**: Organizations cannot enable Copilot approvals. This is the default.
 
+## Configuring dependency scans
+
+Enable **Dependency vulnerabilities** or **License compliance** to include the respective scan in pull request reviews on GitHub.com. The scans are in preview and are off by default. If preview features are restricted, an organization or enterprise owner must enable them before you can change these settings.
+
+Organization settings provide the default for repositories in the organization. A repository administrator can override either setting for an individual repository. After a repository setting is changed, the repository keeps its own value.
+
+For information about what the scans check and their limits, see [Code Review](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#dependency-scans).
+
+### Set the organization defaults
+
+1. In the upper-right corner of GitHub, click your profile picture, then click **{% octicon "organization" aria-hidden="true" aria-label="organization" %} Organizations**.
+
+1. Select an organization by clicking it.
+1. Under your organization name, click **{% octicon "gear" aria-hidden="true" aria-label="gear" %} Settings**. If you cannot see the "Settings" tab, select the **{% octicon "kebab-horizontal" aria-label="More" %}** dropdown menu, then click **Settings**.
+
+   ![Screenshot of the tabs in an organization's profile. The "Settings" tab is outlined in dark orange.](/assets/images/help/discussions/org-settings-global-nav-update.png)
+
+
+1. In the sidebar, under "Code, planning, and automation",
+ click **{% octicon "copilot" aria-hidden="true" aria-label="copilot" %} Copilot**, then **Code review**.
+1. Under "Security," turn **Dependency vulnerabilities** or **License compliance** on or off.
+
+### Override a setting for a repository
+
+1. On GitHub, navigate to the main page of the repository.
+
+1. Under your repository name, click **{% octicon "gear" aria-hidden="true" aria-label="gear" %} Settings**. If you cannot see the "Settings" tab, select the **{% octicon "kebab-horizontal" aria-label="More" %}** dropdown menu, then click **Settings**.
+
+   ![Screenshot of a repository header showing the tabs. The "Settings" tab is highlighted by a dark orange outline.](/assets/images/help/repository/repo-actions-settings.png)
+
+1. In the sidebar, under "Code, planning, and automation",
+ click **{% octicon "copilot" aria-hidden="true" aria-label="copilot" %} Copilot**, then **Code review**.
+1. Under "Security," turn **Dependency vulnerabilities** or **License compliance** on or off.
+
 ## Configuring Copilot code review with the API
 
 You can use the GitHub REST and GraphQL APIs to manage some Copilot code review settings.

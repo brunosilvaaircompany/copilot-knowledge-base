@@ -361,6 +361,14 @@ settings.
 
 
 
+> [!NOTE]
+> Starting February 1, 2027, GitHub.com will reject authorization requests that use a redirect URL containing a URL fragment, such as `https://example.com/callback#section`. You also won't be able to register callback URLs that contain fragments. To avoid sign-in failures, remove any fragments from your app's callback URLs and `redirect_uri` values.
+
+
+
+
+
+
 If required, you may enable wildcard matching for a callback URL. When wildcard matching is enabled, the redirect URL's host (excluding subdomains) and port must exactly match the callback URL, and the redirect URL's path must reference a subdirectory of the callback URL. This means that any subdomain or subdirectory of the callback URL will match and be allowed as a callback URL. For example, if wildcard matching is enabled for the callback URL `https://example.com/path`:
 
     CALLBACK: https://example.com/path

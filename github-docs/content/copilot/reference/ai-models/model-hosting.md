@@ -36,7 +36,6 @@ Used for:
 * Claude Sonnet 5
 * Claude Sonnet 5.5
 * Claude Opus 4.8
-* Claude Opus 4.8 (fast mode) (preview)
 * Claude Opus 5.5
 * Claude Fable 5
 * Claude Fable 5.1

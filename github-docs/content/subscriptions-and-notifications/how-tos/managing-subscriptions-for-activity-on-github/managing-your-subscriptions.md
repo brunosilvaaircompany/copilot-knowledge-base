@@ -18,9 +18,13 @@ When you unsubscribe from notifications in your inbox, you have several other tr
 
 ### Benefits of unsubscribing from the subscriptions page
 
-When you unsubscribe from notifications on the subscriptions page, you can see more of the notifications you're subscribed to and sort them by "Most recently subscribed" or "Least recently subscribed."
 
-The subscriptions page shows you all of the notifications that you're currently subscribed to, including notifications that you have marked as **Done** in your inbox.
+The subscriptions page shows only threads you have manually subscribed to. It does not list every conversation where you participated or were @mentioned.
+
+You can sort your manual subscriptions by "Most recently subscribed" or "Least recently subscribed."
+
+You may also receive notifications for other reasons. You can manage those notifications in your notifications inbox.
+
 
 You can only filter your subscriptions by repository and the reason you're receiving the notification.
 

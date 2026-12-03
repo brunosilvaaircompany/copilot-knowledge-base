@@ -207,7 +207,7 @@ For more information about production context, see [Prioritize Alerts In Product
 |`topic`|Display Dependabot alerts with the matching repository topic, for example: `topic:asdf`.|
 |`team`|Display Dependabot alerts owned by members of the specified team, for example: `team:octocat-dependabot-team`.|
 |`visibility`|Display Dependabot alerts detected in repositories of the specified visibility, for example: `visibility:private`.|
-|`archived`|Display Dependabot alerts detected in respositories that are either archived, or not, for example: `archived:true`.|
+|`archived`|Display Dependabot alerts detected in repositories that are either archived, or not, for example: `archived:true`.|
 |`state`|Display Dependabot alerts of the specified state, for example: `state:unresolved`.|
 |`severity`|Display Dependabot alerts of the specified severity, for example: `severity:critical`.|
 |`scope`|Display Dependabot alerts from the development dependency (`development`) or from the runtime dependency (`runtime`).|

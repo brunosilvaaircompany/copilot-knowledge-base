@@ -60,7 +60,7 @@ The `merge` qualifier filters merge commits.
 
 ## Search by hash
 
-The `hash` qualifier matches commits with the specified SHA-1 hash.
+The `hash` qualifier matches commits with the specified hash.
 
 | Qualifier  | Example
 | ------------- | -------------
@@ -68,7 +68,7 @@ The `hash` qualifier matches commits with the specified SHA-1 hash.
 
 ## Search by parent
 
-The `parent` qualifier matches commits whose parent has the specified SHA-1 hash.
+The `parent` qualifier matches commits whose parent has the specified hash.
 
 | Qualifier  | Example
 | ------------- | -------------
@@ -76,7 +76,7 @@ The `parent` qualifier matches commits whose parent has the specified SHA-1 hash
 
 ## Search by tree
 
-The `tree` qualifier matches commits with the specified SHA-1 git tree hash.
+The `tree` qualifier matches commits with the specified git tree hash.
 
 | Qualifier  | Example
 | ------------- | -------------

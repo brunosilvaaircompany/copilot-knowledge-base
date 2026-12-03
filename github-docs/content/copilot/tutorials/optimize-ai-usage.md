@@ -104,7 +104,7 @@ Caching lets an AI model store portions of a conversation's context so they don'
 However, the following actions invalidate the cache, causing the full context to be re-sent and billed as fresh input tokens:
 
 * **Switching models mid-session**. A different model can't reuse another model's cache, so the next request rebuilds it from scratch. Pick a model (or use Copilot auto model selection) and stick with it for the session.
-* **Coming back to an old session**. Caches expire after a period of inactivity (24 hours for OpenAI models and 1 hour for most others). If you've been away a while, start a new session, or run `/compact` (in Copilot CLI) so what gets rebuilt is a short summary rather than the full history.
+* **Pausing during a session**. Caches expire after a period of inactivity. How long depends on the model and Copilot surface, and for some models it can be just a few minutes. Even a short break can mean the full context is sent again on your next request. In Copilot CLI, use `/compact` to summarize a long conversation and reduce the context sent in subsequent requests. Compaction does not guarantee cache reuse.
 * **Changing reasoning mid-session**. Changing the reasoning effort level, context size, or the set of enabled tools and MCP servers during a session invalidates the cache. Configure these settings before you start and leave them unchanged for the session.
 
 ## 5. Set AI credit session limits

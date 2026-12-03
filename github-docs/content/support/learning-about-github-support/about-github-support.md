@@ -98,6 +98,7 @@ If your support request is outside of the scope of what our team can help you wi
 * Detailed assistance with workflows and data management
 * Comprehensive support for customization and tool installation on GitHub Actions custom images
 * Preview features. Public preview, private preview, and technical preview features are out of GitHub Support's scope.
+* GitHub Copilot features labeled Experimental. For support purposes, these features are treated as Public preview features and are out of GitHub Support's scope.
 * GitHub Copilot suggestions
 * GitHub Copilot consumption questions. GitHub Support does not audit or break down Copilot usage consumption. Support can explain the billing model and point you to available usage-reporting documentation, but cannot determine why usage appears high or why included usage was exhausted sooner than expected.
 * Metered billing explanations. GitHub Support does not interpret usage reporting or spending trends for metered GitHub billing products, nor provide recommendations based on that data. For more information, see [Billing Cycles](https://docs.github.com/en/billing/concepts/billing-cycles).

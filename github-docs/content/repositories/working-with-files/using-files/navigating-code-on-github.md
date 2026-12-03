@@ -30,7 +30,7 @@ Code navigation uses the open source [`tree-sitter`](https://github.com/tree-sit
 * Scala
 * Starlark
 * Swift
-* Typescript
+* TypeScript
 
 
 You do not need to configure anything in your repository to enable code navigation. We will automatically extract code navigation information for these supported languages in all repositories.

@@ -8,7 +8,7 @@ GitHub Copilot CLI gives you quick access to a powerful AI agent, without having
 
 * Linux
 * macOS
-* Windows from within Powershell and [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/about)
+* Windows from within PowerShell and [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/about)
 
 For installation instructions, see [Install Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli).
 

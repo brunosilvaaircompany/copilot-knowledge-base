@@ -8,6 +8,10 @@
 
 ## Creating a new repository from the web UI
 
+
+If you're importing an existing Git repository, check its hash algorithm before creating the new repository by running `git rev-parse --show-object-format` in your local repository. If you plan to use SHA-256, make sure you're using Git 2.30 or later and compatible tools. You can't change a repository's hash algorithm after you create it.
+
+
 1. In the upper-right corner of any page, select {% octicon "plus" aria-label="Create something new" %}, then click **New repository**.
 
    ![Screenshot of a GitHub dropdown menu showing options to create new items. The menu item "New repository" is outlined in dark orange.](/assets/images/help/repository/repo-create-global-nav-update.png)
@@ -19,7 +23,7 @@
 
 1. Type a name for your repository and an optional description. The repository name must not exceed 100 characters, and can only contain ASCII letters, digits, and the characters `.`, `-`, and `_`.
 
-   ![Screenshot of a the first step in creating a repository. The "Repository name" field contains the text "hello-world" and is outlined in orange.](/assets/images/help/repository/create-repository-name.png)
+   ![Screenshot of the first step in creating a repository. The "Repository name" field contains the text "hello-world" and is outlined in orange.](/assets/images/help/repository/create-repository-name.png)
 
 
 1. If custom properties are required for repository creation, set the required properties for the repository. Setting custom properties may affect the validity of your chosen repository name as well as the available repository visibility. For more information, see [Managing Custom Properties For Repositories In Your Organization](https://docs.github.com/en/organizations/managing-organization-settings/managing-custom-properties-for-repositories-in-your-organization).
@@ -32,6 +36,9 @@
     * You can create a README, which is a document describing your project. For more information, see [About Readmes](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes).
     * You can create a _.gitignore_ file, which is a set of ignore rules. For more information, see [Ignoring Files](https://docs.github.com/en/get-started/git-basics/ignoring-files).
     * You can choose to add a software license for your project. For more information, see [Licensing A Repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
+
+1. Choose a hash algorithm. If you're importing a Git repository, select the same algorithm as the source repository. For a new project, use the default SHA-1 or select SHA-256. For more information, see [About Repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories#about-sha-256-repositories).
+
 
 1. Optionally, if the personal account or organization in which you're creating uses any GitHub Apps from GitHub Marketplace, select any apps you'd like to use in the repository.
 

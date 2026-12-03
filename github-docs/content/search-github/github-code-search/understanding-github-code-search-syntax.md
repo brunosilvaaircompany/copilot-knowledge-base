@@ -268,7 +268,7 @@ Note that this qualifier only searches for definitions and not references, and n
 * Scala
 * Starlark
 * Swift
-* Typescript
+* TypeScript
 
 
 We are working on adding support for more languages. If you would like to help contribute to this effort, you can add support for your language in the open source [Tree-sitter](https://github.com/tree-sitter) parser ecosystem, upon which symbol search is based.

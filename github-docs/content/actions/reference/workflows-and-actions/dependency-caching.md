@@ -235,7 +235,7 @@ Multiple workflow runs in a repository can share caches. A cache created for a b
 > [!NOTE]
 > As objects are retrieved from or put into the cache directly from runners, Actions runners must have direct connectivity to the Actions object storage configured in GitHub Enterprise Server, such as AWS S3 or Azure Blob Storage. Self-hosted runners authenticate with the blob storage provider using an access URL provided by the GitHub Enterprise Server instance. This URL supplies the blob storage provider with valid temporary authentication credentials. This process is initiated by the instance itself, which mediates all requests to the object storage.
 >
-> This means that `actions/cache` requires a HTTPS connection to the blob storage in order to work correctly.
+> This means that `actions/cache` requires an HTTPS connection to the blob storage in order to work correctly.
 >
 > All the metadata are managed by the artifact cache service, which is a microservice within GitHub Actions.
 >

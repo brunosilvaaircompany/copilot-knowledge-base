@@ -10,7 +10,7 @@ If you encounter authentication errors, use the table below to identify the caus
 | 401 Unauthorized                                        | Token revoked or insufficient permissions                                            | Generate token with permissions                           | [Token expired or revoked](#token-expired-or-revoked)                             |
 | Token (classic) rejected  | Token (classic) (`ghp_`)                               | Use fine-grained personal access token | [Token (classic) rejected](#token-classic-rejected) |
 | 403 Forbidden or policy denied                          | Copilot license or enterprise/org policy | Check subscription and org settings                       | [Access denied](#access-denied)                                                   |
-| Keychain unavailable                                    | Missing system keychain                                                              | Install `libsecret` or accept plaintext                     | [Keychain access failure](#keychain-access-failure)                               |
+| Keychain unavailable                                    | Missing system keychain                                                              | Restore system keychain access or accept plaintext          | [Keychain access failure](#keychain-access-failure)                               |
 | Wrong account                                           | Multiple accounts or env var override                                                | Check env vars, use `/user switch`                        | [Wrong account](#wrong-account)                                                   |
 
 ## No authentication information found
@@ -168,7 +168,7 @@ System keychain unavailable. Store token in plaintext config file? (y/N)
 
 ### Cause
 
-The system keychain is not accessible. This may occur on Linux systems without `libsecret`, headless servers, or systems with a permission issue.
+The system keychain is not accessible. This may occur on Linux systems without an accessible Secret Service keyring, headless servers, or systems with a permission issue.
 
 ### Fix
 

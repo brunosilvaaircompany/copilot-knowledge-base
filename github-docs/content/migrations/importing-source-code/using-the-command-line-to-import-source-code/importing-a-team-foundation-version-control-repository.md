@@ -14,7 +14,7 @@ To follow these steps, you must use a macOS or Linux system and have the followi
 * [Git](https://git-scm.com/downloads)
 * Git Large File Storage (Git LFS) (see [Installing Git Large File Storage](https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage))
 
-1. Create a new repository on GitHub. To avoid errors, do not initialize the new repository with README, license, or gitignore files. You can add these files after your project has been pushed to GitHub. For more information, see [Creating A New Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
+1. Create a new repository on GitHub. To avoid errors, do not initialize the new repository with README, license, or gitignore files. You can add these files after your project has been pushed to GitHub. If you're migrating an existing Git repository, make sure the new repository uses the same hash algorithm as the source repository. For more information, see [Creating A New Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
 
 1. To confirm that Git is installed on your machine, run `git --version.`
 
@@ -46,7 +46,7 @@ To follow these steps, you must use Windows and have the following tools install
 * [Git](https://git-scm.com/downloads)
 * Git Large File Storage (Git LFS) (see [Installing Git Large File Storage](https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage))
 
-1. Create a new repository on GitHub. To avoid errors, do not initialize the new repository with README, license, or gitignore files. You can add these files after your project has been pushed to GitHub. For more information, see [Creating A New Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
+1. Create a new repository on GitHub. To avoid errors, do not initialize the new repository with README, license, or gitignore files. You can add these files after your project has been pushed to GitHub. If you're migrating an existing Git repository, make sure the new repository uses the same hash algorithm as the source repository. For more information, see [Creating A New Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
 
 1. To confirm that Git is installed on your machine, run `git --version.`
 

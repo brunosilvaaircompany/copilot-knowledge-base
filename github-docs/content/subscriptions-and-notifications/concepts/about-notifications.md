@@ -13,14 +13,16 @@ You can choose to subscribe to notifications for:
 * Repository issues, pull requests, releases, security alerts, or discussions
  (if enabled)
 
-You can also choose to automatically watch all repositories that you have push access to, except forks. You can watch any other repository you have access to manually by clicking **Watch**.
+You can manually watch any repository you have access to by clicking **Watch**.
 
 If you're no longer interested in a conversation, you can unsubscribe, unwatch, or customize the types of notifications you'll receive in the future. For example, if you no longer want to receive notifications from a particular repository, you can click **Unsubscribe**. For more information, see [Managing Your Subscriptions](https://docs.github.com/en/subscriptions-and-notifications/how-tos/managing-subscriptions-for-activity-on-github/managing-your-subscriptions).
 
 ### Default subscriptions
 
-In general, you are automatically subscribed to conversations by default when you have:
-* Not disabled automatic watching for repositories or teams you've joined in your notification settings. This setting is enabled by default.
+
+By default, you receive notifications for conversations when you have:
+
+* Watched a repository.
 * Been assigned to an issue or pull request.
 * Opened a pull request or issue.
 * Commented on a thread.
@@ -29,9 +31,15 @@ In general, you are automatically subscribed to conversations by default when yo
 * Changed the state of a thread, such as by closing an issue or merging a pull request.
 * Had a team you're a member of @mentioned.
 
+
+You can receive notifications for conversations you participate in or are @mentioned in, and you will show as "subscribed" when you visit those threads. The subscriptions page lists only threads you have manually subscribed to, not every conversation you participate in. To subscribe manually, click **Subscribe** on the conversation.
+
+
 By default, you also automatically watch all repositories that you create and are owned by your personal account.
 
-To unsubscribe from conversations you're automatically subscribed to, you can change your notification settings or directly unsubscribe or unwatch activity on GitHub. For more information, see [Managing Your Subscriptions](https://docs.github.com/en/subscriptions-and-notifications/how-tos/managing-subscriptions-for-activity-on-github/managing-your-subscriptions).
+
+To stop receiving updates from a conversation, unsubscribe from it in your notifications inbox or on the conversation. You can also change your notification settings or unwatch a repository.
+
 
 ## Customizing notifications and subscriptions
 
@@ -39,7 +47,7 @@ You can choose to view your notifications through the notifications inbox at [ht
 
 To customize the types of updates you'd like to receive and where to send those updates, configure your notification settings. For more information, see [Configuring Notifications](https://docs.github.com/en/subscriptions-and-notifications/get-started/configuring-notifications).
 
-To keep your subscriptions manageable, review your subscriptions and watched repositories and unsubscribe as needed. For more information, see [Managing Subscriptions For Activity On GitHub](https://docs.github.com/en/subscriptions-and-notifications/how-tos/managing-subscriptions-for-activity-on-github).
+To manage the notifications you receive, review your notifications inbox and watched repositories and unsubscribe as needed. For more information, see [Managing Subscriptions For Activity On GitHub](https://docs.github.com/en/subscriptions-and-notifications/how-tos/managing-subscriptions-for-activity-on-github).
 
 To customize how you'd like to receive updates for specific pull requests or issues, you can configure your preferences within the issue or pull request. For more information, see [Triaging A Single Notification](https://docs.github.com/en/subscriptions-and-notifications/how-tos/viewing-and-triaging-notifications/triaging-a-single-notification#customizing-when-to-receive-future-updates-for-an-issue-or-pull-request).
 
@@ -52,6 +60,10 @@ You can customize and schedule push notifications in the GitHub Mobile app. For 
 Your inbox is configured with default filters, which represent the most common reasons that people need to follow-up on their notifications. For more information about inbox filters, see [Managing Notifications From Your Inbox](https://docs.github.com/en/subscriptions-and-notifications/how-tos/viewing-and-triaging-notifications/managing-notifications-from-your-inbox#default-notification-filters).
 
 Your inbox shows the `reason` you're receiving a notification as a label, such as, `mention`, `subscribed`, or `review requested`.
+
+
+When multiple reasons apply, the label is selected using a consistent priority order, not the most recent activity. For example, on issues, assignment takes priority over a direct mention or a team mention.
+
 
 You can filter your inbox by the reason you're subscribed to notifications. For example, to only see pull requests where someone requested your review, you can use the `reason:review-requested` query filter.
 

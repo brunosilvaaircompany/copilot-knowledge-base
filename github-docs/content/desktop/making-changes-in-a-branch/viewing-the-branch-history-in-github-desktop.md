@@ -5,7 +5,7 @@ Each commit shows:
 * The commit message
 * The time the commit was created
 * The committer's username and profile picture (if available)
-* The commit's SHA-1 hash (the unique ID)
+* The commit's hash (the unique ID)
 
 1. In the left sidebar, click **History**.
 

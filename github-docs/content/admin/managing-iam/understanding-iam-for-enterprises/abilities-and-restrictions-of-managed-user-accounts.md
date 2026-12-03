@@ -18,7 +18,7 @@ Managed user accounts can contribute only to private and internal repositories w
 
 Managed user accounts:
 
-* Cannot install GitHub Apps on their user accounts, unless the app is an privileged app. See [Privileged GitHub Apps](https://docs.github.com/en/apps/using-github-apps/privileged-github-apps).
+* Cannot install GitHub Apps on their user accounts, unless the app is a privileged app. See [Privileged GitHub Apps](https://docs.github.com/en/apps/using-github-apps/privileged-github-apps).
 * Can install GitHub Apps on a repository if the app doesn't request organization permissions and if the managed user account has admin access to the repository.
 * Can install GitHub Apps on an organization if the managed user account is an organization owner.
 * Can purchase and install paid GitHub Apps only if the managed user account is an enterprise owner.

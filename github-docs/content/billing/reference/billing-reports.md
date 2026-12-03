@@ -22,9 +22,9 @@ This report sums the `quantity`, `gross_amount`, `discount_amount`, and `net_amo
 
 ### Detailed usage report
 
-The detailed usage report includes the same fields as the summarized report and adds `username` and `workflow_path`.
+The detailed usage report includes the same fields as the summarized report and adds `username`, `user_id`, and `workflow_path`.
 
-This report sums the `quantity`, `gross_amount`, `discount_amount`, and `net_amount` fields based on the combination of the following values:  `date`, `sku`, `organization`, `repository`, `cost_center_name`, `username`, `workflow_path`.
+This report sums the `quantity`, `gross_amount`, `discount_amount`, and `net_amount` fields based on the combination of the following values:  `date`, `sku`, `organization`, `repository`, `cost_center_name`, `username`, `user_id`, `workflow_path`.
 
 > [!NOTE] Data for the detailed usage report is available only through the GitHub web interface and cannot be obtained via the REST API `/usage` endpoint. The REST API only provides access to summarized billing information.
 
@@ -33,7 +33,9 @@ This report sums the `quantity`, `gross_amount`, `discount_amount`, and `net_amo
 
 ### AI usage report
 
-This report includes additional detail about AI credits consumption. The report sums the `quantity`, `gross_amount`, `discount_amount`, and `net_amount` fields based on the combination of the following values: `date`, `model`, `username`. For each model, the report also breaks down token usage into the `input`, `output`, `cache_read`, and `cache_write` fields, so you can see the token detail behind each model's AI credits consumption.
+This report includes additional detail about AI credits consumption. The report sums the `quantity`, `gross_amount`, `discount_amount`, and `net_amount` fields based on the combination of the following values: `date`, `model`, `username`, `user_id`. For each model, the report also breaks down token usage into the `input`, `output`, `cache_read`, and `cache_write` fields, so you can see the token detail behind each model's AI credits consumption.
+
+The REST API endpoints for AI credits usage also return per-model token counts for usage on or after December 1, 2026. To see token detail for earlier usage, use this report. For more information, see [Usage](https://docs.github.com/en/rest/billing/usage).
 
 
 
@@ -53,6 +55,9 @@ The usage reports contain the following fields.
 | `discount_amount`        | The amount of usage that was discounted. Usage that is discounted as part of your account’s included usage is reflected in this field. Also includes discounts for GitHub Actions usage for standard GitHub-hosted runners in public repositories and for self-hosted runners. |
 | `net_amount`             | The billable amount of usage after applying the `discount_amount`. This is the amount that your account will be billed. `gross_amount - discount_amount = net_amount` |
 | `username`               | The user associated with the usage, if applicable. <br><br> Not included in the `Summarized usage report`. |
+|  |
+| `user_id`                | The numeric ID of the user or bot account associated with the usage, if applicable. It stays the same when the user changes their username, and it's included for deleted accounts, which have an empty `username`. To find related audit log events, match this field to the event's `actor_id` or `user_id` field. <br><br> Not included in the `Summarized usage report`. |
+|  |
 | `organization`           | The organization associated with the usage, if applicable. |
 |  |
 | `app_client_id` | The client ID of the GitHub App associated with usage billed directly to an organization. Use this field with `organization` to identify an app installation. The field is empty for usage attributed to a user, GitHub Actions, other GitHub-owned apps, and usage from before app attribution was available. <br><br>Only available in the `AI usage report` |

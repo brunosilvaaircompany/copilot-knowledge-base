@@ -17,18 +17,22 @@ Your feature is merged, so now you can share it. In this tutorial, you'll set up
 Set up GitHub Pages to host your site, and use GitHub Actions to build and publish it.
 
 1. On GitHub, navigate to your `stargazers-log` repository.
-1. Under your repository name, click **Settings**.
-1. In the sidebar, in the "Code and automation" section, click **Pages**.
-1. Under "Build and deployment", from the **Source** dropdown, select **GitHub Actions**.
+1. Under your repository name, click **{% octicon "gear" aria-hidden="true" aria-label="gear" %} Settings**. If you cannot see the "Settings" tab, select the **{% octicon "kebab-horizontal" aria-label="More" %}** dropdown menu, then click **Settings**.
 
-Leave the other settings at their defaults. Next, you'll create **your own workflow** to build and deploy your site automatically.
+   ![Screenshot of a repository header showing the tabs. The "Settings" tab is highlighted by a dark orange outline.](/assets/images/help/repository/repo-actions-settings.png)
+
+1. In the "Code, planning, and automation"{% elsif ghes %} "Code and automation" section of the sidebar, click **{% octicon "browser" aria-hidden="true" aria-label="browser" %} Pages**.
+
+1. Under "Build and deployment", under "Source", select **GitHub Actions**.
+
+Leave the other settings at their defaults. You don't need to use any of the suggested workflows that GitHub shows. Next, you'll create your own workflow to build and deploy your site automatically.
 
 ## Creating a deployment workflow
 
 A workflow is a set of automated steps that GitHub Actions runs for you. Add one that builds and deploys your site whenever you push to `main`.
 
 1. In your repository, create a file named `.github/workflows/deploy.yml`.
-    1. On the main page of your `stargazers-log` repository above the list of files, click **{% octicon "plus" aria-hidden="true" aria-label="plus" %}**, then click **{% octicon "plus" aria-hidden="true" aria-label="plus" %} Create new file**.
+    1. On the main page of your `stargazers-log` repository, above the list of files, select **Add file**, then click **Create new file**.
     1. In the file name field, type `.github/workflows/deploy.yml`.
 1. Add the following workflow content.
 
@@ -75,7 +79,8 @@ A workflow is a set of automated steps that GitHub Actions runs for you. Add one
    
    ```
 
-1. Commit the file directly to the `main` branch.
+1. Click **Commit changes**.
+1. In the dialog that opens, keep the default option to commit directly to the `main` branch, then click **Commit changes**.
 
 ## Understanding the workflow
 
