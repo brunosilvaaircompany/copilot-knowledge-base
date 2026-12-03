@@ -1,16 +1,16 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-11-23 19:07 UTC  
+> Atualizado em: 2026-12-03 08:51 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [Red Hat Enterprise Linux runner images now generally available](https://github.blog/changelog/2026-11-19-red-hat-enterprise-linux-runner-images-now-generally-available)
+## [pull_request_target enforcement begins December 2](https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/)
 
-**Data:** 2026-11-19  **Categorias:** `Improvement`, `actions`
+**Data:** 2026-12-02  **Categorias:** `Retired`, `Actions`
 
-Red Hat Enterprise Linux (RHEL) 9 and RHEL 10 images for GitHub-hosted larger runners are now generally available. Originally introduced in public preview in June 2026 in partnership with Red&#8230;
+Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al…
 
-The post [Red Hat Enterprise Linux runner images now generally available](https://github.blog/changelog/2026-11-19-red-hat-enterprise-linux-runner-images-now-generally-available) appeared first on [The GitHub Blog](https://github.blog).
+The post [pull_request_target enforcement begins December 2](https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
