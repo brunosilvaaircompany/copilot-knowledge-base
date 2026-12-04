@@ -1,6 +1,6 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-03 18:18 UTC  
+> Atualizado em: 2026-12-04 15:46 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---

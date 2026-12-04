@@ -1,16 +1,16 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-03 18:18 UTC  
+> Atualizado em: 2026-12-04 15:46 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [Deprecating redirect URI fragments for OAuth and GitHub Apps](https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/)
+## [CodeQL 2.27.5/6 improves precision and updates bundled JDK](https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/)
 
-**Data:** 2026-11-30  **Categorias:** `Retired`, `Application Security`
+**Data:** 2026-12-04  **Categorias:** `Improvement`, `Application Security`
 
-Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di…
+CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec…
 
-The post [Deprecating redirect URI fragments for OAuth and GitHub Apps](https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/) appeared first on [The GitHub Blog](https://blog.github.com).
+The post [CodeQL 2.27.5/6 improves precision and updates bundled JDK](https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
