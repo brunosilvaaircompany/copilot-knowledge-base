@@ -1,16 +1,16 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-04 15:46 UTC  
+> Atualizado em: 2026-12-05 16:14 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [Usage reports now include a user ID column](https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/)
+## [Billing contact email verification is now available](https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/)
 
-**Data:** 2026-12-02  **Categorias:** `Improvement`, `Account Management`, `Enterprise Management Tools`
+**Data:** 2026-12-04  **Categorias:** `Improvement`, `Account Management`, `Application Security`
 
-Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us…
+Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit…
 
-The post [Usage reports now include a user ID column](https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/) appeared first on [The GitHub Blog](https://blog.github.com).
+The post [Billing contact email verification is now available](https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
