@@ -30,7 +30,7 @@ If the repository doesn't have private vulnerability reporting enabled, you need
 
 1. Optionally, click **Start a temporary private fork** if you want to start to fix the issue. Note that only the repository maintainer can merge changes from that private fork into the parent repository.
 
-   ![Screenshot of the bottom of a security advisory. A button, labeled "Start a temporary fork" is outlined in dark orange.](/assets/images/help/security/advisory-start-a-temporary-private-fork-button.png)
+   ![Screenshot of the bottom of a security advisory. A button, labeled "Start a temporary private fork" is outlined in dark orange.](/assets/images/help/security/advisory-start-a-temporary-private-fork-button.png)
 
 
 The next steps depend on the action taken by the repository maintainer. See [Manage Vulnerability Reports](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/fix-reported-vulnerabilities/manage-vulnerability-reports).

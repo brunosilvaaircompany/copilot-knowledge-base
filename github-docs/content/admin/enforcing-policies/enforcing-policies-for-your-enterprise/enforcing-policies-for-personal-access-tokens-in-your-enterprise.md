@@ -27,7 +27,7 @@ Regardless of the chosen policy, Personal access tokens will have access to publ
 
 Enterprise owners can set and remove maximum lifetime allowances for both fine-grained personal access tokens and personal access tokens (classic) to help protect enterprise resources. Organization owners within the enterprise can further restrict the lifetime policies for their organizations. See [Enforcing a maximum lifetime policy for personal access tokens](/organizations/managing-programmatic-access-to-your-organization/setting-a-personal-access-token-policy-for-your-organization#enforcing-a-maximum-lifetime-policy-for-personal-access-tokens).
 
-For fine-grained personal access tokens, the default the maximum lifetime policy for organizations and enterprises is set to expire within 366 days. Personal access tokens (classic) do not have an expiration requirement.
+For fine-grained personal access tokens, the default maximum lifetime policy for organizations and enterprises requires tokens to expire within 366 days. Personal access tokens (classic) do not have an expiration requirement.
 
 ### Policy enforcement details
 
@@ -62,7 +62,7 @@ Enterprise owners can manage approval requirements for each fine-grained persona
 By default, organizations require approval of fine-grained personal access tokens, but are able to disable this requirement. Using the settings above, you can force your organizations to have approvals enabled or disabled.
 
 > [!NOTE]
-> Only fine-grained personal access tokens, not personal access tokens (classic), are subject to approval. Any personal access token (classic) can access organization resources without prior approval, unless the organization or enterprise has restricted access by personal access tokens (classic) For more information about restricting personal access tokens (classic), see [Restricting access by personal access tokens](#restricting-access-by-personal-access-tokens) on this page and [Setting A Personal Access Token Policy For Your Organization](https://docs.github.com/en/organizations/managing-programmatic-access-to-your-organization/setting-a-personal-access-token-policy-for-your-organization).
+> Only fine-grained personal access tokens, not personal access tokens (classic), are subject to approval. Any personal access token (classic) can access organization resources without prior approval, unless the organization or enterprise has restricted access by personal access tokens (classic). For more information about restricting personal access tokens (classic), see [Restricting access by personal access tokens](#restricting-access-by-personal-access-tokens) on this page and [Setting A Personal Access Token Policy For Your Organization](https://docs.github.com/en/organizations/managing-programmatic-access-to-your-organization/setting-a-personal-access-token-policy-for-your-organization).
 
 
 1. In the top-right corner of GitHub Enterprise Server, click your profile picture, then click **Enterprise settings**.

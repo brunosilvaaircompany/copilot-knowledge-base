@@ -70,7 +70,7 @@ The "installer app" will be installed on the enterprise account, and will have p
 
    * Call the app `YOUR-HANDLE-installer-app`, replacing `YOUR-HANDLE` with your GitHub username.
    * Set the "Homepage URL" to `https://github.com`.
-   * Deselect **Expire user authorization tokens** and, under "Webhook", deselect **Active**.
+   * Under "Webhook", deselect **Active**.
    * Under "Enterprise permissions", give the app read and write permissions for **Enterprise organization installations**.
 
 1. After creating the app, copy the **Client ID** and save it as a variable called `INSTALLER_APP_CLIENT_ID`. For example, on the command line:
@@ -101,7 +101,7 @@ The "automation app" will be installed in an organization, and will have permiss
 1. Create a new app under your enterprise account.
    * Call the app `YOUR-HANDLE-automation-app`, replacing `YOUR-HANDLE` with your GitHub username.
    * Set the "Homepage URL" to `https://github.com`.
-   * Deselect **Expire user authorization tokens** and, under "Webhook", deselect **Active**.
+   * Under "Webhook", deselect **Active**.
    * Under "Repository permissions", give the app read and write permissions for **Administration**.
 1. After creating the app, copy the **Client ID** and save it as the `AUTOMATION_APP_CLIENT_ID` variable.
 

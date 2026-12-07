@@ -7,7 +7,7 @@
 >
 > OAuth apps can only act on behalf of a user while GitHub Apps can either act on behalf of a user or independently of a user.
 >
-> GitHub Apps use fine-grained permissions, give the user more control over which repositories the app can access, and use short-lived tokens.
+> GitHub Apps use fine-grained permissions, give the user more control over which repositories the app can access, and use short-lived installation access tokens.
 >
 > For more information, see [Differences Between GitHub Apps And OAUTH Apps](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps) and [About Creating GitHub Apps](https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/about-creating-github-apps).
 
@@ -16,6 +16,13 @@
 > [!NOTE]
 > A user or organization can own up to 100 OAuth apps.
 
+
+
+
+
+
+Starting January 5, 2027, newly registered GitHub Apps and OAuth apps on GitHub.com will only support expiring user access tokens.
+ For these apps, you can't disable token expiration during registration.
 
 
 
@@ -46,7 +53,7 @@
    
 
 1. If your OAuth app will use the device flow to identify and authorize users, click **Enable Device Flow**. For more information about the device flow, see [Authorizing OAUTH Apps](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps#device-flow).
-1. **Expire user access tokens** is enabled by default. If your app's authentication code hasn't been updated to support short-lived tokens, uncheck the box until support is added. For more information about expiring tokens, see [Authorizing OAUTH Apps](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps#expiring-access-tokens).
+1. If **Expire user access tokens** is available, it is enabled by default. You can deselect **Expire user access tokens** if your app's authentication code hasn't been updated to support short-lived tokens. For more information about expiring tokens, see [Authorizing OAUTH Apps](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps#expiring-access-tokens).
 1. Click **Register application**.
 
 ## Further reading

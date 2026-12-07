@@ -12,7 +12,7 @@ With a GitHub Copilot Enterprise license, you can ask Copilot Chat for help to b
 
 You can assign a code scanning alert to Copilot to have it fix the alert for you. Assigning the alert starts an agent session that explores your codebase, generates and validates a fix, and opens a pull request.
 
-Agentic Autofix is only available for backlog alerts on the default branch of a repository.
+Agentic Autofix supports all types of code scanning alerts, including alerts from CodeQL and third-party tools. It is only available for backlog alerts on the default branch of a repository.
 
 ### Prerequisites
 
@@ -61,6 +61,8 @@ You can also assign an alert with the REST API. Set the alert's assignee to `git
 ## Generating a suggested fix
 
 {% ifversion copilot %}If agentic autofix isn't enabled for your repository, you can still use GitHub Copilot Autofix to generate a one-step suggested fix where supported.
+
+GitHub Copilot Autofix only supports alerts from CodeQL, not third-party tools. Most CodeQL alert types are supported.
 
 GitHub Copilot Autofix is also only available for backlog alerts on the default branch of a repository.
 

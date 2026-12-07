@@ -5,7 +5,7 @@ The Copilot usage metrics dashboard, APIs, and export files all use the same und
 * The Copilot usage metrics dashboards are available at the **enterprise** and **organization** level.
 * The Copilot usage metrics APIs support **enterprise-, organization-, repository-, and user-level** records.
 * Team-level totals are not pre-aggregated. They are constructed by joining the user-teams report with the per-user usage metrics report. See [Team Level Metrics](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/team-level-metrics).
-* Repository-level reports provide daily pull request activity for repositories with activity on the requested day. See [Copilot Usage Metrics](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics#repository-level-fields-api-only).
+* Repository-level reports provide daily pull request activity for repositories with activity on the requested day. See [Metrics API Fields](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/metrics-api-fields#repository-level-fields).
 
 ## Prerequisite
 

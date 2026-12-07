@@ -6,6 +6,8 @@
 
 * For **Copilot Business or Copilot Enterprise on GitHub.com**, if you pay by credit card or PayPal, you can [subscribe here](https://github.com/github-copilot/purchase?ref_product=copilot&ref_type=purchase&ref_style=button&utm_source=reusable-subscribe-enterprise-doc-purchase&utm_medium=docs&utm_campaign=universe-2026).
 
+   Self-service sign up for Copilot Business and Copilot Enterprise can roll out gradually, even for paid enterprises. If you see "Copilot activation isn't currently available for this enterprise," check back later. This notice will disappear when activation becomes available for your enterprise.
+
    >[!NOTE] If you are currently in a trial of GitHub Enterprise Cloud, you must convert to a paid enterprise before you can purchase GitHub Copilot.
 
 * For **Copilot Business or Copilot Enterprise with any other payment method or on GHE.com**, [contact GitHub's Sales team](https://github.com/enterprise/contact?ref_product=copilot&ref_type=engagement&ref_style=text&utm_source=reusable-subscribe-enterprise-contact-sales&utm_medium=docs&utm_campaign=universe-2026).

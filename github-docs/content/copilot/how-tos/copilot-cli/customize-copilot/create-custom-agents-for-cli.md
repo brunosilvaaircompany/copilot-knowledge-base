@@ -71,7 +71,7 @@ Each custom agent is defined by a Markdown file with an `.agent.md` or `.md` ext
 
 1. Choose which tools your custom agent should have access to.
 
-   By default, custom agents have access to all tools. If you restrict an agent's access, a `tools` specification is added to the agent file.
+   By default, custom agents have access to all available tools. If you restrict an agent's access, a `tools` specification is added to the agent file. When an agent runs as a subagent, it cannot use the `ask_user` tool, even if you selected it.
 
 1. Restart the CLI to load your new custom agent.
 

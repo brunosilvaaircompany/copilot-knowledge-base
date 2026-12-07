@@ -13,9 +13,6 @@ Once a secret has been committed to a repository, you should consider the secret
 
 ### Fixing alerts for secrets in GitHub Actions workflow logs
 
-> [!NOTE]
-> Detection of secrets in GitHub Actions workflow logs is in public preview and is subject to change.
-
 When a secret is detected in a GitHub Actions workflow log, follow these steps in order.
 
 1. Review the alert and linked job log to identify the credential and the source of the exposure. The secret may have been printed by the workflow, an action, or another dependency.

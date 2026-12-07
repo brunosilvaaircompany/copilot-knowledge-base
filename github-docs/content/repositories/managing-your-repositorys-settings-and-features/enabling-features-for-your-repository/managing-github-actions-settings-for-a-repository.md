@@ -28,7 +28,7 @@ You can disable GitHub Actions for a repository, or set a policy that configures
 
 
 > [!NOTE]
-> If you see **GitHub Actions is currently disabled for this repository** or **GitHub Actions is currently disabled for your account**, the repository or account may be in a separate GitHub-controlled disabled state, and changing these settings won't restore access.
+> If you see **GitHub Actions is currently disabled for this repository**, **GitHub Actions is currently disabled for your account**, or receive `HTTP 422: Actions has been disabled for this user` when dispatching a workflow, the repository or account may be in a separate GitHub-controlled disabled state, and changing these settings won't restore access.
 > Contact GitHub Support for review.
 
 

@@ -18,7 +18,7 @@ GitHub Apps provide more control over what the app can do. Instead of the broad 
 
 GitHub Apps also offer more control over repository access. With a GitHub App, the user or organization owner who installed the app can decide what repositories the app can access. Conversely, an OAuth app can access every repository that the user who authorized the app can access.
 
-GitHub Apps use short lived tokens. If the token is leaked, the token will be valid for a shorter amount of time, which reduces the damage that can be done. Conversely, OAuth app tokens do not expire until the person who authorized the OAuth app revokes the token.
+GitHub Apps use short-lived installation access tokens and, by default, expiring user access tokens. If a token is leaked, it will be valid for a shorter amount of time, which reduces the damage that can be done. OAuth apps also support expiring user access tokens.
 
 These security features help harden your GitHub App's security by limiting the damage that could be done if your app's credentials were leaked. Additionally, this lets organizations with stricter security policies use your app.
 

@@ -5,7 +5,7 @@
 >
 > Both OAuth apps and GitHub Apps use OAuth 2.0.
 >
-> GitHub Apps can act on behalf of a user, similar to an OAuth app, or as themselves, which is beneficial for automations that do not require user input. Additionally, GitHub Apps use fine-grained permissions, give the user more control over which repositories the app can access, and use short-lived tokens. For more information, see [Differences Between GitHub Apps And OAUTH Apps](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps) and [About Creating GitHub Apps](https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/about-creating-github-apps).
+> GitHub Apps can act on behalf of a user, similar to an OAuth app, or as themselves, which is beneficial for automations that do not require user input. Additionally, GitHub Apps use fine-grained permissions, give the user more control over which repositories the app can access, and use short-lived installation access tokens. For more information, see [Differences Between GitHub Apps And OAUTH Apps](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps) and [About Creating GitHub Apps](https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/about-creating-github-apps).
 
 GitHub's OAuth implementation supports the standard [authorization code grant type](https://tools.ietf.org/html/rfc6749#section-4.1) and the OAuth 2.0 [Device Authorization Grant](https://tools.ietf.org/html/rfc8628) for apps that don't have access to a web browser.
 
@@ -27,7 +27,14 @@ To authorize your OAuth app, consider which authorization flow best fits your ap
 
 ## Expiring access tokens
 
-To enforce regular token rotation and reduce the impact of a compromised token, you can configure your OAuth app to get access tokens that expire. When your app uses access tokens that expire, you will also receive a refresh token with your access token. Both the web application flow and the device flow support expiring tokens.
+To enforce regular token rotation and reduce the impact of a compromised token, OAuth apps can use access tokens that expire. When your app uses access tokens that expire, you will also receive a refresh token with your access token. Both the web application flow and the device flow support expiring tokens.
+
+{% ifversion new-apps-require-expiring-user-tokens %}
+
+Starting January 5, 2027, newly registered GitHub Apps and OAuth apps on GitHub.com will only support expiring user access tokens.
+
+
+
 
 The access token expires after eight hours, and the refresh token expires after six months without use. You can use the refresh token to generate a new access token and a new refresh token. For more information, see [Refreshing an access token with a refresh token](#refreshing-an-access-token-with-a-refresh-token).
 
@@ -39,9 +46,9 @@ If your app supports both GitHub Enterprise Server and GitHub.com, you should be
 
 ### Requiring expiring tokens for your app
 
-Once you have updated your app to use refresh tokens to handle token expiration, you can force token expiration for your app globally. This will cause all new tokens to be issued with an expiration and refresh token. Enabling this feature does not cause existing tokens to expire—they will continue to be long-lived. If you want to switch to expiring tokens, have the user sign in again. To configure this setting for your app, see [Activating Optional Features For OAUTH Apps](https://docs.github.com/en/apps/oauth-apps/maintaining-oauth-apps/activating-optional-features-for-oauth-apps).
+If your app is configured to use non-expiring access tokens, update your app to use refresh tokens and then enable token expiration. Newly issued access tokens will expire and be accompanied by refresh tokens. This change does not affect existing tokens. To replace a non-expiring token, have the user sign in again. To configure this setting for your app, see [Activating Optional Features For OAUTH Apps](https://docs.github.com/en/apps/oauth-apps/maintaining-oauth-apps/activating-optional-features-for-oauth-apps).
 
-
+{% endif %}
 
 ## Web application flow
 

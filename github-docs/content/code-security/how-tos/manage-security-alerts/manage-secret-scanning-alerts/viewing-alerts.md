@@ -35,6 +35,9 @@ You can apply various filters to the alerts list to help you find the alerts you
 |---------|-----------|
 |`bypassed`|Display alerts for secrets where push protection has been bypassed (`true`). For more information, see [Push Protection](https://docs.github.com/en/code-security/concepts/secret-security/push-protection).|
 |`is`|Display alerts that are open (`open`), closed (`closed`), found in a public repository (`publicly-leaked`), or found in more than one repository within the same organization or enterprise (`multi-repository`). |
+||
+|`location`|Display alerts detected in GitHub Actions workflow logs (`actions-logs`). For more information, see [Secret Scanning](https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning#secrets-detected-in-github-actions-workflow-logs).|
+||
 |`props`|Display alerts for repositories with a specific custom property (`CUSTOM_PROPERTY_NAME`) set. For example, `props:data_sensitivity:high` display results for repositories with the `data_sensitivity` property set to the value `high`. |
 |`provider`|Display alerts for a specific provider (`PROVIDER-NAME`), for example, `provider:github`. For a list of supported partners, see [Supported Secret Scanning Patterns](https://docs.github.com/en/code-security/reference/secret-security/supported-secret-scanning-patterns#supported-provider-patterns).|
 |`repo`|Display alerts detected in a specified repository (`REPOSITORY-NAME`), for example: `repo:octo-repository`.|

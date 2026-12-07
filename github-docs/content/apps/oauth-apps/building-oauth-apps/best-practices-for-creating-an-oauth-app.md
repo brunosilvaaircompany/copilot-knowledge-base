@@ -2,7 +2,7 @@
 
 ## Use a GitHub App instead
 
-If possible, consider using a GitHub App instead of an OAuth app. In general, GitHub Apps are preferred over OAuth apps. GitHub Apps use fine-grained permissions, give the user more control over which repositories the app can access, and use short-lived tokens. These properties can harden the security of your app by limiting the damage that could be done if your app's credentials are leaked.
+If possible, consider using a GitHub App instead of an OAuth app. In general, GitHub Apps are preferred over OAuth apps. GitHub Apps use fine-grained permissions, give the user more control over which repositories the app can access, and use short-lived installation access tokens. These properties can harden the security of your app by limiting the damage that could be done if your app's credentials are leaked.
 
 Similar to OAuth apps, GitHub Apps can still use OAuth 2.0 and generate a type of OAuth token (called an access token) and take actions on behalf of a user. However, GitHub Apps can also act independently of a user.
 
@@ -87,11 +87,18 @@ OAuth apps can generate access tokens in order to make authenticated API request
 
 ## Use expiring access tokens
 
-To enforce regular token rotation and reduce the impact of a compromised token, you should configure your OAuth app to use access tokens that expire. When your app uses access tokens that expire, you will receive a refresh token when you generate an access token. The access token expires after eight hours, and the refresh token expires after six months. You can use the refresh token to generate a new access token and a new refresh token. For more information, see [Authorizing OAUTH Apps](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps#expiring-access-tokens).
+To enforce regular token rotation and reduce the impact of a compromised token, you should use access tokens that expire with your OAuth app. When your app uses access tokens that expire, you will receive a refresh token when you generate an access token. The access token expires after eight hours, and the refresh token expires after six months. You can use the refresh token to generate a new access token and a new refresh token. For more information, see [Authorizing OAUTH Apps](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps#expiring-access-tokens).
+
+{% ifversion new-apps-require-expiring-user-tokens %}
+
+Starting January 5, 2027, newly registered GitHub Apps and OAuth apps on GitHub.com will only support expiring user access tokens.
+
+
+
 
 To test and gradually roll out support for expiring tokens, you can opt in to receive expiring tokens for a sign-in by requesting the `offline_access` scope in addition to your other scopes. If your app supports both GitHub Enterprise Server and GitHub.com, be prepared for the `offline_access` scope to have no effect, because the GitHub Enterprise Server instance may not yet support expiring tokens. Check for the presence of the `expires_in` field in the token response to understand if your app has received an expiring token.
 
-
+{% endif %}
 
 ## Enable wildcard matching for callback URLs only when necessary
 

@@ -12,7 +12,9 @@ To roll back a patch release, use the `ghe-upgrade` command with the `--allow-pa
 ghe-upgrade --allow-patch-rollback EARLIER-RELEASE-UPGRADE-PACKAGE.pkg
 ```
 
-A reboot is required after running the command. Rolling back does not affect the data partition, as migrations are not run on patch releases.
+A reboot is required after running the command.
+
+Rolling back does not roll back Elasticsearch data. If the later patch release included a newer version of Elasticsearch, Elasticsearch has already upgraded its data, and the earlier version cannot start. The rollback will then fail. To recover, upgrade to the later patch release again, or restore a virtual machine snapshot taken before the upgrade. If you might need to roll back a patch release, take a snapshot before you upgrade.
 
 
 After the rollback is complete, restart replication by running `ghe-repl-start` on all nodes, or `ghe-repl-start-all` on the primary node. See [Command Line Utilities](https://docs.github.com/en/admin/administering-your-instance/administering-your-instance-from-the-command-line/command-line-utilities#ghe-upgrade).

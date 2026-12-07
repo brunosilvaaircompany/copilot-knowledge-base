@@ -25,7 +25,7 @@ To access the list of community contributors, visit `https://github.com/REPO-OWN
    ![Screenshot of the main page of a repository. In the horizontal navigation bar, a tab, labeled with a graph icon and "Insights," is outlined in orange.](/assets/images/help/repository/repo-nav-insights-tab.png)
 
 1. In the left sidebar, click **Contributors**.
-1. Optionally, to view contributors during a specific time period, to the right of "Contributors," click **Period: All**. Then select a time period.
+1. Optionally, to view contributors during a specific time period, to the right of "Contributors," click **Period** (for example, **Period: Last 3 months**). Then select a time period.
 1. Optionally, to view the graph as a table, in the top-right corner of the graph, click {% octicon "kebab-horizontal" aria-label="Chart options" %}. Then click **View as table**.
 1. Optionally, to download a CSV or PNG, in the top-right corner of the graph, click {% octicon "kebab-horizontal" aria-label="Chart options" %}. Then click **Download CSV** or **Download PNG**.
 

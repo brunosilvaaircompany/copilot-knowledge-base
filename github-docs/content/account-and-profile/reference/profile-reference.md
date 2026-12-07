@@ -98,6 +98,8 @@ When you participate in certain programs, GitHub automatically displays a badge 
 
 Achievements celebrate specific events and actions that happen on GitHub. They will appear as small badges listed in the sidebar of your profile. Clicking or hovering on an achievement will show a detailed view that hints at how the achievement was earned, with a short description and links to the contributing events. The event links will only be visible to users that have access to the repository or organization that the event took place in. Event links will appear inaccessible to all users without access.
 
+Achievements are awarded automatically, and GitHub intentionally does not publish specific eligibility criteria. If an achievement or tier appears to be missing or incorrect, GitHub Support cannot manually grant or adjust it. For questions or feedback about achievements, see [GitHub Community discussions](https://github.com/orgs/community/discussions).
+
 To stop private contributions from counting toward your Achievements, or to turn off Achievements entirely, see [Manage Visibility Settings For Private Contributions And Achievements](https://docs.github.com/en/account-and-profile/how-tos/contribution-settings/manage-visibility-settings-for-private-contributions-and-achievements).
 
 > [!NOTE]

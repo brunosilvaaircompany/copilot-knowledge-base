@@ -13,13 +13,13 @@ If you use Enterprise Managed Users, you can instead migrate organizations with 
 When you remove an organization from your enterprise:
 
 * Billing, identity management, 2FA requirements, and other policies for the organization will no longer be governed by your enterprise.
-* The organization will be downgraded to the free plan.
+* The organization will be downgraded to GitHub Free. However, if you remove an existing organization that you invited into a trial enterprise before the enterprise converts to a paid account, it returns to its previous plan. This also applies when the organization is removed as part of trial cancellation or expiration. Any billing paused during the trial resumes.
 * The organization will be governed by our standard Terms of Service.
 * Any internal repositories within the organization will be converted to private repositories.
 * Depending on your policy settings, people who are not members of any other organization may remain in the enterprise as unaffiliated users. These users retain access to Copilot if they were granted access directly from the enterprise. See [Control Offboarding](https://docs.github.com/en/admin/enforcing-policies/enforcing-policies-for-your-enterprise/control-offboarding).
 * Any IP allow list configured for the organization will be disabled, as IP allow lists are only available on GitHub Enterprise Cloud. See [Managing Allowed Ip Addresses For Your Organization](https://docs.github.com/en/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/managing-allowed-ip-addresses-for-your-organization).
 
-As part of the downgrade to the free plan:
+If the organization is downgraded to GitHub Free:
 
 * Protected branch and ruleset configurations will be retained in your settings, but will no longer be applied in private repositories.
 * Existing pull request drafts will remain in draft status. New drafts cannot be created.

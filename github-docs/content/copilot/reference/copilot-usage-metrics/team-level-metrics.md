@@ -31,7 +31,7 @@ Each endpoint returns a response of the form:
 
 Download the file at each URL within the link's expiration window to retrieve the rows for that report.
 
-For complete request and response schemas, authentication requirements, and related endpoints, see [Copilot Usage Metrics](https://docs.github.com/en/rest/copilot/copilot-usage-metrics). For an overview of how individual usage metric fields are defined, see [Copilot Usage Metrics](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics).
+For complete request and response schemas, authentication requirements, and related endpoints, see [Copilot Usage Metrics](https://docs.github.com/en/rest/copilot/copilot-usage-metrics). For an overview of how individual usage metric fields are defined, see [Metrics API Fields](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/metrics-api-fields).
 
 For a multi-day window, call the daily endpoints once per day and aggregate the daily results. See [Building rolling-window team reports](#building-rolling-window-team-reports) below.
 
@@ -68,7 +68,7 @@ These reports contain each user's Copilot activity for a given day.
 | `organization_users_1_day` | One row per `(user_id, day, organization_id)` with the user's Copilot activity within that organization for the day. | `user_id`, `day`, `organization_id`, `enterprise_id`, activity counters, breakdown arrays |
 | `users_1_day` | One row per `(user_id, day, enterprise_id)` with the user's Copilot activity within that enterprise for the day. | `user_id`, `day`, `enterprise_id`, activity counters, breakdown arrays |
 
-For the full list of fields available in these reports, see [Copilot Usage Metrics](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics).
+For the full list of fields available in these reports, see [Per-user report fields](/copilot/reference/copilot-usage-metrics/metrics-api-fields#per-user-report-fields).
 
 > [!WARNING]
 > Do not join the rolling 28-day per-user reports (`users_28_day`, `organization_users_28_day`) with the daily user-teams report. The user-teams report reflects team membership on a single day, so joining 28 days of activity against a single-day membership snapshot attributes the full 28 days of activity to whichever teams the user happens to belong to on the join day. This mis-attributes activity to the wrong teams whenever team membership changed during the window. Always join daily activity with daily user-teams, then aggregate to your desired window.
@@ -169,11 +169,10 @@ The per-day join is what ensures each day's activity is attributed to whichever 
 * **Users on multiple teams contribute to each team they belong to.** Be careful when combining team rows back into an org or enterprise total—multi-team users will be counted more than once. Use the per-user report directly (without the user-teams join) for org or enterprise totals.
 * **Sub-threshold teams are absent from the user-teams report.** Teams with fewer than 5 seated Copilot users on a given day are excluded, so their activity is not represented in team-level results even though the activity is still in the per-user report.
 * **Distinct-user counts cannot be summed across days.** When rolling up over a multi-day window, evaluate `COUNT(DISTINCT user_id)` over the joined rows for the whole window rather than summing daily counts.
-* **More feature surfaces are tracked.** The volume counters (`code_generation_activity_count`, `code_acceptance_activity_count`, and the `loc_*` counters) aggregate activity across multiple Copilot surfaces—inline IDE completions, chat panel actions, and (for accepted-line counters) Copilot agent edits. For per-counter surface coverage details, see [Copilot Usage Metrics](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics). If you previously consumed similar metrics from a surface that counted only inline IDE completions, expect higher values in these counters and re-baseline rather than diffing across the cutover.
+* **More feature surfaces are tracked.** The volume counters (`code_generation_activity_count`, `code_acceptance_activity_count`, and the `loc_*` counters) aggregate activity across multiple Copilot surfaces—inline IDE completions, chat panel actions, and (for accepted-line counters) Copilot agent edits. If you previously consumed similar metrics from a surface that counted only inline IDE completions, expect higher values in these counters and re-baseline rather than diffing across the cutover.
 * **Take advantage of the new dimensions.** Per-IDE, per-feature, per-`(language, feature)`, per-`(language, model)`, and per-`(model, feature)` breakdowns are available on each per-user row, enabling team-level reports that previous team-metric surfaces did not support.
 
 ## Next steps
 
-* For the full schema and field reference for the per-user usage metrics report, see [Copilot Usage Metrics](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics).
 * For example JSON payloads from the usage metrics endpoints, see [Example Schema](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/example-schema).
 * For guidance on reconciling metrics across the dashboard, APIs, and exports, see [Reconciling Usage Metrics](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/reconciling-usage-metrics).

@@ -3,9 +3,10 @@
 ## About user access tokens that expire
 
 > [!NOTE]
-> User access tokens that expire are currently an optional feature and are subject to change. For more information, see [Expiring user-to-server access tokens for GitHub Apps](https://developer.github.com/changes/2020-04-30-expiring-user-to-server-access-tokens-for-github-apps).
+> Starting January 5, 2027, newly registered GitHub Apps and OAuth apps on GitHub.com will only support expiring user access tokens.
 
-To enforce regular token rotation and reduce the impact of a compromised token, you can configure your GitHub App to use user access tokens that expire. If your app uses user access tokens that expire, then you will receive a refresh token when you generate a user access token. The user access token expires after eight hours, and the refresh token expires after six months. For more information, see [Generating A User Access Token For A GitHub App](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-user-access-token-for-a-github-app).
+
+To enforce regular token rotation and reduce the impact of a compromised token, GitHub App user access tokens expire by default. If your app uses user access tokens that expire, then you will receive a refresh token when you generate a user access token. The user access token expires after eight hours, and the refresh token expires after six months. For more information, see [Generating A User Access Token For A GitHub App](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-user-access-token-for-a-github-app).
 
 You can use the refresh token to generate a new user access token and a new refresh token. Once you use a refresh token, that refresh token and the old user access token will no longer work.
 
@@ -21,7 +22,7 @@ The `scope` parameter does not grant permissions to a GitHub App. The only suppo
 
 ## Configuring your app to use user access tokens that expire
 
-When you create your app, expiration of user access tokens is enabled unless you opt out. For more information, see [Registering A GitHub App](https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/registering-a-github-app). You can also configure this setting after your app has been created.
+When you create your app, expiration of user access tokens is enabled by default. If your app is configured to use non-expiring user access tokens, you can enable expiration for newly issued tokens. For more information, see [Registering A GitHub App](https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/registering-a-github-app).
 
 1. In the upper-right corner of any page on GitHub, click your profile picture.
 1. Navigate to your account settings.
@@ -44,7 +45,7 @@ When you create your app, expiration of user access tokens is enabled unless you
 
 1. Next to the GitHub App that you want to modify, click **Edit**.
 1. In the GitHub Apps settings sidebar, click **Optional Features**.
-1. Next to "User-to-server token expiration", click **Opt-in** or **Opt-out**. This setting may take a couple of seconds to apply.
+1. Next to "User-to-server token expiration", click **Opt-in**, if available. This setting may take a couple of seconds to apply.
 
    GitHub recommends that you opt in to this feature for improved security.
 

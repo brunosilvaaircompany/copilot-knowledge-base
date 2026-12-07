@@ -56,6 +56,8 @@ Your GitHub Pages site will always be deployed with a GitHub Actions workflow ru
 
 To find potential errors with either the build or deployment, you can check the workflow run for your GitHub Pages site by reviewing your repository's workflow runs. For more information, see [View Workflow Run History](https://docs.github.com/en/actions/how-tos/monitor-workflows/view-workflow-run-history). For more information about how to re-run the workflow in case of an error, see [Re Run Workflows And Jobs](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/re-run-workflows-and-jobs).
 
+If you re-run a workflow run for a site that publishes from a branch, the run builds and deploys the latest commit on your publishing branch, not the commit from the original run.
+
 
 
 ## Publishing with a custom GitHub Actions workflow

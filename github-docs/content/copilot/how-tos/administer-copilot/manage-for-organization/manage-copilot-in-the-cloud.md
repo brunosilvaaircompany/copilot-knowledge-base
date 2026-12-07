@@ -7,7 +7,9 @@ The **Copilot in the cloud** policy determines:
 * Whether users can access the chat interface or assign work to Copilot on the GitHub website and GitHub Mobile
 * Whether users can start sessions in cloud sandboxes from local clients (Copilot CLI and the Copilot app)
 
-This feature is enabled by default. To ensure data security, chat sessions are scoped by default to either a single organization or the user's personal repositories. If you have enabled single sign-on (SSO), users will need to authenticate with SSO to access session data from a repository associated with that organization.
+The feature is enabled by default for eligible members, subject to enterprise and organization policies. By default, a chat session is scoped to one organization or the user's personal repositories. If an organization requires single sign-on (SSO), users must authenticate with SSO to access session data associated with its repositories.
+
+For a comparison of the previous policies and the controls available now, see [Whats Changing With Copilot In The Cloud](https://docs.github.com/en/copilot/get-started/whats-changing-with-copilot-in-the-cloud).
 
 
 ## Enabling Copilot in the cloud for your members
@@ -21,11 +23,13 @@ Copilot in the cloud is enabled by default for organization members assigned a G
 Organizations with Copilot Enterprise or Copilot Business can enable or disable these features for members on the Copilot policies page for their organization. See [Enabling Copilot features in your organization](/copilot/how-tos/administer-copilot/manage-for-organization/manage-policies#enabling-copilot-features-and-models-in-your-organization).
 
 * For the "Copilot in the cloud" policy, select "Enabled".
-* Optionally, for the "MCP servers on GitHub.com" policy, select "Enabled".
+* Optionally, for the **MCP servers in Copilot** policy, select **Enabled**.
+
+<a id="disabling-the-cloud-agent-in-your-repositories"></a>
 
 ## Disabling the cloud agent in your repositories
 
-By default, GitHub's cloud agent is available in all repositories in an organization where **Copilot in the cloud** is enabled. However, you can block the agent from being used in some or all repositories owned by your organization.
+When **Copilot in the cloud** is enabled, all repositories in your organization are included by default unless you restrict **Repository access**. If you exclude a repository, people can't chat with Copilot about it on GitHub.com or GitHub Mobile, or delegate work in it. For the effect of an existing exclusion, see [If you can no longer chat with Copilot about a repository](/copilot/get-started/whats-changing-with-copilot-in-the-cloud#if-you-can-no-longer-chat-with-copilot-about-a-repository).
 
 1. In the upper-right corner of GitHub, click your profile picture, then click **{% octicon "organization" aria-hidden="true" aria-label="organization" %} Organizations**.
 
@@ -38,8 +42,8 @@ By default, GitHub's cloud agent is available in all repositories in an organiza
 1. In the sidebar, under "Code, planning, and automation",
  click **{% octicon "copilot" aria-hidden="true" aria-label="copilot" %} Copilot**, and then click **Cloud**.
 
-1. Use the "Repository access" control to define which repositories allow the agent.
-1. If you choose "Selected repositories", in the "Select repositories" dialog, select the repositories that allow Copilot cloud agent, then click **Select**.
+1. Use **Repository access** to choose which repositories allow Copilot in the cloud.
+1. If you choose **Selected repositories**, select the repositories you want to include, then click **Select**.
 
 Once the agent is enabled for a repository, any user with access to Copilot and write permission for the repository can delegate work to Copilot.
 
