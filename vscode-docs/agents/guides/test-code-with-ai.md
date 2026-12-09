@@ -137,6 +137,6 @@ Custom instructions guide the agent but don't enforce these safeguards. Review t
 
 ## Next steps
 
-* Follow a complete workflow to [fix an API bug with an agent](fix-a-bug-with-agents.md).
+* Follow a complete workflow to [debug and fix a bug with an agent](fix-a-bug-with-agents.md).
 * Practice [test-driven development with AI](test-driven-development-guide.md), with review checkpoints between writing a failing test, implementing behavior, and refactoring.
 * Try [testing web apps with browser agent tools](browser-agent-testing-guide.md).

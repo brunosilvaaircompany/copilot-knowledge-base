@@ -17,7 +17,7 @@ With the Copilot harness, you can:
 * Run builds, tests, and other agent commands within the file system and network boundaries you configure with [local sandboxing](agent-sandboxing.md).
 * Let [Copilot Fusion](../../agent-customization/automatic-model-selection.md#use-copilot-fusion) choose models and coordinate drafting and review for your task.
 * Delegate tasks across projects in the [{% data variables.copilot.agents_window %}](agents-window.md), then continue the same session in the editor when you want to edit, debug, or test. Both interfaces stay in sync.
-* Spend less time approving routine tool calls with [assisted permissions](approvals.md#permission-levels). Calls that the risk assessment doesn't approve still come to you for confirmation.
+* Spend less time approving routine tool calls with [{% data variables.copilot.assisted_permissions %}](approvals.md#permission-levels). Calls that the risk assessment doesn't approve still come to you for confirmation.
 * Delegate work to a [cloud sandbox](cloud-sandbox-sessions.md) `feature(cloud-sessions)` and close your laptop. Reconnect later to review progress and continue the task.
 * Bring context from your team's services into agent tasks through [Copilot connectors](../../agent-customization/copilot-connectors.md) `feature(copilot-connectors)`, without configuring MCP servers yourself.
 * Plan work on a task board or explore an interactive diagram with your agent through [canvases](canvases.md) `feature(canvases)`.
@@ -42,7 +42,7 @@ Use the Copilot harness for new workflows, but review compatibility before repla
 
 ## Before you start
 
-* Update to your organization's current approved {% data variables.product.prodname_vscode_shortname %} release. Check feature-specific prerequisites and any [managed minimum-version requirement](https://code.visualstudio.com/docs/enterprise/manage-ai-settings#meet-minimum-version-requirements).
+* Update to your organization's current approved {% data variables.product.prodname_vscode_shortname %} release. Check feature-specific prerequisites and any [managed minimum-version requirement](https://code.visualstudio.com/docs/enterprise/manage-ai-settings#meet-minimum-vs-code-version-requirements).
 * Sign in with the GitHub account that has your approved {% data variables.product.prodname_copilot_short %} access. Follow [Copilot setup](https://code.visualstudio.com/docs/setup/copilot) or the [GHE.com account guidance](agent-harnesses.md#copilot) as applicable.
 * Choose a small task that already works in the Local harness`feature(local-harness)`. Record the expected result, required tools, customizations, and approvals so you can compare the workflow after the switch.
 * Back up customization files and settings before changing them.
@@ -56,7 +56,7 @@ Use the Copilot harness for new workflows, but review compatibility before repla
 1. Open **Session Target** and select **Copilot**.
 1. Select an available model and agent for your task.
 
-To use assisted permissions, open the permissions picker in the chat input and select **Assisted permissions**. See [permission levels](approvals.md#permission-levels) for the available options.
+To use {% data variables.copilot.assisted_permissions %}, open the permissions picker in the chat input and select **{% data variables.copilot.assisted_permissions_caps %}**. See [permission levels](approvals.md#permission-levels) for the available options.
 
 To check an existing session, [identify its current harness](agent-harnesses.md#identify-your-current-harness). Choosing a different model or opening the session in another interface doesn't change its harness.
 
@@ -129,7 +129,7 @@ If you want to encourage adoption without requiring the harness yet, set the `Ch
 
 Configure the team's model and permission defaults separately from the harness requirement. For example, to make Copilot Fusion the starting model, set `model` to `"auto"` and choose a `fusionTier` of `"standard"`, `"high"`, or `"max"`. See [managed model defaults](https://code.visualstudio.com/docs/enterprise/manage-ai-settings#set-managed-model-defaults) and [permission-level defaults](https://code.visualstudio.com/docs/enterprise/manage-ai-settings#manage-permission-levels). A default sets the starting choice for a new conversation, not a restriction on later choices.
 
-Requiring the harness doesn't turn on sandboxing or add permission rules. Deploy those controls separately. Starting with {% data variables.product.prodname_vscode_shortname %} 1.143, managed nonempty `permissions.deny` rules or `sandbox.enabled: true` also require the Copilot harness unless the temporary Local default applies. Other `permissions.*` settings and an empty deny list don't trigger that routing.
+Requiring the harness doesn't turn on sandboxing or add permission rules. Deploy those controls separately. Starting with {% data variables.product.prodname_vscode_shortname %} 1.143, managed nonempty `permissions.deny` rules or `sandbox.enabled: true` also require the Copilot harness unless the temporary Local default applies. Other `permissions.*` settings and an empty deny list don't trigger that routing, although empty permission rule lists still affect [tool approvals in {% data variables.product.prodname_copilot_short %} harness sessions](https://code.visualstudio.com/docs/enterprise/manage-ai-settings#manage-permission-rule-lists).
 
 The separate [Claude and Codex availability rule](https://code.visualstudio.com/docs/enterprise/manage-ai-settings#claude-and-codex-availability) depends on the presence of enterprise-managed settings, not only on the deny-list and sandbox routing triggers. Setting `temporaryAllowLocalHarness` to `true` doesn't override other restrictions.
 
@@ -139,7 +139,7 @@ After deployment, start a new editor chat and a new {% data variables.copilot.ag
 
 Keep the existing controls that your organization still needs. Switching harnesses doesn't replace editor-specific device policies.
 
-* Use [Copilot enterprise-managed settings](https://code.visualstudio.com/docs/enterprise/manage-ai-settings#use-copilot-enterprise-managed-settings) for supported runtime controls across clients. Follow GitHub's [setup guide](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/get-started) and [settings reference](https://docs.github.com/en/copilot/reference/enterprise-administrators/enterprise-managed-settings) for schemas, delivery methods, supported clients, and minimum versions.
+* Use [Copilot enterprise-managed settings](https://code.visualstudio.com/docs/enterprise/manage-ai-settings#copilot-enterprise-managed-settings) for supported runtime controls across clients. Follow GitHub's [setup guide](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/get-started) and [settings reference](https://docs.github.com/en/copilot/reference/enterprise-administrators/enterprise-managed-settings) for schemas, delivery methods, supported clients, and minimum versions.
 * Use [device policies](https://code.visualstudio.com/docs/enterprise/policies) for editor-specific controls.
 * Use GitHub organization and enterprise settings for account access, approved models, and feature availability. Check **Editor preview features** before piloting connectors or other features that require it.
 
@@ -151,7 +151,7 @@ Check policy delivery, supported client versions, and enforcement on every appro
 
 For remote and container sessions, check the machine or container where commands run, not only the connecting device. Confirm sandbox prerequisites and effective paths there. See [sandbox prerequisites](agent-sandboxing.md#check-platform-availability) and [sandboxing in Dev Containers](agent-sandboxing.md#use-sandboxing-in-dev-containers).
 
-Don't treat a sandbox device policy for the Local harness `feature(local-harness)` as a Copilot runtime control. Review [sandbox administration](https://code.visualstudio.com/docs/enterprise/manage-ai-settings#configure-agent-sandboxing) and the [device-policy coverage differences](https://code.visualstudio.com/docs/enterprise/manage-ai-settings#use-vs-code-device-policies).
+Don't treat a sandbox device policy for the Local harness `feature(local-harness)` as a Copilot runtime control. Review [sandbox administration](https://code.visualstudio.com/docs/enterprise/manage-ai-settings#configure-agent-sandboxing) and the [device-policy coverage differences](https://code.visualstudio.com/docs/enterprise/manage-ai-settings#vs-code-device-policies).
 
 ## Verify the workflow and controls
 
@@ -190,7 +190,7 @@ Start a Copilot harness session, then use the starting steps below. The linked g
 |---------|-------------|
 | [Local sandboxing](agent-sandboxing.md#turn-on-sandboxing-where-commands-run) | Set `setting(chat.agent.sandbox.enabled)` to `on` on the execution host. Start a new session and run `/sandbox policy` to check the restrictions. |
 | [Copilot Fusion](../../agent-customization/automatic-model-selection.md#use-copilot-fusion) | Select **Copilot Fusion** in the model picker, then choose an available effort level. |
-| [Assisted permissions](approvals.md#permission-levels) | Open the permissions picker in the chat input and select **Assisted permissions**. |
+| [{% data variables.copilot.assisted_permissions_caps %}](approvals.md#permission-levels) | Open the permissions picker in the chat input and select **{% data variables.copilot.assisted_permissions_caps %}**. |
 | [Copilot connectors](../../agent-customization/copilot-connectors.md#connect-a-service) `feature(copilot-connectors)` | Run **Chat: Open Customizations**, select **Browse**, and choose **Copilot Connectors**. Select a service and choose **Connect**, then review and authorize its access. |
 | [Canvases](canvases.md#prerequisites) `feature(canvases)` | Turn on `setting(chat.canvases.enabled)`, start a new session, and send a message. Install a canvas-providing plugin from **Browse** > **Canvases**, then ask the agent to open its canvas. |
 

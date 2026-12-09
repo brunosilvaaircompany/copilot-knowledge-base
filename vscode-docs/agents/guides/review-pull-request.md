@@ -32,6 +32,13 @@ If you only want a read-only review without checking out the branch in a worktre
 
 ## 2. Review the diff and check for risks
 
+{% action-card title="Encode your team's review checklist" display="sidebar" %}
+Browse existing review skills or package your repo's security, compatibility, and test checks into a team skill.
+
+* [Browse customizations in {% data variables.product.prodname_vscode_shortname %}](vscode://chat-customizations/open?page=discover)
+* [Use or create an agent skill](../../agent-customization/agent-skills.md#use-an-existing-skill)
+{% /action-card %}
+
 Inspect the pull request changes yourself while using the agent to surface potential bugs, missing tests, and unintended edits. Keep **Manual permissions** selected while reviewing so the agent asks before running commands.
 
 1. Open the **Changes** panel in the Secondary Side Bar (`kb(workbench.action.toggleAuxiliaryBar)`) and select **Branch** from the changeset dropdown so you see the full pull request diff rather than only the latest turn.
@@ -55,6 +62,8 @@ Inspect the pull request changes yourself while using the agent to surface poten
     ```
 
 An agent review helps you identify blind spots faster, but it isn't proof that the pull request is correct. Verify claims directly against the code and test suite.
+
+**TIP:** If your team checks the same criteria on every pull request, such as API compatibility, migration safety, or auth rules, package that checklist as an [agent skill](../../agent-customization/agent-skills.md#create-a-skill) or install an existing review skill from the [Customization Marketplace](../../agent-customization/overview.md#discover-and-install-existing-customizations-preview). You can also pair it with a read-only [custom agent](../../agent-customization/custom-agents.md#create-a-custom-agent) dedicated to reviews.
 
 ## 3. Turn findings into code fixes or PR comments
 
@@ -88,7 +97,7 @@ If the pull request already has reviewer feedback or failing checks, address the
 When managing multiple active pull requests in the {% data variables.copilot.agents_window %}, you can also use these built-in workflows:
 
 * **One-click session-list actions** `feature(sessions-list-inline-actions)`: Enable `setting(sessions.list.inlineActions)` to run **Fix Checks**, **Address Comments**, or **Fix Checks & Address Comments** directly from a session row without switching conversations. See [Fix checks and address comments from the sessions list](../run/sessions/organize-sessions.md#fix-checks-and-address-comments-from-the-sessions-list).
-* **Automated blocker monitoring** `feature(agent-merge)`: Enable [{% data variables.copilot.agent_merge %}](../run/agents-window.md#finish-a-pull-request-with-agent-merge) to monitor a pull request for review comments, CI failures, or merge conflicts. Review its safeguards carefully because enabling {% data variables.copilot.agent_merge %} switches the session to Autopilot with Assisted permissions and pushes updates to the pull request branch.
+* **Automated blocker monitoring** `feature(agent-merge)`: Enable [{% data variables.copilot.agent_merge %}](../run/agents-window.md#finish-a-pull-request-with-agent-merge) to monitor a pull request for review comments, CI failures, or merge conflicts. Review its safeguards carefully because enabling {% data variables.copilot.agent_merge %} switches the session to Autopilot with {% data variables.copilot.assisted_permissions %} and pushes updates to the pull request branch.
 
 ## 5. Verify, commit, and sync the pull request
 

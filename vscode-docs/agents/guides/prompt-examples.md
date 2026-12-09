@@ -142,7 +142,7 @@ Run the relevant tests and report the command, results, and any tests not run.
 
 ## Debug and fix issues
 
-Use **Agent** to diagnose and fix issues across files, or **Ask** to trace the root cause before making edits. For pairing chat with breakpoints and logpoints, see [Debug a runtime failure](debug-runtime-failure.md).
+Use **Agent** to diagnose and fix issues across files, or **Ask** to trace the root cause before making edits. For pairing chat with breakpoints, logpoints, and runtime inspection tools, see [Debug and fix a bug with an agent](fix-a-bug-with-agents.md).
 
 ```prompt
 Investigate this runtime failure without editing any files:

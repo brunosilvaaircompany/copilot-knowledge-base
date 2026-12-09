@@ -156,5 +156,5 @@ The Local harness is deprecated `feature(local-harness)`. If you already use cus
 
 ## Next steps
 
-* Apply a failing-test-first workflow to [fix an API bug](fix-a-bug-with-agents.md).
+* Apply a failing-test-first workflow to [debug and fix a bug with an agent](fix-a-bug-with-agents.md).
 * Use existing tests to [refactor safely](refactor-safely.md).
