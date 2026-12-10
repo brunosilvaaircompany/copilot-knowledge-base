@@ -1,16 +1,16 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-11-29 16:07 UTC  
+> Atualizado em: 2026-12-10 23:54 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [GitHub Desktop now supports multiple accounts per host](https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host)
+## [GitHub Desktop 4.0: Copilot-assisted and per-account commits](https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/)
 
-**Data:** 2026-11-20  **Categorias:** `Improvement`, `client apps`
+**Data:** 2026-12-10  **Categorias:** `Release`, `Client Apps`, `Copilot`
 
-GitHub Desktop now lets you sign in with more than one account on the same host, including GitHub.com, GitHub Enterprise Server, and GHE.com. This has been one of the most&#8230;
+GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you.
 
-The post [GitHub Desktop now supports multiple accounts per host](https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host) appeared first on [The GitHub Blog](https://github.blog).
+The post [GitHub Desktop 4.0: Copilot-assisted and per-account commits](https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---

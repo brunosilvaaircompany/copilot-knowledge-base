@@ -1,36 +1,46 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-09 22:14 UTC  
+> Atualizado em: 2026-12-10 23:54 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [GitHub Copilot in Visual Studio — November update](https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/)
+## [Programmatic tool calling in GitHub Copilot](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/)
 
-**Data:** 2026-12-07  **Categorias:** `Release`, `Copilot`
+**Data:** 2026-12-10  **Categorias:** `Release`, `Copilot`, `CLI`
 
-You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update.
+You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview.
 
-The post [GitHub Copilot in Visual Studio — November update](https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/) appeared first on [The GitHub Blog](https://blog.github.com).
-
----
-
-## [Copilot usage metrics API adds user pull request activity](https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/)
-
-**Data:** 2026-12-04  **Categorias:** `Improvement`, `Copilot`, `Enterprise Management Tools`, `Account Management`
-
-The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how…
-
-The post [Copilot usage metrics API adds user pull request activity](https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/) appeared first on [The GitHub Blog](https://blog.github.com).
+The post [Programmatic tool calling in GitHub Copilot](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
 
-## [GitHub Copilot in VS Code, November 2026 releases](https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/)
+## [Image generation in GitHub Copilot is generally available](https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/)
 
-**Data:** 2026-12-04  **Categorias:** `Release`, `Copilot`
+**Data:** 2026-12-10  **Categorias:** `Release`, `Copilot`
 
-This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026.
+You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available.
 
-The post [GitHub Copilot in VS Code, November 2026 releases](https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/) appeared first on [The GitHub Blog](https://blog.github.com).
+The post [Image generation in GitHub Copilot is generally available](https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/) appeared first on [The GitHub Blog](https://blog.github.com).
+
+---
+
+## [Work with Word, Excel and PowerPoint files in the GitHub Copilot app](https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/)
+
+**Data:** 2026-12-10  **Categorias:** `Release`, `Copilot`
+
+Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p…
+
+The post [Work with Word, Excel and PowerPoint files in the GitHub Copilot app](https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/) appeared first on [The GitHub Blog](https://blog.github.com).
+
+---
+
+## [Severity filters for GitHub Copilot code review](https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/)
+
+**Data:** 2026-12-09  **Categorias:** `Improvement`, `Copilot`
+
+You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting.
+
+The post [Severity filters for GitHub Copilot code review](https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---

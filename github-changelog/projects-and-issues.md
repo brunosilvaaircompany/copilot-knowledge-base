@@ -1,16 +1,26 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-08 19:25 UTC  
+> Atualizado em: 2026-12-10 23:54 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [Focused issue timeline in public preview](https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/)
+## [Issue statuses and repository boards preview improvements](https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/)
 
-**Data:** 2026-12-03  **Categorias:** `Release`, `Projects and Issues`
+**Data:** 2026-12-10  **Categorias:** `Improvement`, `Projects and Issues`
 
-Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation.
+Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback.
 
-The post [Focused issue timeline in public preview](https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/) appeared first on [The GitHub Blog](https://blog.github.com).
+The post [Issue statuses and repository boards preview improvements](https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/) appeared first on [The GitHub Blog](https://blog.github.com).
+
+---
+
+## [Issue artifacts are now generally available](https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/)
+
+**Data:** 2026-12-10  **Categorias:** `Release`, `Projects and Issues`
+
+Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio…
+
+The post [Issue artifacts are now generally available](https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
