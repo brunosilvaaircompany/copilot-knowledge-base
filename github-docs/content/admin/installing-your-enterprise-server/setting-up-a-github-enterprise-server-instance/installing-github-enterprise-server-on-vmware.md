@@ -122,6 +122,10 @@ To configure the instance, you must upload a license file, set the root Manageme
 
 1. At the prompt, upload your license file and set a management console password. For more information, see [Download Your License](https://docs.github.com/en/billing/how-tos/manage-server-licenses/download-your-license).
 
+
+1. Optionally, to store MySQL data on a dedicated disk, follow [Configuring Multiple Data Disks](https://docs.github.com/en/admin/monitoring-and-managing-your-instance/multiple-data-disks/configuring-multiple-data-disks#adding-a-mysql-data-disk-during-initial-setup) to enable MySQL multi-disk storage, attach a blank disk, and detect and select it before saving the instance settings.
+
+
 1. In the [Management Console](/admin/administering-your-instance/administering-your-instance-from-the-web-ui), configure and save your desired settings.
  For more information, see [Configuring Settings](https://docs.github.com/en/admin/configuring-settings).
 1. The instance will restart automatically.

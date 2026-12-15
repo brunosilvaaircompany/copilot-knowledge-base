@@ -27,8 +27,8 @@ You can configure your own model provider in the following clients.
 | Client | More information |
 | --- | --- |
 | VS Code | [Add a model from a built in provider](https://code.visualstudio.com/docs/agent-customization/language-models#_add-a-model-from-a-built-in-provider) in the VS Code documentation |
-| JetBrains | [Bring your own key (BYOK) support for JetBrains IDEs and Xcode](https://github.blog/changelog/2025-09-11-bring-your-own-key-byok-support-for-jetbrains-ides-and-xcode-in-public-preview/?utm_source=byok-docs-byok-public-preview-changelog&utm_medium=docs&utm_campaign=universe-2026#try-it-out) on the GitHub Blog |
-| Xcode | [Bring your own key (BYOK) support for JetBrains IDEs and Xcode](https://github.blog/changelog/2025-09-11-bring-your-own-key-byok-support-for-jetbrains-ides-and-xcode-in-public-preview/#try-it-out) on the GitHub Blog |
+| JetBrains | [Bring your own key (BYOK) support for JetBrains IDEs and Xcode](https://blog.github.com/changelog/2025-09-11-bring-your-own-key-byok-support-for-jetbrains-ides-and-xcode-in-public-preview/?utm_source=byok-docs-byok-public-preview-changelog&utm_medium=docs&utm_campaign=universe-2026#try-it-out) on the GitHub Blog |
+| Xcode | [Bring your own key (BYOK) support for JetBrains IDEs and Xcode](https://blog.github.com/changelog/2025-09-11-bring-your-own-key-byok-support-for-jetbrains-ides-and-xcode-in-public-preview/#try-it-out) on the GitHub Blog |
 | Copilot CLI | [Add Llm Models](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-llm-models) |
 | GitHub Copilot app | [Add Llm Models](https://docs.github.com/en/copilot/how-tos/github-copilot-app/add-llm-models) |
 | Copilot SDK | [Byok](https://docs.github.com/en/copilot/how-tos/copilot-sdk/auth/byok) |

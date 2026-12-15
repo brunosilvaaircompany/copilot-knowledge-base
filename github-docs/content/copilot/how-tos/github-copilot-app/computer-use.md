@@ -8,9 +8,16 @@
 
 Copilot can interact with desktop applications on your behalf by reading accessible application content and visual context, clicking controls, entering and editing text, pressing keys, scrolling, dragging, and navigating workflows across applications.
 
-This capability is useful for workflows in legacy and GUI-only software that do not provide an API, command-line interface, or MCP integration. It is available for local sessions on macOS and Windows.
+This capability is useful for workflows in legacy and GUI-only software that do not provide an API, command-line interface, or MCP integration. It is available for local sessions on macOS, Windows, and Linux.
 
-Copilot interacts with applications in the background so you can continue working in other applications. On Windows, it brings the target application into focus only when needed, then restores the previously active window.
+Copilot interacts with applications in the background where possible, so you can continue working in other applications. On Windows, it brings the target application into focus only when needed, then restores the previously active window.
+
+On Linux, computer use turns on the desktop's accessibility setting if it's off and leaves it on after computer use stops. In a Wayland session, apps started by computer use run on XWayland.
+
+
+> [!WARNING]
+> If computer use runs as root on Linux, it starts Chromium-based browsers, such as Chrome and Edge, without their sandbox. This reduces protection against malicious web content. For example, computer use can run as root when you run GitHub Copilot CLI with `sudo` or run it as root in a container.
+
 
 For information about its capabilities, controls, and limitations, see [Computer Use](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use).
 
@@ -40,6 +47,9 @@ main window. Do not change any values or submit any forms.
 Replace `APP_NAME` with the name of an application installed on your computer.
 
 Computer use follows the app's **Tool Permissions** setting. This setting determines whether Copilot asks for approval before controlling an application. To review or change the setting, open the app settings and select **Sessions**. When approval is required, check that the requested application and action match your prompt. Then choose **Allow** to grant access for the current computer-use session, **Always allow** to save the approval for future sessions, or decline or cancel the request.
+
+On Linux with recent versions of GNOME, the first time computer use types in an app, GNOME asks whether to allow remote interaction. Turn on **Allow Remote Interaction**, then click **Share**. GNOME may ask again later.
+
 
 To interrupt an active operation, click **Stop** or press <kbd>Esc</kbd>.
 

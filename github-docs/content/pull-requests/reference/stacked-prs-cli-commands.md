@@ -8,7 +8,7 @@ The `gh stack` extension for GitHub CLI creates and manages stacks of pull reque
 gh extension install github/gh-stack
 ```
 
-The extension requires GitHub CLI (`gh`) version 2.0 or later, and Git 2.36 or later.
+The extension requires GitHub CLI (`gh`) version 2.90.0 or later, and Git 2.36 or later.
 
 > [!NOTE]
 > The `gh stack` extension uses your GitHub CLI authentication. If you have not authenticated yet, run `gh auth login`.

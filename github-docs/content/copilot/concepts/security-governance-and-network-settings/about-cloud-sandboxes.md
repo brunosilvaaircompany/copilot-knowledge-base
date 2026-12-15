@@ -33,18 +33,21 @@ For more information about local sandboxing, see [About Cloud And Local Sandboxe
 
 ## Where Copilot uses cloud sandboxes
 
-By default, Copilot runs a cloud session in a cloud sandbox when you start it from any of these places:
+By default, Copilot uses a cloud sandbox when creating a cloud session. The following clients create cloud sessions by default:
 
 * The chat interface on the GitHub website
 * GitHub Mobile
 * Slack and Microsoft Teams
+
+Additionally, the following Copilot clients run sessions on your machine by default, but can create cloud sessions as well:
+
 * The GitHub Copilot app
 * Visual Studio Code
-* Cloud sessions in the Copilot SDK
+* Copilot CLI
+* JetBrains IDEs
+* Copilot SDK
 
-In Copilot CLI, sessions run on your machine by default. You can also start a session in a cloud sandbox. See [Starting a cloud session from Copilot CLI](#starting-a-cloud-session-from-copilot-cli).
-
-In JetBrains IDEs, you can choose to run a session in a cloud sandbox (public preview). See [Chat In Ide?Tool=Jetbrains](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide?tool=jetbrains#running-a-session-in-a-cloud-sandbox).
+See [Starting a cloud session from Copilot CLI](#starting-a-cloud-session-from-copilot-cli) and [Chat In Ide?Tool=Jetbrains](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide?tool=jetbrains#running-a-session-in-a-cloud-sandbox).
 
 ## Choosing where Copilot runs
 

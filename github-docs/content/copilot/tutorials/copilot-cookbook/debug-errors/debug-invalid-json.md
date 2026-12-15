@@ -39,7 +39,7 @@ Why is my JSON object invalid and how can I fix it?
 
 ## Example response
 
-> [!NOTE] The following response is an example. Copilot Chat responses are non-deterministic, so you may get a different response from the one shown here.
+> [!NOTE] The following response is an example. Copilot responses are non-deterministic, so you may get a different response from the one shown here.
 
 
 Copilot might suggest that your JSON is invalid because it's missing a closing quote for the `conditions` value. Here is the corrected JSON:

@@ -37,7 +37,7 @@ In these cases, contact [GitHub's Sales team](https://github.com/enterprise/cont
 
 ## What will happen after I upgrade my organization?
 
-The following changes also apply to single organizations that are automatically upgraded to an enterprise account. For details, see [the GitHub Blog](https://github.blog/changelog/2024-06-19-upcoming-automatic-upgrade-to-the-enterprise-account-experience/).
+The following changes also apply to single organizations that are automatically upgraded to an enterprise account. For details, see [the GitHub Blog](https://blog.github.com/changelog/2024-06-19-upcoming-automatic-upgrade-to-the-enterprise-account-experience/).
 
 * **Ownership transfer:** Your organization will automatically be owned by the enterprise account. For details, see [Adding Organizations To Your Enterprise](https://docs.github.com/en/admin/managing-accounts-and-repositories/managing-organizations-in-your-enterprise/adding-organizations-to-your-enterprise).
 * **Ownership roles:** All organization owners will become enterprise owners.

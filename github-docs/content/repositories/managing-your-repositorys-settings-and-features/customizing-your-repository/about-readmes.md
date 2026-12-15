@@ -65,6 +65,6 @@ A README should only contain information necessary for developers to get started
 ## Further reading
 
 * [Adding A File To A Repository](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
-* [5 tips for making your GitHub profile page accessible](https://github.blog/2023-10-26-5-tips-for-making-your-github-profile-page-accessible/) in the GitHub blog
+* [5 tips for making your GitHub profile page accessible](https://blog.github.com/2023-10-26-5-tips-for-making-your-github-profile-page-accessible/) in the GitHub blog
 
 * [Facilitating Quick Creation And Resumption Of Codespaces](https://docs.github.com/en/codespaces/setting-up-your-project-for-codespaces/setting-up-your-repository/facilitating-quick-creation-and-resumption-of-codespaces)

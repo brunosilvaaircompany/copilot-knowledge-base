@@ -53,7 +53,7 @@ Refactor this code so that classes only inherit the properties of the Employee c
 
 ## Example response
 
-> [!NOTE] The following response is an example. Copilot Chat responses are non-deterministic, so you may get a different response from the one shown here.
+> [!NOTE] The following response is an example. Copilot responses are non-deterministic, so you may get a different response from the one shown here.
 
 
 Copilot suggests the following code:

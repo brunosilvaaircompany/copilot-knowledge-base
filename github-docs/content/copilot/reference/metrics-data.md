@@ -33,7 +33,7 @@ Processing new telemetry events and updating a user's `last_activity_at` date ca
 * The retention period for `last_activity_at` data is 90 days. This cannot be modified.
 * After 90 days of no new activity, a user's `last_activity_at` value is set to `nil`.
 
-For more information, see [Updating retention period for `last_activity_at` values on the Copilot user management API to 90 days](https://github.blog/changelog/2025-01-17-updating-retention-period-for-last_activity_at-values-on-the-user-management-api-public-preview-to-90-days/) on the GitHub Blog.
+For more information, see [Updating retention period for `last_activity_at` values on the Copilot user management API to 90 days](https://blog.github.com/changelog/2025-01-17-updating-retention-period-for-last_activity_at-values-on-the-user-management-api-public-preview-to-90-days/) on the GitHub Blog.
 
 ## Copilot activity report
 

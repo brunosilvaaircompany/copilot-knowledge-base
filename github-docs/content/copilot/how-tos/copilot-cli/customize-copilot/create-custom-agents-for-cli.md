@@ -12,7 +12,7 @@ For more information, see [Custom Agents](https://docs.github.com/en/copilot/con
 
 ## Creating a custom agent
 
-Each custom agent is defined by a Markdown file with an `.agent.md` or `.md` extension. You can create these files yourself, or you can add them from within the CLI, as described in the following steps.
+Each custom agent is defined by a Markdown file with an `.agent.md` or `.md` extension. If you write the file yourself, include a `description` in the YAML frontmatter. You can also create the file from within the CLI, as described in the following steps.
 
 1. In interactive mode, enter `/agent`.
 1. Press <kbd>N</kbd> to create a new agent.
@@ -71,9 +71,9 @@ Each custom agent is defined by a Markdown file with an `.agent.md` or `.md` ext
 
 1. Choose which tools your custom agent should have access to.
 
-   By default, custom agents have access to all available tools. If you restrict an agent's access, a `tools` specification is added to the agent file. When an agent runs as a subagent, it cannot use the `ask_user` tool, even if you selected it.
+   By default, custom agents have access to all available tools. If you restrict an agent's access, a `tools` specification is added to the agent file. The CLI can still add default tools to a restricted list. For delegated subagents, add `strict-tools-list: true` to the agent's frontmatter to omit those defaults. This setting does not suppress default tools when you select the agent for the main session. When an agent runs as a subagent, it cannot use the `ask_user` tool, even if you selected it.
 
-1. Restart the CLI to load your new custom agent.
+1. Reopen `/agent` to load your new custom agent.
 
 ## Using a custom agent
 
@@ -156,7 +156,7 @@ First, add a locally hosted model to the CLI. See [Add Llm Models](https://docs.
 
    `include-custom-instructions: true` keeps your repository's instructions in effect for the subagent.
 
-1. Restart the CLI to load the agent. In a session using a cloud model, explicitly delegate a bounded task:
+1. In a session using a cloud model, open `/agent` to load the agent, then close the picker without selecting it. Explicitly delegate a bounded task:
 
    ```copilot
    Use the local-coder agent to add an empty-input test for

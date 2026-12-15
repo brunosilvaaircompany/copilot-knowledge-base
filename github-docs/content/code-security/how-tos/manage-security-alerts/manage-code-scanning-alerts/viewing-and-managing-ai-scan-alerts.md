@@ -1,4 +1,4 @@
-# Viewing and managing AI Scan alerts on your repository''s default branch
+# Viewing and managing AI Scan alerts on your repository's default branch
 
 > [!NOTE]
 > AI Scan for repositories is in public preview and subject to change.

@@ -10,8 +10,7 @@ Copilot features in GitHub Desktop, such as generating commit messages, use the 
 
 If you used GitHub Desktop before multiple accounts were supported, each of your existing repositories is assigned to the account you were signed in to on that host. If you only use one account, nothing changes.
 
-> [!NOTE]
-> The account assigned to a repository doesn't change the name and email address that Git uses as the author of your commits. For more information, see [Configuring Git For GitHub Desktop](https://docs.github.com/en/desktop/configuring-and-customizing-github-desktop/configuring-git-for-github-desktop).
+By default, the account assigned to a repository doesn't change the name and email address on your commits. To use the assigned account's commit identity in GitHub Desktop, select **Use a separate identity for each account** in the **Git** settings pane. The email address on a commit determines its attribution on GitHub, not the account used to push it. See [Configuring Git For GitHub Desktop](https://docs.github.com/en/desktop/configuring-and-customizing-github-desktop/configuring-git-for-github-desktop).
 
 ## Adding another account
 
@@ -197,6 +196,8 @@ When you sign out of an account that has repositories assigned to it, GitHub Des
 {% endwindows %}
 
 If the account’s token is no longer valid and GitHub Desktop removes the account, the repository assignments are kept.
+
+If you use a separate commit identity for each account, signing out does not delete the saved commit name and email address. GitHub Desktop continues using that identity for local commits in repositories that keep their account assignment. Sign in again to authenticate remote operations and check whether commits will be attributed to that account.
 
 ## Further reading
 

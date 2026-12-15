@@ -14,7 +14,7 @@ Create a README template for a new open-source project that includes sections fo
 
 ## Example response
 
-> [!NOTE] The following response is an example. Copilot Chat responses are non-deterministic, so you may get a different response from the one shown here.
+> [!NOTE] The following response is an example. Copilot responses are non-deterministic, so you may get a different response from the one shown here.
 
 
 Copilot will provide you with a structured README template. You can copy the template Copilot Chat provides and customize it further to fit your project's needs.

@@ -138,6 +138,10 @@ From the **Automations** pane in a repository, you can:
 
 To see all of your automations across every repository, and navigate to manage each one, use the Automations view at the user level.
 
+## See it in action
+
+To see complete workflows built from several automations, see [Automate Workflows](https://docs.github.com/en/copilot/tutorials/automate-workflows).
+
 ## Further reading
 
 * [About Automations](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations)

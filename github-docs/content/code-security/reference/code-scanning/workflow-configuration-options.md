@@ -41,6 +41,8 @@ Additionally, when an `on:push` scan returns results that can be mapped to an op
 
 ### Scanning pull requests
 
+When a workflow is triggered by the `pull_request` event, code scanning can upload results for that pull request even if `GITHUB_TOKEN` doesn't have `security-events: write`. This exception doesn't grant the token `security-events: write` for other operations.
+
 The default CodeQL analysis workflow uses the `pull_request` event to trigger a code scan on pull requests targeted against the default branch. The `pull_request` event is not triggered if the pull request was opened from a private fork.
 
 For more information about the `pull_request` event, see [Events That Trigger Workflows](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#pull_request).
@@ -463,7 +465,7 @@ If the configuration file is located in an external private repository and you a
     external-repository-token: {% raw %}${{ secrets.ACCESS_TOKEN }}{% endraw %}
 ```
 
-The settings in the configuration file are written in YAML format.
+The settings in the configuration file are written in YAML format. If the configuration file is invalid or cannot be loaded, the analysis fails.
 
 ### Specifying CodeQL query packs
 

@@ -12,11 +12,11 @@ This article shows you how to set trusted directories, configure access for tool
 
 ## Setting trusted directories
 
-Trusted directories control where Copilot CLI can read, modify, and execute files. Trusting a directory has security implications, see [Security considerations](/copilot/concepts/copilot-surfaces/copilot-cli#security-considerations).
+Trusting a directory lets Copilot CLI load project configuration, such as project MCP server settings. Folder trust is separate from [path permissions](#setting-path-permissions) and sandboxing. For more information, see [Security considerations](/copilot/concepts/copilot-surfaces/copilot-cli#security-considerations).
 
 ### Choosing to trust a directory
 
-When you start a GitHub Copilot CLI session, you'll be asked to confirm that you trust the files in, and below, the directory from which you launched the CLI.
+When you start an interactive GitHub Copilot CLI session in a directory that isn't already trusted, you'll be asked to confirm that you trust the files in, and below, that directory.
 
 You can choose to trust the current directory for:
 
@@ -215,9 +215,11 @@ Path permissions apply to shell commands, file operations (create, edit, view), 
 
 To disable path verification and allow access to any path, use the `--allow-all-paths` option when starting Copilot CLI.
 
-### Disallowing access to the temp directory
+<a name="disallowing-access-to-the-temp-directory"></a>
 
-To disallow access to the temp directory, use `--disallow-temp-dir`.
+### Removing automatic access to the temp directory
+
+To prevent the CLI from automatically granting access to the system temp directory, use `--disallow-temp-dir`. This doesn't deny access granted by other path permissions.
 
 ## Setting URL permissions
 

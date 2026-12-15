@@ -44,7 +44,7 @@ GitHub Support cannot fulfill requests to preserve logs or audit data, extend th
 
 ## Further reading
 
-* [Full exposure: a practical approach to handling sensitive data leaks](https://github.blog/security/full-exposure-a-practical-approach-to-handling-sensitive-data-leaks/) in the GitHub blog
+* [Full exposure: a practical approach to handling sensitive data leaks](https://blog.github.com/security/full-exposure-a-practical-approach-to-handling-sensitive-data-leaks/) in the GitHub blog
 * [GitHub Enterprise Cloud Trust Center](https://ghec.github.trust.page/) for GitHub's security, privacy, and compliance information
-* [GitHub security blog](https://github.blog/security/) for security research, announcements, and best practices from GitHub
+* [GitHub security blog](https://blog.github.com/security/) for security research, announcements, and best practices from GitHub
 * [GitHub Bug Bounty](https://bounty.github.com/) to report a security vulnerability you find in a GitHub product

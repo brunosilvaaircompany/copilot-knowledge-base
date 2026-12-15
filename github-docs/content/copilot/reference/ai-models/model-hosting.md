@@ -17,6 +17,7 @@ Used for:
 * GPT-6.1 Terra
 * GPT-6.2 Astra
 * GPT-6.2 Sol
+* GPT-6.3 Astra
 
 These models are hosted by OpenAI and GitHub's Azure infrastructure.
 

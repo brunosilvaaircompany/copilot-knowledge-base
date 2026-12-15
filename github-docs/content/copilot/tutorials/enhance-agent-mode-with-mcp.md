@@ -214,4 +214,4 @@ In this exercise, you will learn how to:
 ## Further reading
 
 * **MCP fundamentals**: For more information about setting up and configuring MCP servers, see [Extend Copilot Chat With MCP](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/extend-copilot-chat-with-mcp).
-* **Using MCP servers**: For additional ideas on integrating MCP with GitHub Copilot, see [5 ways to transform your workflow using GitHub Copilot and MCP](https://github.blog/ai-and-ml/github-copilot/5-ways-to-transform-your-workflow-using-github-copilot-and-mcp/) on the the GitHub Blog.
+* **Using MCP servers**: For additional ideas on integrating MCP with GitHub Copilot, see [5 ways to transform your workflow using GitHub Copilot and MCP](https://blog.github.com/ai-and-ml/github-copilot/5-ways-to-transform-your-workflow-using-github-copilot-and-mcp/) on the the GitHub Blog.

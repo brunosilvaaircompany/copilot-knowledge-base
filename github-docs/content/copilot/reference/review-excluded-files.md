@@ -67,7 +67,7 @@ Files matching these patterns are also excluded:
 * `**/node_modules/**/*`
 * `**/*.min.js`
 * `**/*.d.ts`
-* `**/coverage/**/*`
+* `coverage/**/*`
 * `**/*.bundle.js`
 * `**/*.map`
 * `**/out/**/*`

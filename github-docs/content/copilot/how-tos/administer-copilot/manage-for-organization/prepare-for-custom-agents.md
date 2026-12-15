@@ -15,7 +15,7 @@ You should understand what Copilot custom agents are and how they work. See [Cus
 
 Organization-level custom agents are stored in the `/agents` directory of your organization's `.github` or `.github-private` repository. Both work the same way and make the custom agents available to all members of the organization, regardless of whether they have access to the repository itself.
 
-For more information on `.github` and `.github-private` repositories, see [Customizing Your Organizations Profile](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile).
+For more information about `.github` and `.github-private` repositories, see [About Dot GitHub Directories And Repositories](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-dot-github-directories-and-repositories).
 
 If you don't already have a suitable repository, follow the steps below to create one. These steps describe creating a `.github-private` repository, but you can also create a `.github` repository by naming it `.github` instead.
 
@@ -23,7 +23,7 @@ If you don't already have a suitable repository, follow the steps below to creat
 1. In the **Choose an owner** {% octicon "triangle-down" aria-hidden="true" aria-label="triangle-down" %} dropdown menu, choose your organization.
 1. Name the repository `.github-private` and write a brief description.
 1. In the visibility dropdown menu, click {% octicon "lock" aria-hidden="true" aria-label="lock" %} **Private**.
-     * Organization members will still be able to use custom agents stored in this repository, regardless of whether they have direct access to the repository itself. Keeping the repository private also avoids conflicts with other features that require `.github-private` to be private, such as the organization member-only profile README.
+     * Organization members will still be able to use custom agents stored in this repository, regardless of whether they have direct access to the repository itself. Keeping the repository private also avoids conflicts with other features that require `.github-private` to be private, such as the organization member-only profile README. See [Customizing Your Organizations Profile](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile#adding-a-member-only-organization-profile-readme).
     * If you want organization members to view and collaborate on the agent profiles directly, consider using a `.github` repository with {% octicon "organization" aria-hidden="true" aria-label="organization" %} **Internal** visibility. If you are an open source organization and want to share the custom agents publicly, select {% octicon "globe" aria-hidden="true" aria-label="globe" %} **Public** visibility.
 
 1. Click **Create repository**.

@@ -28,6 +28,14 @@ Many TOTP apps support cloud backup or key export. If you lose or reset your dev
 
 ## Troubleshooting authentication using text messages
 
+### Resend an SMS code
+
+When signing in to GitHub.com in a browser, follow these steps if you see an SMS-related error:
+
+1. Open **More options** and select **Resend SMS**, if available.
+1. Try resending a couple of times. Delivery isn't guaranteed.
+1. If **Resend SMS** isn't available or you still don't receive a code, see [Recovering your account if troubleshooting doesn't help](#recovering-your-account-if-troubleshooting-doesnt-help).
+
 ### Confirm that you can receive text messages
 
 Make sure your device and cellular plan is capable of receiving Short Message Service (SMS) messages. Some "data-only" phone plans and tablet devices connected to a cellular network may not support receiving text messages. Check with your provider and device manufacturer.

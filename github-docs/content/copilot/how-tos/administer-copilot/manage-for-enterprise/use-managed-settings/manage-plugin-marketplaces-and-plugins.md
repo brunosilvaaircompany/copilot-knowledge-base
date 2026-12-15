@@ -4,7 +4,7 @@ As an enterprise administrator, you can require selected Copilot customizations 
 
 Use the `managed-settings.json` file to configure these controls, make plugin marketplaces available, and require or block specific plugins. For an overview of enterprise managed settings, see [Get Started](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/get-started).
 
-Managed settings always take precedence over repository defaults and member preferences.
+Managed settings always take precedence over organization team defaults, repository defaults, and member preferences.
 
 ## Add marketplaces for enterprise members
 
@@ -130,7 +130,10 @@ Keep any `allowedMcpServers` and `deniedMcpServers` rules you still need. Plugin
 
 ## Making plugins optional
 
-Enterprise-managed settings can only require or block plugins. For project-specific defaults, use the repository's `.github/copilot/settings.json` file. Contributors can override those defaults locally where supported, subject to managed policy. See [CLI Config Dir Reference](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-config-dir-reference#repository-settings-githubcopilotsettingsjson).
+Enterprise-managed settings can only require or block plugins. To enable optional plugins by default, use team or repository defaults:
+
+* Organization team maintainers and organization owners choose default plugins for their team's direct members. Members can turn off these defaults, but cannot override required or blocked plugins. See [Configure Plugins For Organization Teams](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/configure-plugins-for-organization-teams).
+* For project-specific defaults, use the repository's `.github/copilot/settings.json` file. Contributors can override those defaults locally where supported, subject to managed policy. See [CLI Config Dir Reference](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-config-dir-reference#repository-settings-githubcopilotsettingsjson).
 
 ## Monitor plugin usage
 

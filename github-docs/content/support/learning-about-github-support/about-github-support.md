@@ -215,7 +215,7 @@ GitHub Enterprise Support observes these U.S. holidays, although our global supp
 
 ### Holidays in Japan
 
-GitHub Enterprise Support does not provide Japanese-language support on December 28th through January 3rd as well as on the holidays listed in [国民の祝日について - 内閣府](https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html).
+GitHub Enterprise Support does not provide Japanese-language support on December 28th through January 4th as well as on the holidays listed in [国民の祝日について - 内閣府](https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html).
 
 
 

@@ -7,12 +7,12 @@ The `--apple-use-keychain` option is in Apple's standard version of `ssh-add`, w
 To add your SSH private key to the ssh-agent, you can specify the path to the Apple version of `ssh-add`:
 
 ```shell
-/usr/bin/ssh-add --apple-use-keychain ~/.ssh/id_ed25519
+/usr/bin/ssh-add --apple-use-keychain ~/.ssh/id_ecdsa
 ```
 
 > [!NOTE]
 > * The `--apple-use-keychain` option is in Apple's standard version of `ssh-add`. In macOS versions prior to Monterey (12.0), use `-K` instead of `--apple-use-keychain`.
-> * If you created your key with a different name, or if you are adding an existing key that has a different name, replace _id_ed25519_ in the command with the name of your private key file.
+> * If you created your key with a different name, or if you are adding an existing key that has a different name, replace _id_ecdsa_ in the command with the name of your private key file.
 
 
 ## Further reading

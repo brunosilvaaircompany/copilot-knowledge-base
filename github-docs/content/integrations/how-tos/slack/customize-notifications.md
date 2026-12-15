@@ -121,7 +121,7 @@ When you are subscribed to "workflows", the following functionality is available
 
 * If something fails, you can choose to rerun the workflow in place and you can also enable debug logs if needed.
 
->[!NOTE] After 2025-03-10 (GHES version 3.17) you will no longer be notified about the progress of individual workflow jobs. See the [GitHub changelog](https://github.blog/changelog/2025-02-03-deprecation-of-real-time-github-actions-workflow-job-events-in-slack-and-microsoft-teams-apps/) for more details.
+>[!NOTE] After 2025-03-10 (GHES version 3.17) you will no longer be notified about the progress of individual workflow jobs. See the [GitHub changelog](https://blog.github.com/changelog/2025-02-03-deprecation-of-real-time-github-actions-workflow-job-events-in-slack-and-microsoft-teams-apps/) for more details.
 
 ### Workflow notification filters
 

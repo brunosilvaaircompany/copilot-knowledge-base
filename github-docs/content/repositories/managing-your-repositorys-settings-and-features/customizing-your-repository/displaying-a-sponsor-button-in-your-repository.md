@@ -21,6 +21,8 @@ Platform | Syntax
 [thanks.dev](https://thanks.dev/) | `thanks_dev: u/gh/USERNAME`
 Custom URL | `custom: LINK1` or `custom: [LINK1, LINK2, LINK3, LINK4]`
 
+Use a complete `http://` or `https://` URL for each custom funding link to prevent it from being interpreted as a relative path.
+
 For Tidelift, use the `platform-name/package-name` syntax with the following platform names.
 
 Language | Platform name
@@ -38,7 +40,7 @@ Here's an example `FUNDING.yml` file:
 github: [octocat, surftocat]
 patreon: octocat
 tidelift: npm/octo-package
-custom: ["https://www.paypal.me/octocat", octocat.com]
+custom: ["https://www.paypal.me/octocat", "https://octocat.com"]
 ```
 
 > [!NOTE]
@@ -68,7 +70,7 @@ Anyone with admin permissions can enable a sponsor button in a repository.
 
 1. Below the commit message fields, decide whether to add your commit to the current branch or to a new branch. If your current branch is the default branch, you should choose to create a new branch for your commit and then create a pull request. For more information, see [Creating A Pull Request](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request).
 
-   ![Screenshot of a GitHub pull request showing a radio button to commit directly to the main branch or to create a new branch. New branch is selected.](/assets/images/help/repository/choose-commit-branch.png)
+   ![Screenshot of the options to commit to the current branch or create a new branch. The new branch option is selected.](/assets/images/help/repository/choose-commit-branch.png)
 
 1. Click **Commit changes** or **Propose changes**.
 
@@ -76,4 +78,4 @@ Anyone with admin permissions can enable a sponsor button in a repository.
 ## Further reading
 
 * [About GitHub Sponsors For Open Source Contributors](https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/about-github-sponsors-for-open-source-contributors)
-* [FAQ with the GitHub Sponsors team](https://github.blog/2019-06-12-faq-with-the-github-sponsors-team/) on the GitHub Blog
+* [FAQ with the GitHub Sponsors team](https://blog.github.com/2019-06-12-faq-with-the-github-sponsors-team/) on the GitHub Blog

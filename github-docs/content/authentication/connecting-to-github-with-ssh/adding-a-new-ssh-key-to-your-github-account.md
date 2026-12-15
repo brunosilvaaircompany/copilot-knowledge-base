@@ -42,8 +42,8 @@ After adding a new SSH authentication key to your account on your GitHub Enterpr
    {% mac %}
 
    ```shell
-   $ pbcopy < ~/.ssh/id_ed25519.pub
-   # Copies the contents of the id_ed25519.pub file to your clipboard
+   $ pbcopy < ~/.ssh/id_ecdsa.pub
+   # Copies the contents of the id_ecdsa.pub file to your clipboard
    ```
 
    > [!TIP]
@@ -53,8 +53,8 @@ After adding a new SSH authentication key to your account on your GitHub Enterpr
    {% windows %}
 
    ```shell
-   $ clip < ~/.ssh/id_ed25519.pub
-   # Copies the contents of the id_ed25519.pub file to your clipboard
+   $ clip < ~/.ssh/id_ecdsa.pub
+   # Copies the contents of the id_ecdsa.pub file to your clipboard
    ```
 
    > [!NOTE]
@@ -62,16 +62,16 @@ After adding a new SSH authentication key to your account on your GitHub Enterpr
    > * On newer versions of Windows that use the Windows Terminal, or anywhere else that uses the PowerShell command line, you may receive a `ParseError` stating that `The '&lt;' operator is reserved for future use.` In this case, the following alternative `clip` command should be used:
    >
    > ```shell
-   > $ cat ~/.ssh/id_ed25519.pub | clip
-   > # Copies the contents of the id_ed25519.pub file to your clipboard
+   > $ cat ~/.ssh/id_ecdsa.pub | clip
+   > # Copies the contents of the id_ecdsa.pub file to your clipboard
    > ```
 
    {% endwindows %}
    {% linux %}
 
    ```shell
-   $ cat ~/.ssh/id_ed25519.pub
-   # Then select and copy the contents of the id_ed25519.pub file
+   $ cat ~/.ssh/id_ecdsa.pub
+   # Then select and copy the contents of the id_ecdsa.pub file
    # displayed in the terminal to your clipboard
    ```
 
@@ -120,7 +120,7 @@ gh ssh-key add KEY-FILE --title "personal laptop"
 If you generated your SSH key by following the instructions in [Generating A New SSH Key And Adding It To The SSH Agent](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent), you can add the key to your account with this command.
 
 ```shell
-gh ssh-key add ~/.ssh/id_ed25519.pub --type signing
+gh ssh-key add ~/.ssh/id_ecdsa.pub --type signing
 ```
 
 {% endcli %}

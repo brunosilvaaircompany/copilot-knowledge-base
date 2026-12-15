@@ -46,13 +46,20 @@ In cluster setups, we recommend using multi-data disks for MySQL only. Configure
 
 ## Setting up multiple data disks and data paths
 
+
+You can set up multiple data disks in two ways:
+
+* **On a running instance:** Use the administrative shell to initialize additional disks and migrate MySQL, repositories, or logs. This works for standalone, high availability, and cluster topologies.
+* **During initial setup, for MySQL only:** Use the Management Console to select a disk for MySQL before a new standalone instance is initialized.
+
+
 ### Prerequisites
 
 * We recommend taking a recent backup of your data before getting started.
 * Create a test environment to try the feature.
   * We recommend testing the feature in a non-production environment before using it in production.
 
-### Instructions
+### Adding data disks to a running instance
 
 In cluster topologies, repeat these steps on each node that runs MySQL, and migrate MySQL only.
 
@@ -149,6 +156,47 @@ In cluster topologies, repeat these steps on each node that runs MySQL, and migr
 
    Keeping these folders during testing allows you to roll back in an emergency. After sufficient testing, you should remove those backup folders to free up space.
 
+
+
+### Adding a MySQL data disk during initial setup
+
+When you set up a new instance, you can use the Management Console to store MySQL data on an additional disk. You don't need to migrate MySQL data later from the administrative shell.
+
+This option has the following limitations:
+
+* It applies to MySQL only. To move repositories or logs, add disks to a running instance instead.
+* It's only available when you set up a new standalone instance. You can't use it on an existing instance or on a cluster node.
+
+To use this option for a high availability replica, enable it when you set up the new instance. Then, to configure the instance as a replica, follow the procedure in [Creating A High Availability Replica](https://docs.github.com/en/admin/monitoring-and-managing-your-instance/configuring-high-availability/creating-a-high-availability-replica), starting at the step where you connect to the replica appliance using SSH.
+
+Before you begin, make sure you have:
+
+* A new GitHub Enterprise Server instance with its root disk and primary data disk attached. See [Setting Up A GitHub Enterprise Server Instance](https://docs.github.com/en/admin/installing-your-enterprise-server/setting-up-a-github-enterprise-server-instance).
+* An additional, blank disk for MySQL. Don't attach this disk until the procedure tells you to. For disk recommendations, see [Resource recommendations](#resource-recommendations).
+
+1. In a browser, navigate to `https://HOSTNAME/setup`, replacing `HOSTNAME` with your instance's hostname or IP address.
+1. At the prompt, upload your license file and set a management console password. For more information, see [Download Your License](https://docs.github.com/en/billing/how-tos/manage-server-licenses/download-your-license).
+
+1. Click **Set up a new instance**.
+1. On the "Configure Actions and Packages" page, complete the required settings, then scroll to "MySQL multi-disk storage". You don't need to enable GitHub Actions or GitHub Packages to use this option.
+1. Select **Enable MySQL multi-disk storage**.
+1. In your cloud provider's or virtualization platform's management console, attach the additional disk to the instance. Keep the root disk and primary data disk attached.
+1. Return to the Management Console and click **Detect / refresh**.
+1. Review the disk selection.
+
+   * If one eligible disk is detected, it's selected automatically.
+   * If several eligible disks are detected, select the disk to use for MySQL.
+
+   Verify that the displayed disk name, size, and identifier match the disk you attached.
+
+   > [!WARNING]
+   > GitHub Enterprise Server initializes the selected disk. Select only a blank disk, not a disk that contains data you need to keep.
+
+1. Click **Save and Continue**. This saves your disk selection and opens the "Settings" page. The instance isn't fully configured yet.
+1. On the "Settings" page, configure your instance's settings, then click **Save settings**.
+
+
+
 ### Guidance for high availability configurations
 
 The following guidance helps reduce downtime in high availability (HA) topologies. If you are using a standalone topology, we do not have similar additional guidance at this time. For cluster topologies, see [Guidance for cluster configurations](#guidance-for-cluster-configurations).
@@ -163,7 +211,7 @@ For HA topologies, the best approach is to stand up a new replica with multiple 
    To plan for the data migration, use `du -sh /data/user/mysql`, `du -sh /data/user/repositories`, `du -sh /var/log`, `du -sh /data/github/current/log`, and `du -sh /data/github/shared/log` on the primary to calculate disk space requirements for the new replica.
    
 
-1. Set up multi-disk on the new HA replica.
+1. Set up multi-disk on the new HA replica. If you only need to move MySQL, you can enable MySQL multi-disk storage when you set up the new instance. See [Adding a MySQL data disk during initial setup](#adding-a-mysql-data-disk-during-initial-setup).
 1. Allow the HA primary to replicate to the replica.
 1. Follow the failover sequence as documented in [Initiating A Failover To Your Replica Appliance](https://docs.github.com/en/admin/monitoring-and-managing-your-instance/configuring-high-availability/initiating-a-failover-to-your-replica-appliance).
 
@@ -210,7 +258,7 @@ This phase does not require maintenance mode, and your cluster continues to serv
 
 After MySQL replication finishes, enable maintenance mode on the new replica. The rest of the cluster continues to serve traffic while you configure multi-disk and migrate MySQL on the new node. Because `ghe-storage-migrate-mysql` starts MySQL, wait until the node has joined the cluster before migrating. The migration takes longer because the node already has a copy of your data, but it is safer than migrating MySQL on the primary.
 
-1. On the new replica, attach the additional disk for MySQL. Then set up multi-disk and migrate MySQL by following the instructions in [Setting up multiple data disks and data paths](#setting-up-multiple-data-disks-and-data-paths).
+1. On the new replica, attach the additional disk for MySQL. Then set up multi-disk and migrate MySQL by following the instructions in [Adding data disks to a running instance](#adding-data-disks-to-a-running-instance).
 
 1. Exit maintenance mode on the new replica.
 

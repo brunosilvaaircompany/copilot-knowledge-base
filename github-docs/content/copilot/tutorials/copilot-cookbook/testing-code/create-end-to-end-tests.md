@@ -70,7 +70,7 @@ If you have an existing test you wish Copilot to use as a model, you can use `#f
 
 ## Example response
 
-> [!NOTE] The following response is an example. Copilot Chat responses are non-deterministic, so you may get a different response from the one shown here.
+> [!NOTE] The following response is an example. Copilot responses are non-deterministic, so you may get a different response from the one shown here.
 
 
 Copilot will respond with an end-to-end test that you can use for your application.

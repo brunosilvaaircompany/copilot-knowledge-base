@@ -45,12 +45,12 @@ One assignment creates one agent session and one pull request for the selected a
 
 ### What happens after you assign an alert
 
-* Copilot typically opens a draft pull request within a few minutes.
+* Copilot typically opens a pull request within a few minutes.
 * The pull request, authored by Copilot, summarizes the fix and validation steps.
 * Review the agent session log for details, and interact with Copilot there.
 * You can also ask Copilot to iterate by mentioning it in a pull request comment.
 
-Copilot validates fixes on a best-effort basis. If it can't validate a fix, or thinks the alert might be a false positive, it says so in the pull request.
+Copilot validates fixes on a best-effort basis. If it can't validate a fix, or thinks the alert might be a false positive, it says so in the pull request. Before you merge, confirm the fix actually resolves the alert. See [Reviewing Agentic Autofix Pull Requests](https://docs.github.com/en/code-security/tutorials/manage-security-alerts/reviewing-agentic-autofix-pull-requests).
 
 You can also assign an alert with the REST API. Set the alert's assignee to `github-agentic-autofix[bot]`. See [Code Scanning](https://docs.github.com/en/rest/code-scanning/code-scanning#update-a-code-scanning-alert).
 

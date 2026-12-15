@@ -17,7 +17,7 @@ For plugin standards, the `managed-settings.json` file can define:
 
 When a user authenticates to Copilot in a supported client, the client queries the `managed-settings.json` file. The policies defined in the file are then applied to the user's session.
 
-Repositories can enable plugins by default, but managed plugin requirements and marketplace restrictions always win. Repository defaults cannot enable a blocked plugin or bypass a marketplace restriction.
+Organization teams and repositories can enable plugins by default, but managed plugin requirements and marketplace restrictions always win. Team and repository defaults cannot enable a blocked plugin or bypass a marketplace restriction.
 
 ## Why use enterprise-managed plugin standards
 

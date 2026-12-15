@@ -105,9 +105,9 @@ For Copilot CLI specifically, you can manage locally stored session data using s
 
 ### Deleting session data
 
-You can delete local session data from your machine and from your synced session history on GitHub.com.
+You can delete session data stored locally on your machine. You can also delete sessions that have been synced to your GitHub account. You can do this in Copilot CLI or on GitHub.com.
 
-Deleting a session with the `/session` slash commands removes it from your local session list and from the session store. For a synced session, `/session delete` also asks whether you want to delete the synced copy.
+Deleting a session with the `/session` slash command, in Copilot CLI, removes it from your local session list and from the session store. For a synced session, `/session delete` also offers **Delete local only**, which keeps the synced copy in your account, or **Delete local and synced data**, which deletes both copies.
 
 Deleting session directories manually from `~/.copilot/session-state/` does not remove the sessions from the session store, so they can still appear in session-history queries and `/chronicle` results.
 

@@ -74,4 +74,4 @@ There are several adjustments you can make to steer Copilot towards more valuabl
 
 ## Stay up-to-date on Copilot's features
 
-New features are regularly added to Copilot to create new abilities, build on existing features, and improve the user experience. To stay up-to-date with Copilot's features, see the [changelog](https://github.blog/changelog/label/copilot/).
+New features are regularly added to Copilot to create new abilities, build on existing features, and improve the user experience. To stay up-to-date with Copilot's features, see the [changelog](https://blog.github.com/changelog/label/copilot/).

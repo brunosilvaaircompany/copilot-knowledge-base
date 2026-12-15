@@ -39,7 +39,7 @@ Enterprise-installed GitHub Apps cannot call every enterprise API, but several A
 
 * Call the enterprise SCIM APIs
 
-Check the [changelog](https://github.blog/changelog/) for updates on new APIs and permissions for GitHub Apps.
+Check the [changelog](https://blog.github.com/changelog/) for updates on new APIs and permissions for GitHub Apps.
 
 
 For more information about available permissions and API endpoints, see [Permissions Required For GitHub Apps](https://docs.github.com/en/rest/authentication/permissions-required-for-github-apps).

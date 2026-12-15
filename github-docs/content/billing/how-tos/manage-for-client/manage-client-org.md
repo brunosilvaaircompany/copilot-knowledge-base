@@ -19,7 +19,7 @@ If your client's organization already has a valid payment method, the plan will 
 
 1. At the top of the page, click **Payment information** {% octicon "arrow-right" aria-hidden="true" aria-label="arrow-right" %}.
 
-   ![Screenshot of the top of the billing settings page. In the "Payment information" box, the "Update payment method" link is outlined in orange.](/assets/images/help/billing/update-payment-method-org.png)
+   ![Screenshot of the top of the billing settings page. The "Payment information" link is outlined in orange.](/assets/images/help/billing/update-payment-method-org.png)
 
 1. Under "Payment method", click **New Card**.
 ![Screenshot of the "Payment method" section. Below some card details, a link, labeled "New Card", is highlighted with an orange outline.](/assets/images/help/billing/billing-new-card-button.png)

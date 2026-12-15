@@ -15,8 +15,6 @@ Enabling the FedRAMP policy restricts users to the following models:
 
 * GPT-4o mini
 * GPT-4o
-* GPT-4.1
-* GPT-5.2
 * GPT-5.3-Codex
 * Claude Haiku 4.5
 * Claude Haiku 5.5

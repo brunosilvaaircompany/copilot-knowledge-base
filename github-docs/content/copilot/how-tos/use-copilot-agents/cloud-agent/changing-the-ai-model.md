@@ -35,6 +35,7 @@ The following options are currently available:
 * GPT-6.1 Terra
 * GPT-6.2 Astra
 * GPT-6.2 Sol
+* GPT-6.3 Astra
 * Grok 4.5
 * Grok 4.6
 * Grok 4.7

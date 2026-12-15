@@ -29,7 +29,7 @@ Regardless of the setting you choose for your instance, clients can continue to 
 
 If you use an SSH certificate authority, connections will fail if the certificate's `valid_after` date is after the cutoff date. For more information, see [About SSH Certificate Authorities](https://docs.github.com/en/organizations/managing-git-access-to-your-organizations-repositories/about-ssh-certificate-authorities).
 
-For more information, see [the GitHub Blog](https://github.blog/2022-06-28-improving-git-protocol-security-on-github-enterprise-server).
+For more information, see [the GitHub Blog](https://blog.github.com/2022-06-28-improving-git-protocol-security-on-github-enterprise-server).
 
 1. SSH into your GitHub Enterprise Server instance. If your instance comprises multiple nodes, for example if high availability or geo-replication are configured, SSH into the primary node. If you use a cluster, you can SSH into any node. Replace HOSTNAME with the hostname for your instance, or the hostname or IP address of a node. For more information, see [Accessing The Administrative Shell SSH](https://docs.github.com/en/enterprise-server@latest/admin/administering-your-instance/administering-your-instance-from-the-command-line/accessing-the-administrative-shell-ssh).
 

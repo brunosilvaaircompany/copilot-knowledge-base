@@ -24,7 +24,7 @@ Find the issues with the feedback label that have the most reactions, and catego
 
 ### Example response
 
-> [!NOTE] The following response is an example. Copilot Chat responses are non-deterministic, so you may get a different response from the one shown here.
+> [!NOTE] The following response is an example. Copilot responses are non-deterministic, so you may get a different response from the one shown here.
 
 
 Copilot lists the issues with the most reactions, and provides a sentiment analysis for each issue. You can use this list to make more informed decisions when you are prioritizing your work.
@@ -66,7 +66,7 @@ Write a feature specification for Issue #426.
 
 ### Example response
 
-> [!NOTE] The following response is an example. Copilot Chat responses are non-deterministic, so you may get a different response from the one shown here.
+> [!NOTE] The following response is an example. Copilot responses are non-deterministic, so you may get a different response from the one shown here.
 
 
 Copilot generates a feature specification, similar to the following.

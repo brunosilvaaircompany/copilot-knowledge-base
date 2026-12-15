@@ -891,6 +891,7 @@ Several events accept an optional `matcher` regex on each hook entry that filter
 | `glob` | Find files by pattern. |
 | `grep` | Search file contents. |
 | `powershell` | Execute shell commands (Windows). Does not appear under cloud agent (Linux sandbox). |
+| `run_program` | Run a program that calls other tools. Hooks also run for each tool call that the program makes. Copilot CLI only, when programmatic tool calling is turned on. See [Programmatic Tool Calling](https://docs.github.com/en/copilot/concepts/prompting-and-context/programmatic-tool-calling#programs-and-hooks). |
 | `task` | Run subagent tasks. |
 | `view` | Read file contents. |
 | `web_fetch` | Fetch web pages. |

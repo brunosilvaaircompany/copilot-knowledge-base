@@ -57,3 +57,20 @@ Missing data can't be backfilled, because activity from affected versions doesn'
 Some of this activity was counted as Copilot CLI activity instead, which can inflate Copilot CLI metrics. This clears up as developers update the affected IDEs, but earlier Copilot CLI metrics can't be corrected. Copilot CLI users don't need to update.
 
 This issue affects only how activity is attributed in usage metrics. Billing is not affected.
+
+## Copilot CLI and Copilot app requirements
+
+Older versions may omit events that usage metrics rely on or attribute activity to the wrong client.
+
+| Client | Minimum product version |
+|:--|:--|
+| Copilot CLI | 1.0.97 |
+| Copilot app | 1.1.30 |
+
+Keep Copilot CLI and the Copilot app current, and use device management tooling to enforce these minimum versions where possible. These minimums are separate from the IDE attribution issue above, which doesn't require Copilot CLI updates.
+
+These minimums address known telemetry issues but don't guarantee complete reporting.
+
+In per-user reports, CLI and app metrics include `last_known_cli_version` and `last_known_app_version` when available. Use these fields to identify developers who need to update.
+
+Missing versions are unknown, not zero usage or evidence that a user is below the minimum. Updating clients does not recover missing historical telemetry.

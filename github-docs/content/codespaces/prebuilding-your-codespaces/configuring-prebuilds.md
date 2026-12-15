@@ -31,7 +31,7 @@ For repositories owned by an organization, you can set up prebuilds if the organ
 
 1. In the "Prebuild configuration" section of the page, click **Set up prebuild**.
 
-   ![Screenshot of the "Prebuild configuration" section of the "Codespaces" settings page, showing the "Set up prebuilds" button.](/assets/images/help/codespaces/prebuilds-set-up.png)
+   ![Screenshot of the "Prebuild configuration" section of the "Codespaces" settings page, showing the "Set up prebuild" button.](/assets/images/help/codespaces/prebuilds-set-up.png)
 
 1. Choose the branch for which you want to set up prebuilds.
 
@@ -60,13 +60,13 @@ For repositories owned by an organization, you can set up prebuilds if the organ
 
    * **Scheduled** - With this setting, you can have your prebuilds updated on a custom schedule that's defined by you. This can reduce consumption of GitHub Actions minutes, however, with this option, codespaces may be created that do not use the latest dev container configuration changes.
 
-   ![Screenshot of the "Prebuild triggers" settings. The "Scheduled" option is selected and set to "Every day" at "1pm" and "3:30pm."](/assets/images/help/codespaces/prebuilds-triggers.png)
+   ![Screenshot of the "Prebuild triggers" settings. The "Scheduled" option is selected and set to "Every day" at "1:00 PM" and "3:30 AM."](/assets/images/help/codespaces/prebuilds-triggers.png)
 
-1. Optionally, select **Reduce prebuild available to only specific regions** to create prebuilds only in specified regions. Select the regions in which you want prebuilds to be available.
+1. Optionally, select **Reduce prebuild availability to only specific regions** to create prebuilds only in specified regions. Select the regions in which you want prebuilds to be available.
 
    By default, prebuilds are created in all of the available regions, incurring storage charges per prebuild.
 
-   ![Screenshot of the "Region availability" settings. "Reduce prebuild available to only specific regions" is selected with two regions selected.](/assets/images/help/codespaces/prebuilds-regions.png)
+   ![Screenshot of the "Region availability" settings. "Reduce prebuild availability to only specific regions" is selected with two regions selected.](/assets/images/help/codespaces/prebuilds-regions.png)
 
    > [!NOTE]
    > * The prebuild in each region incurs individual storage charges. You should, therefore, only enable prebuilds for regions in which you know they'll be used.
@@ -111,7 +111,7 @@ For repositories owned by an organization, you can set up prebuilds if the organ
 
 After you create a prebuild configuration it is listed on the GitHub Codespaces page of your repository settings. A GitHub Actions workflow is queued and then run to create prebuilds in the regions you specified, based on the branch and dev container configuration file you selected.
 
-![Screenshot of the list of prebuild configurations. One prebuild is listed, labeled "Currently running." To the right of it is a "See output" button.](/assets/images/help/codespaces/prebuild-configs-list.png)
+![Screenshot of the list of prebuild configurations. One prebuild is listed, labeled "Currently Running." To the right of it is a "See output" button.](/assets/images/help/codespaces/prebuild-configs-list.png)
 
 For information about editing and deleting prebuild configurations, see [Managing Prebuilds](https://docs.github.com/en/codespaces/prebuilding-your-codespaces/managing-prebuilds).
 

@@ -15,7 +15,7 @@ GitHub Education is a portal from which you can access your GitHub Education ben
   * Apply for free [GitHub Team](/get-started/learning-about-github/githubs-plans), which allows unlimited users and private repositories. For more information, see [Apply To GitHub Education As A Teacher](https://docs.github.com/en/education/about-github-education/github-education-for-teachers/apply-to-github-education-as-a-teacher).
 
 * View an overview of your active [GitHub Classroom](https://classroom.github.com), including recent assignments and your class's progress at a glance, as well as links to GitHub Classroom.
-* View and interact with [GitHub Discussions](https://github.com/orgs/community/discussions/categories/github-education) posted by your peers from around the world to discuss current trends in technology education, and see the latest posts from our [GitHub Education blog](https://github.blog/category/education/).
+* View and interact with [GitHub Discussions](https://github.com/orgs/community/discussions/categories/github-education) posted by your peers from around the world to discuss current trends in technology education, and see the latest posts from our [GitHub Education blog](https://blog.github.com/category/education/).
 * See student events curated by GitHub Education and student leaders.
 * Stay in the know on what the student community is interested in by rewatching recent [Campus TV](https://www.twitch.tv/githubeducation) episodes. Campus TV is created by GitHub and student community leaders and can be watched live or on demand.
 * Request a GitHub swag bag with educational materials and goodies for your students.

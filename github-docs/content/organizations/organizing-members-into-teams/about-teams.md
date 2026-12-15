@@ -48,14 +48,14 @@ Each team has its own page within an organization. On a team's page, you can vie
 
 
 > [!NOTE]
-> Team Discussions are retired. You can read more about this on the [GitHub Blog](https://github.blog/changelog/2023-02-08-sunset-notice-team-discussions/).
+> Team Discussions are retired. You can read more about this on the [GitHub Blog](https://blog.github.com/changelog/2023-02-08-sunset-notice-team-discussions/).
 >
 > You can use GitHub Discussions to create organization-level discussions. For more information about GitHub Discussions, see [Discussions](https://docs.github.com/en/discussions).
 
 {% elsif ghes %}
 
 > [!NOTE]
-> Team Discussions are now retired. You can read more about this on the [GitHub Blog](https://github.blog/changelog/2023-02-08-sunset-notice-team-discussions/).
+> Team Discussions are now retired. You can read more about this on the [GitHub Blog](https://blog.github.com/changelog/2023-02-08-sunset-notice-team-discussions/).
 >
 > You can use GitHub Discussions to create organization-level discussions. For more information aboutGitHub Discussions, see [Discussions](https://docs.github.com/en/discussions).
 

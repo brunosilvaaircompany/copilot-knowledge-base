@@ -94,7 +94,7 @@ For example, you can enable any Advanced Security feature with your infrastructu
         * Enter the following command:
 
            ```shell copy
-           ghe-config app.secret-scanning.validity-checks-available-on-instance true`
+           ghe-config app.secret-scanning.validity-checks-available-on-instance true
            ```
 
          * To check whether outbound connection is possible, use:

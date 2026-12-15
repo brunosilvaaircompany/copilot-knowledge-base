@@ -25,7 +25,7 @@ Analyze this code for potential security vulnerabilities and suggest fixes.
 
 ## Example response
 
-> [!NOTE] The following response is an example. Copilot Chat responses are non-deterministic, so you may get a different response from the one shown here.
+> [!NOTE] The following response is an example. Copilot responses are non-deterministic, so you may get a different response from the one shown here.
 
 
 Copilot responds with an explanation of the vulnerability, and suggested changes to the code to fix it.

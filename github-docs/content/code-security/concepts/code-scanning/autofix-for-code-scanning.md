@@ -7,7 +7,7 @@ Agentic Autofix and Copilot Autofix solve different problems:
 * Use agentic autofix when you want Copilot to investigate and fix one or more alerts for you, end to end.
 * Use Copilot Autofix when you want a single suggested code change for one alert that you review and apply yourself.
 
-With agentic autofix, you assign one or more alerts to Copilot. It explores the codebase, generates a fix, and validates the changes. Then it opens a draft pull request containing the proposed fix.
+With agentic autofix, you assign one or more alerts to Copilot. It explores the codebase, generates a fix, and validates the changes. Then it opens a pull request containing the proposed fix.
 
 With Copilot Autofix, GitHub generates a single suggested code change for one supported alert. You can use this suggestion to create a pull request yourself.
 
@@ -27,16 +27,16 @@ If agentic autofix isn't enabled for a repository, you can still use Copilot Aut
 
 ## Using agentic autofix
 
-Use agentic autofix when you want Copilot to investigate one or more alerts and prepare a draft pull request. You can assign agentic autofix alerts from the repository backlog or a security campaign. Each assignment starts an agent session. The session explores the codebase beyond the affected file, then generates and validates a fix. It opens a pull request with the changes. See [Resolve Alerts](https://docs.github.com/en/code-security/how-tos/manage-security-alerts/manage-code-scanning-alerts/resolve-alerts#fixing-alerts-with-copilot).
+Use agentic autofix when you want Copilot to investigate one or more alerts and prepare a pull request. You can assign agentic autofix alerts from the repository backlog or a security campaign. Each assignment starts an agent session. The session explores the codebase beyond the affected file, then generates and validates a fix. It opens a pull request with the changes. See [Resolve Alerts](https://docs.github.com/en/code-security/how-tos/manage-security-alerts/manage-code-scanning-alerts/resolve-alerts#fixing-alerts-with-copilot).
 
 Keep the following in mind:
 
 * For details on enabling agentic autofix at the organization, enterprise, or repository level, see [Managing Access To Agentic Autofix For Code Scanning](https://docs.github.com/en/code-security/how-tos/manage-security-alerts/manage-code-scanning-alerts/managing-access-to-agentic-autofix-for-code-scanning).
 * Agentic Autofix consumes Code Security AI Credits and GitHub Actions minutes. See [GitHub Advanced Security](https://docs.github.com/en/billing/concepts/product-billing/github-advanced-security#how-ai-feature-usage-is-billed).
 * Copilot uses the custom instructions that apply when it generates a fix. See [Add Custom Instructions](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions).
-* Agentic Autofix works on a best-effort basis. Copilot validates fixes by re-running CodeQL with the code scanning query suite. It can't confirm fixes for alerts from custom CodeQL queries, the `security-extended` CodeQL query suite, or code scanning alerts from third-party tools.
+* Agentic Autofix works on a best-effort basis. Copilot validates fixes by running CodeQL with the `code-scanning` query suite. It can't confirm fixes for alerts from custom CodeQL queries, the `security-extended` CodeQL query suite, or code scanning alerts from third-party tools.
 
-Always review and test the generated changes before you merge the pull request.
+Always review and test the generated changes before you merge the pull request. See [Reviewing Agentic Autofix Pull Requests](https://docs.github.com/en/code-security/tutorials/manage-security-alerts/reviewing-agentic-autofix-pull-requests).
 
 ## Using Copilot Autofix
 

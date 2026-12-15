@@ -32,7 +32,7 @@ How can I handle API rate limits within get_weather().
 
 ## Example response
 
-> [!NOTE] The following response is an example. Copilot Chat responses are non-deterministic, so you may get a different response from the one shown here.
+> [!NOTE] The following response is an example. Copilot responses are non-deterministic, so you may get a different response from the one shown here.
 
 
 Copilot might suggest code that implements a retry mechanism with exponential backoff to limit the frequency of retry attempts.

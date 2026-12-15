@@ -259,7 +259,13 @@ In addition, Dependabot supports updates to `pyproject.toml` files if they follo
 
 ### pnpm
 
-When pnpm writes `pnpm-lock.yaml` as two YAML documents, the dependency graph does not detect the dependencies in that file. This is the default format for pnpm 12 projects that pin a pnpm version. Dependabot version updates still work, but Dependabot alerts and Dependabot security updates are not created for those dependencies, and existing alerts for them may close.
+
+
+When pnpm writes `pnpm-lock.yaml` as two YAML documents, the dependency graph detects direct and transitive application dependencies in the second document. This is the default format for pnpm 12 projects that pin a pnpm version.
+
+If the dependency graph still shows stale results, refresh Dependabot alerts to rebuild the graph. See [Dependency Graph Errors](https://docs.github.com/en/code-security/reference/supply-chain-security/troubleshoot-dependabot/dependency-graph-errors#my-dependencies-dont-look-right-what-can-i-do).
+
+
 
 
 

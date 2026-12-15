@@ -62,7 +62,7 @@ While this is functional, it lacks clarity and robustness. The intent of types a
 
 Copilot would review the code and may make the following comment and code suggestion.
 
-> [!NOTE] The following response is an example. Copilot Chat responses are non-deterministic, so you may get a different response from the one shown here.
+> [!NOTE] The following response is an example. Copilot responses are non-deterministic, so you may get a different response from the one shown here.
 
 
 ```copilot

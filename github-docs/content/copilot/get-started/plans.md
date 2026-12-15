@@ -77,7 +77,7 @@ With these plans you'll receive access to the following features and capabilitie
 > [!NOTE]
 > * Copilot Free plans are only available to individual developers who don't have access to Copilot through an organization or enterprise.
 > * Verified teachers and maintainers of popular open source projects may be eligible for free access to Copilot Pro.
-> * Users on paid plans have access to Copilot in the cloud, subject to applicable organization and enterprise policies. Copilot Free users can continue to use Copilot Chat on GitHub.com and GitHub Mobile, and can upgrade to a paid plan to access Copilot in the cloud.
+> * Copilot in the cloud is available on all plans, including Copilot Free, subject to applicable organization and enterprise policies.
 
 ### GitHub AI Credits allowance by plan
 

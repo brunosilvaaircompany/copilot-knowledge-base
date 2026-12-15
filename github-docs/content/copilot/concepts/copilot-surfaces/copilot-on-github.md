@@ -4,10 +4,6 @@ On the GitHub website and GitHub Mobile, GitHub Copilot can answer questions abo
 
 With the new **Copilot in the cloud** experience, you can move between web or mobile and local clients (Copilot app, VS Code, or Copilot CLI), working with and steering Copilot in the same session.
 
-> [!NOTE]
-> Starting October 28, 2026, the new Copilot in the cloud experience on GitHub.com and GitHub Mobile is available to users with a paid Copilot plan, subject to applicable organization and enterprise policies. Users on Copilot Free plans will continue to use the old Copilot Chat experience.
-
-
 This article explains both the newer Copilot in the cloud experience and the older Copilot cloud agent plus Copilot Chat experience. For a quick overview of what's changing, see [Comparison of the two experiences](#comparison-of-the-two-experiences).
 
 ## How Copilot helps on GitHub.com and GitHub Mobile

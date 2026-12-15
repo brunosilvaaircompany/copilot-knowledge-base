@@ -76,6 +76,7 @@ Choosing a larger context window or higher reasoning will impact AI credits cons
 | GPT-6.1 Terra | {% octicon "check" aria-label="Supported" %}  | {% octicon "check" aria-label="Supported" %}  |
 | GPT-6.2 Astra | {% octicon "check" aria-label="Supported" %} | {% octicon "check" aria-label="Supported" %} |
 | GPT-6.2 Sol | {% octicon "check" aria-label="Supported" %} | {% octicon "check" aria-label="Supported" %} |
+| GPT-6.3 Astra | {% octicon "check" aria-label="Supported" %} | {% octicon "check" aria-label="Supported" %} |
 | Kimi K3 | {% octicon "check" aria-label="Supported" %} | {% octicon "check" aria-label="Supported" %} |
 | MAI Code 2 | {% octicon "check" aria-label="Supported" %} | {% octicon "check" aria-label="Supported" %} |
 | MAI Code 2 Flash | {% octicon "check" aria-label="Supported" %} | {% octicon "check" aria-label="Supported" %} |
@@ -122,6 +123,7 @@ Some Copilot models require minimum versions of supported IDEs or Copilot extens
 | GPT-6.1 Terra        | TBD | TBD | TBD | TBD | TBD |
 | GPT-6.2 Astra        | TBD | TBD | TBD | TBD | TBD |
 | GPT-6.2 Sol          | TBD | TBD | TBD | TBD | TBD |
+| GPT-6.3 Astra        | `v1.148` | `17.14.19` | TBD | TBD | TBD |
 | Claude Opus 5.5      | TBD | `17.14.6` | TBD | TBD | TBD |
 | Claude Sonnet 5  | `v1.124` | `17.14.6` | TBD | TBD | TBD |
 | Claude Sonnet 5.5 | TBD | `17.14.6` | TBD | TBD | TBD |

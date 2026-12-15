@@ -38,7 +38,7 @@ Given the criteria in Issue #753, list options for implementation and tradeoffs 
 
 ## Example response
 
-> [!NOTE] The following response is an example. Copilot Chat responses are non-deterministic, so you may get a different response from the one shown here.
+> [!NOTE] The following response is an example. Copilot responses are non-deterministic, so you may get a different response from the one shown here.
 
 
 Copilot lists several different options for implementing this dashboard, along with tradeoffs for each option. Then it makes a recommendation.

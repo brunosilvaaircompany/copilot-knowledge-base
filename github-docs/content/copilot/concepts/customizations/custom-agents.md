@@ -30,7 +30,6 @@ In an IDE, using a custom agent directly in chat is different from delegating a 
 You do not need to define a custom agent for every specialist task. Copilot CLI includes built-in agents that the main agent can use for common work:
 
 * `explore` for codebase exploration
-* `task` for command execution
 * `general-purpose` for work requiring a separate agent context
 * `code-review` for reviewing changes
 * `research` for research
