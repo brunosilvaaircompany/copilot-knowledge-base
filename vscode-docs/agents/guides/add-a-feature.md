@@ -110,4 +110,4 @@ You now have a reviewed, tested feature whose plan, code edits, and verification
 ## Next steps
 
 * [Adapt agents to your project with instructions and skills](customize-copilot-guide.md).
-* [Run independent tasks in separate worktrees](delegate-two-tasks.md).
+* [Run independent tasks in parallel](parallel-agent-tasks.md).

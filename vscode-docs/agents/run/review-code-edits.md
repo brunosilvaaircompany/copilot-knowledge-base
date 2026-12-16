@@ -175,7 +175,7 @@ When a language shares a brace-grouped default key, disabling that key turns it 
 
 You can ask the agent to revise its work from any review workflow. Send a follow-up prompt, edit the files directly, or provide inline feedback in the {% data variables.copilot.agents_window %}.
 
-To act on existing review feedback or failing checks without switching conversations, use [Fix Checks and Address Comments in the sessions list](sessions/organize-sessions.md#fix-checks-and-address-comments-from-the-sessions-list).
+To act on existing review feedback or failing checks, see [Address review comments and failing CI checks](../guides/review-pull-request.md#4-address-review-comments-and-failing-ci-checks).
 
 ### Provide inline feedback to the agent
 
@@ -191,7 +191,7 @@ The agent reads your comments, makes the requested edits, and resolves each comm
 
 `feature(agents-window-pr-comments)`
 
-In the {% data variables.copilot.agents_window %}, publish review comments to a session's open {% data variables.product.prodname_github %} pull request when it uses the {% data variables.product.prodname_copilot_short %} or Claude harness, or the [experimental Codex integration](agent-harnesses.md#codex).
+In the {% data variables.copilot.agents_window %}, publish review comments to a session's open {% data variables.product.prodname_github %} pull request when it uses the {% data variables.product.prodname_copilot_short %}, Claude, or [Codex](agent-harnesses.md#codex) harness.
 
 1. Enable the `setting(chat.experimental.agentsWindowPRComments)` setting.
 
@@ -227,6 +227,12 @@ You can also enter `/rubber-duck <question>`, such as `/rubber-duck What edge ca
 **NOTE:** Rubber Duck requires a Claude or GPT model in the main session and an available complementary model. The additional model pass adds latency and model usage.
 
 Learn more about the [Rubber Duck agent](https://docs.github.com/en/copilot/concepts/agents/copilot-cli/rubber-duck).
+
+### Detect secrets with security review (Preview)
+
+When running an agentic security review with `/security-review` in [{% data variables.product.prodname_copilot_short %} harness sessions](agent-harnesses.md#copilot), enable `setting(chat.copilot.securityReview.secretDetection.enabled)` (off by default) to also scan for credentials without a recognizable token format, such as passwords, using {% data variables.product.prodname_github %}'s secret detection model.
+
+The setting applies to new and resumed sessions and requires preview features to be allowed by your organization. Secret detection consumes AI credits under the Secret Protection AI Credit SKU. Learn more about [secret scanning](https://docs.github.com/code-security/concepts/secret-security/secret-scanning).
 
 <a name="edit-requests-and-restore-checkpoints"></a>
 
@@ -303,6 +309,6 @@ For Local harness sessions, use `setting(chat.editing.autoAcceptDelay)` to autom
 
 ## Related resources
 
-* [Delegate two tasks without mixing their changes](../guides/delegate-two-tasks.md)
+* [Work on tasks in parallel with agents](../guides/parallel-agent-tasks.md)
 * [Agent sessions](sessions/manage-sessions.md)
 * [Security considerations for using AI in {% data variables.product.prodname_vscode_shortname %}](security.md)

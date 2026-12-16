@@ -31,6 +31,7 @@ New to AI coding? Start by exploring your own code without changing it, or use a
 </div>
 
 * **Already use AI coding tools:** Follow the [experienced-agent fast track](#experienced-agent-fast-track) to bring your workflow to your own repository.
+* **Have a specific question or workflow snag:** Jump to [common questions and scenarios](#common-questions-and-scenarios) for direct answers and recovery steps.
 * **Need a quick single-function edit:** Try a [focused edit with inline chat](../../chat/inline-chat.md#try-a-focused-edit) without starting an agent task.
 * **Want a prompt to adapt:** Browse the [prompt examples](prompt-examples.md) for common coding tasks.
 * **Not sure which AI feature to use:** Check the [AI features cheat sheet](../reference/ai-features-cheat-sheet.md#choose-a-feature) to match a task to its feature and first action.
@@ -67,7 +68,7 @@ To reproduce a defect with a regression test, see [Debug and fix a bug](fix-a-bu
 |---|---|---|
 | [Adapt agents to your project](customize-copilot-guide.md) | Add project instructions for a convention the agent keeps missing, then compare the result on the same task. | Your repository. Works with {% data variables.product.prodname_copilot_short %}, {% data variables.product.prodname_anthropic_claude_short %}, or {% data variables.product.prodname_openai_codex_short %}. |
 | [Set up a context engineering workflow](context-engineering-guide.md) | Combine custom instructions, Agent Skills, and planning and TDD custom agents for repeatable feature delivery. | Your repository, {% data variables.product.prodname_copilot_short %} in the {% data variables.copilot.chat_view %} or {% data variables.copilot.agents_window %}. |
-| [Run independent tasks in parallel](delegate-two-tasks.md) | Work in separate Git worktrees, review each result, then integrate and retest. Complete one agent task first. | Your Git repository with tests, {% data variables.product.prodname_copilot_short %} in the {% data variables.copilot.agents_window %}. |
+| [Work on tasks in parallel](parallel-agent-tasks.md) | Choose the right interface and isolation for parallel work in one repository or across multiple projects. Complete one agent task first. | One or more Git repositories with tests, {% data variables.product.prodname_copilot_short %} in the {% data variables.copilot.agents_window %} or {% data variables.copilot.chat_view %}. |
 | [Continue a cloud session in your terminal](../cloud-continuity-tutorial.md) `feature(cloud-sessions)` | Explore a repository in the cloud, then continue the same session in your terminal. | Your private repository, cloud session access, and {% data variables.copilot.copilot_cli_short %}. |
 
 ## Improve results and recover
@@ -78,6 +79,21 @@ To reproduce a defect with a regression test, see [Debug and fix a bug](fix-a-bu
 | [Get an agent back on track](get-agent-back-on-track.md) | Decide whether to steer a request, recover unwanted changes, or reset conversation context. | Any workspace, {% data variables.product.prodname_copilot_short %} in the {% data variables.copilot.chat_view %} or {% data variables.copilot.agents_window %}. |
 | [Reduce AI credit usage](optimize-usage.md) | Compare model costs and results, focus context, and scope tools to reduce unnecessary usage. | Any workspace, {% data variables.product.prodname_copilot_short %} in the {% data variables.copilot.chat_view %} or {% data variables.copilot.agents_window %}. |
 
+## Common questions and scenarios
+
+Use this table to jump straight to answers for common AI workflow questions and recurring snags:
+
+| Question or scenario | Where to start |
+|---|---|
+| **The agent keeps ignoring my custom instructions.** | [Check customization diagnostics](../agent-troubleshooting/troubleshooting.md#check-customization-diagnostics) to verify discovery and activation, and review [model-driven versus deterministic behavior](../concepts/customization.md#model-driven-vs-deterministic-behavior) to move hard requirements to hooks or linters. |
+| **I'm not sure whether to use instructions, skills, custom agents, hooks, or MCP.** | Use the [customization decision table](../../agent-customization/overview.md#choose-how-to-customize) or compare [customization building blocks](../concepts/customization.md#customization-building-blocks) to pick the smallest option that fits. |
+| **The agent produced almost-right code or edited too many files.** | [Watch for almost-right changes](../best-practices.md#watch-for-almost-right-changes), [review and revert agent changes](../run/review-code-edits.md#choose-your-review-approach), or [choose a recovery action](get-agent-back-on-track.md#choose-a-recovery-action) to steer a running turn or restore a checkpoint. |
+| **I'm working in a large repository or monorepo.** | Start with a bounded component, exclude noisy folders, and scope the workspace using [large-codebase best practices](../best-practices.md#work-with-large-codebases) and [search exclusion settings](../reference/workspace-context.md#improve-agent-search-with-exclusion-settings). |
+| **Responses get worse in long chats, or context feels stale.** | Follow [keep sessions focused](../best-practices.md#keep-sessions-focused) to decide when to compact context with `/compact` or start a fresh chat. |
+| **I'm running low on AI credits or hitting rate limits.** | Follow [Reduce AI credit usage](optimize-usage.md) to trim context and compare model costs. Check [rate-limit guidance](../agent-troubleshooting/faq.md#my-request-is-rate-limited) if requests are blocked while monthly credits remain. |
+| **I need safe defaults before running agents on a sensitive repository.** | Review the [recommended security baseline](../run/security.md#recommended-security-baseline) and confirm Workspace Trust, permissions, and sandboxing before running commands. |
+| **I'm not sure whether to use an agent, inline chat, or inline suggestions.** | Compare interaction modes in [pick the right tool for the task](../best-practices.md#pick-the-right-tool-for-the-task) or the [AI features cheat sheet](../reference/ai-features-cheat-sheet.md#choose-a-feature). |
+
 ## Experienced-agent fast track
 
 If you already use AI coding tools but are new to {% data variables.product.prodname_vscode_shortname %}, bring your workflow to your own repository without completing the sample tutorials:
@@ -87,6 +103,17 @@ If you already use AI coding tools but are new to {% data variables.product.prod
 1. Connect your existing account by following the [setup for your agent harness](../run/agent-harnesses.md#requirements-and-setup), or [connect a model with your own API key](../../agent-customization/model-providers.md#bring-your-own-language-model-key).
 
 1. Choose your starting surface: open the [{% data variables.copilot.agents_window %}](../run/agents-window.md) if you are bringing an existing {% data variables.product.prodname_anthropic_claude_short %} or {% data variables.product.prodname_openai_codex_short %} workflow (such as Claude Code) or want to coordinate tasks across multiple projects. Use the [{% data variables.copilot.chat_view %}](../run/chat-view.md) when you want to work beside your editor, tests, and debugger in a single workspace.
+
+1. Open the [Agent Customizations editor](../../agent-customization/overview.md#agent-customizations-editor) (**Chat: Open Customizations**) to inspect which project instructions, skills, hooks, and MCP servers your selected harness discovers.
+
+Use this mapping when bringing conventions and integrations from another AI coding tool:
+
+| Existing workflow piece | Equivalent in {% data variables.product.prodname_vscode_shortname %} |
+|---|---|
+| Project rules and instructions (`AGENTS.md`, `CLAUDE.md`, `.claude/rules`, or `.github/copilot-instructions.md`) | [Custom instructions](../../agent-customization/custom-instructions.md). Check [supported formats and locations](../reference/custom-instructions-reference.md#supported-formats-and-locations) for your selected harness. |
+| Reusable prompts and multi-step slash commands | [Agent skills](../../agent-customization/agent-skills.md) or packaged bundles from a [customization marketplace](../../agent-customization/overview.md#discover-and-install-existing-customizations-preview). |
+| External tools and service integrations | [MCP servers](../../agent-customization/mcp-servers.md) or managed [{% data variables.product.prodname_copilot_short %} connectors](../../agent-customization/copilot-connectors.md) `feature(copilot-connectors)`. |
+| Event-driven formatters, checks, and scripts | [Agent hooks](../../agent-customization/hooks.md). Verify [cross-harness compatibility](../../agent-customization/overview.md#reuse-customizations-across-harnesses) when reusing files across harnesses. |
 
 Start with a bounded task: [explore the codebase](explore-a-codebase.md) or [add a feature](add-a-feature.md). Check the guide's harness and interface requirements, and [review and validate edits](../run/review-code-edits.md) before you integrate them.
 

@@ -14,7 +14,7 @@ If you want to cover behavior that already exists rather than develop new behavi
 * Open your repository in {% data variables.product.prodname_vscode_shortname %}.
 * Install the project's dependencies and confirm that its test command runs from the integrated terminal.
 
-If the project has no testing setup, [choose a framework and establish a test command](test-code-with-ai.md#identify-the-testing-setup) before starting the TDD cycle.
+If the project has no testing setup, [choose a framework and establish a test command](test-code-with-ai.md#check-the-testing-setup-optional) before starting the TDD cycle.
 
 ## Keep a review checkpoint between phases
 
@@ -96,7 +96,7 @@ failures, skipped tests, and anything you couldn't run. Stop for review.
 
 Review the implementation diff and actual test output. The current tests should pass without changing their meaning, and previously passing related tests should remain passing.
 
-If a test fails, [identify whether the cause is setup, the expectation, or the implementation](test-code-with-ai.md#run-tests-and-investigate-failures) before accepting another edit.
+If a test fails, [identify whether the cause is setup, the expectation, or the implementation](test-code-with-ai.md#3-investigate-failing-tests) before accepting another edit.
 
 ## Refactor: improve structure without changing behavior
 
@@ -152,7 +152,7 @@ Select the next phase's agent manually after reviewing the previous result. Veri
 
 ### Existing Local handoff workflows
 
-The Local harness is deprecated `feature(local-harness)`. If you already use custom-agent handoffs, see the [Local handoff guidance](../../agent-customization/custom-agents.md#handoffs) and [move your workflow to the Copilot harness](../run/move-to-copilot.md). Handoff buttons aren't required for the review-driven workflow in this guide.
+The Local harness is deprecated `feature(local-harness)`. If you already use custom-agent handoffs, see the [custom-agent handoff guidance](../../agent-customization/custom-agents.md#handoffs) and [move your workflow to the Copilot harness](../run/move-to-copilot.md). Handoffs aren't required for the review-driven workflow in this guide.
 
 ## Next steps
 
