@@ -1,7 +1,17 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-16 02:52 UTC  
+> Atualizado em: 2026-12-16 17:51 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
+
+---
+
+## [New IP ranges for GitHub Enterprise Importer](https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/)
+
+**Data:** 2026-12-16  **Categorias:** `Improvement`, `Enterprise Management Tools`
+
+If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new outbound IP ranges as part of an infrastructure transition:
+
+The post [New IP ranges for GitHub Enterprise Importer](https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
 

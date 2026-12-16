@@ -1,7 +1,17 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-16 02:52 UTC  
+> Atualizado em: 2026-12-16 17:51 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
+
+---
+
+## [MCP Apps in the GitHub Copilot app](https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/)
+
+**Data:** 2026-12-16  **Categorias:** `Release`, `Copilot`
+
+You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.
+
+The post [MCP Apps in the GitHub Copilot app](https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
 
@@ -32,35 +42,5 @@ The post [GitHub Copilot models deprecated on December 14, 2026](https://blog.gi
 Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.
 
 The post [Kimi K3.1 Pro is now available in GitHub Copilot](https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/) appeared first on [The GitHub Blog](https://blog.github.com).
-
----
-
-## [GitHub Copilot now supports computer use in cloud sessions](https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/)
-
-**Data:** 2026-12-15  **Categorias:** `Release`, `Copilot`
-
-You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.
-
-The post [GitHub Copilot now supports computer use in cloud sessions](https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/) appeared first on [The GitHub Blog](https://blog.github.com).
-
----
-
-## [Agent Merge in the cloud adds review fixes and easier rollout](https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/)
-
-**Data:** 2026-12-15  **Categorias:** `Improvement`, `Copilot`
-
-With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…
-
-The post [Agent Merge in the cloud adds review fixes and easier rollout](https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/) appeared first on [The GitHub Blog](https://blog.github.com).
-
----
-
-## [Copilot Automations: easier sharing and new tools](https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/)
-
-**Data:** 2026-12-15  **Categorias:** `Improvement`, `Copilot`
-
-You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.
-
-The post [Copilot Automations: easier sharing and new tools](https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---

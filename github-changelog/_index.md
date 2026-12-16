@@ -2,7 +2,7 @@
 
 ## Indice
 
-- [application-security](application-security.md): 1 entrada
-- [collaboration-tools](collaboration-tools.md): 1 entrada
-- [copilot](copilot.md): 6 entradas
-- [enterprise-management-tools](enterprise-management-tools.md): 2 entradas
+- [application-security](application-security.md): 2 entradas
+- [copilot](copilot.md): 4 entradas
+- [enterprise](enterprise.md): 1 entrada
+- [enterprise-management-tools](enterprise-management-tools.md): 3 entradas
