@@ -2,7 +2,7 @@
 
 ## Indice
 
-- [client-apps](client-apps.md): 1 entrada
-- [copilot](copilot.md): 4 entradas
-- [projects-and-issues](projects-and-issues.md): 2 entradas
-- [supply-chain-security](supply-chain-security.md): 3 entradas
+- [application-security](application-security.md): 1 entrada
+- [collaboration-tools](collaboration-tools.md): 1 entrada
+- [copilot](copilot.md): 6 entradas
+- [enterprise-management-tools](enterprise-management-tools.md): 2 entradas

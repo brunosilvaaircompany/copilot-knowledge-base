@@ -1,16 +1,26 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-03 18:18 UTC  
+> Atualizado em: 2026-12-16 02:52 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [Targeted organization model rules are closing down](https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/)
+## [GitHub Enterprise Cloud with data residency in India and Brazil is generally available](https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/)
 
-**Data:** 2026-12-01  **Categorias:** `Retired`, `Enterprise Management Tools`, `Copilot`
+**Data:** 2026-12-15  **Categorias:** `Release`, `Enterprise Management Tools`
 
-We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12…
+GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository…
 
-The post [Targeted organization model rules are closing down](https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/) appeared first on [The GitHub Blog](https://blog.github.com).
+The post [GitHub Enterprise Cloud with data residency in India and Brazil is generally available](https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/) appeared first on [The GitHub Blog](https://blog.github.com).
+
+---
+
+## [GitHub Enterprise Server 3.23 is now generally available](https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/)
+
+**Data:** 2026-12-15  **Categorias:** `Release`, `Enterprise Management Tools`
+
+GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:
+
+The post [GitHub Enterprise Server 3.23 is now generally available](https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---

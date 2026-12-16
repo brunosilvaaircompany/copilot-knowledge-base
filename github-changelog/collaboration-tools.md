@@ -1,16 +1,16 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-08 19:25 UTC  
+> Atualizado em: 2026-12-16 02:52 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [Pull request Overview updates for comments and reviews](https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/)
+## [Pull request artifacts are now in public preview](https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/)
 
-**Data:** 2026-12-04  **Categorias:** `Improvement`, `Collaboration Tools`
+**Data:** 2026-12-15  **Categorias:** `Release`, `Collaboration Tools`
 
-You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page.
+Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n…
 
-The post [Pull request Overview updates for comments and reviews](https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/) appeared first on [The GitHub Blog](https://blog.github.com).
+The post [Pull request artifacts are now in public preview](https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---

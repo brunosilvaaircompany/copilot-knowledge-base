@@ -1,46 +1,66 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-15 03:24 UTC  
+> Atualizado em: 2026-12-16 02:52 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [Decision models in GitHub Copilot](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/)
+## [On-demand secret scanning expands to VS Code Chat](https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/)
 
-**Data:** 2026-12-12  **Categorias:** `Release`, `Copilot`, `CLI`, `Models`
+**Data:** 2026-12-16  **Categorias:** `Release`, `Copilot`, `Application Security`
 
-You can now programmatically use decision models in public preview across the Copilot SDK and all clients.
+On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in…
 
-The post [Decision models in GitHub Copilot](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/) appeared first on [The GitHub Blog](https://blog.github.com).
-
----
-
-## [GPT-6.3 Astra in GitHub Copilot](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/)
-
-**Data:** 2026-12-12  **Categorias:** `Release`, `Copilot`
-
-GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol…
-
-The post [GPT-6.3 Astra in GitHub Copilot](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/) appeared first on [The GitHub Blog](https://blog.github.com).
+The post [On-demand secret scanning expands to VS Code Chat](https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
 
-## [Improvements to GitHub Copilot usage reporting](https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/)
+## [GitHub Copilot models deprecated on December 14, 2026](https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/)
 
-**Data:** 2026-12-12  **Categorias:** `Improvement`, `Copilot`, `Enterprise Management Tools`, `Account Management`
+**Data:** 2026-12-15  **Categorias:** `Retired`, `Copilot`
 
-We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co…
+As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku…
 
-The post [Improvements to GitHub Copilot usage reporting](https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/) appeared first on [The GitHub Blog](https://blog.github.com).
+The post [GitHub Copilot models deprecated on December 14, 2026](https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
 
-## [Programmatic tool calling in GitHub Copilot](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/)
+## [Kimi K3.1 Pro is now available in GitHub Copilot](https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/)
 
-**Data:** 2026-12-10  **Categorias:** `Release`, `Copilot`, `CLI`
+**Data:** 2026-12-15  **Categorias:** `Improvement`, `Copilot`
 
-You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview.
+Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.
 
-The post [Programmatic tool calling in GitHub Copilot](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/) appeared first on [The GitHub Blog](https://blog.github.com).
+The post [Kimi K3.1 Pro is now available in GitHub Copilot](https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/) appeared first on [The GitHub Blog](https://blog.github.com).
+
+---
+
+## [GitHub Copilot now supports computer use in cloud sessions](https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/)
+
+**Data:** 2026-12-15  **Categorias:** `Release`, `Copilot`
+
+You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.
+
+The post [GitHub Copilot now supports computer use in cloud sessions](https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/) appeared first on [The GitHub Blog](https://blog.github.com).
+
+---
+
+## [Agent Merge in the cloud adds review fixes and easier rollout](https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/)
+
+**Data:** 2026-12-15  **Categorias:** `Improvement`, `Copilot`
+
+With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…
+
+The post [Agent Merge in the cloud adds review fixes and easier rollout](https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/) appeared first on [The GitHub Blog](https://blog.github.com).
+
+---
+
+## [Copilot Automations: easier sharing and new tools](https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/)
+
+**Data:** 2026-12-15  **Categorias:** `Improvement`, `Copilot`
+
+You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.
+
+The post [Copilot Automations: easier sharing and new tools](https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
