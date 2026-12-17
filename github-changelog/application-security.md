@@ -1,7 +1,27 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-16 17:51 UTC  
+> Atualizado em: 2026-12-17 14:05 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
+
+---
+
+## [GitHub CLI: Expiring tokens by default for new sign-ins](https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/)
+
+**Data:** 2026-12-16  **Categorias:** `Improvement`, `Application Security`, `Client Apps`, `Account Management`
+
+Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October, y…
+
+The post [GitHub CLI: Expiring tokens by default for new sign-ins](https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/) appeared first on [The GitHub Blog](https://blog.github.com).
+
+---
+
+## [Assign code scanning alerts to agentic autofix via REST API](https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/)
+
+**Data:** 2026-12-16  **Categorias:** `Improvement`, `Application Security`
+
+You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting…
+
+The post [Assign code scanning alerts to agentic autofix via REST API](https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
 
