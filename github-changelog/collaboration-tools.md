@@ -1,16 +1,16 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-16 02:52 UTC  
+> Atualizado em: 2026-12-18 13:43 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [Pull request artifacts are now in public preview](https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/)
+## [Rerun checks and manage reviews from pull request Overview](https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/)
 
-**Data:** 2026-12-15  **Categorias:** `Release`, `Collaboration Tools`
+**Data:** 2026-12-17  **Categorias:** `Improvement`, `Collaboration Tools`
 
-Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n…
+You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.
 
-The post [Pull request artifacts are now in public preview](https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/) appeared first on [The GitHub Blog](https://blog.github.com).
+The post [Rerun checks and manage reviews from pull request Overview](https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
