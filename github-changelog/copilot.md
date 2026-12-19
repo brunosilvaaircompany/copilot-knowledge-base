@@ -1,7 +1,37 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-18 13:43 UTC  
+> Atualizado em: 2026-12-19 13:02 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
+
+---
+
+## [GitHub Copilot models deprecated on December 18, 2026](https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/)
+
+**Data:** 2026-12-18  **Categorias:** `Retired`, `Copilot`
+
+As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).
+
+The post [GitHub Copilot models deprecated on December 18, 2026](https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/) appeared first on [The GitHub Blog](https://blog.github.com).
+
+---
+
+## [Gemini Helium in GitHub Copilot](https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/)
+
+**Data:** 2026-12-18  **Categorias:** `Release`, `Copilot`
+
+Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…
+
+The post [Gemini Helium in GitHub Copilot](https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/) appeared first on [The GitHub Blog](https://blog.github.com).
+
+---
+
+## [Separate policy for Copilot in GitHub Mobile](https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/)
+
+**Data:** 2026-12-18  **Categorias:** `Improvement`, `Copilot`, `Platform Governance`
+
+You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.
+
+The post [Separate policy for Copilot in GitHub Mobile](https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
 
@@ -32,15 +62,5 @@ The post [GitHub Copilot app versions now available in the usage metrics API](ht
 You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi…
 
 The post [Customize GitHub Copilot in the cloud with dotfiles](https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/) appeared first on [The GitHub Blog](https://blog.github.com).
-
----
-
-## [GitHub Copilot is now generally available in Xcode](https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/)
-
-**Data:** 2026-12-17  **Categorias:** `Release`, `Copilot`
-
-With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…
-
-The post [GitHub Copilot is now generally available in Xcode](https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
