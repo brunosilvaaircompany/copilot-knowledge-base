@@ -24,8 +24,10 @@ Additionally, _Git Source_ registries are supported for granting code scanning a
 
 
 
+
 > [!TIP]
-> You can define one of each type of registry for each organization. If the codebases in your organization use more than one registry of a given type, you should set up a unified access point or define access to the most important registry for the codebases in that organization.
+> If the codebases in your organization use more than one registry of a given type, you can define one private registry configuration for each of them. You control whether each configuration applies to all repositories in your organization or selected repositories.
+
 
 ### Defining registry access for code scanning default setup
 
@@ -39,7 +41,7 @@ You need to be an **organization owner** to set up access to private registries 
    * **Type** is the type of registry.
 1. Select the authentication method for the registry:
    * **Token**: Enter the token used to authenticate with the registry.
-   * **Username and password**: Enter the username and password used to authenticate with the registry. Some types of authentication tokens, such as a GitHub Personal Access Token, are tied to a particular user identity. Select this option for these and enter the name of the user who created the token as **Username** and the token itself as **Password**. 
+   * **Username and password**: Enter the username and password used to authenticate with the registry. Some types of authentication tokens, such as a GitHub Personal Access Token, are tied to a particular user identity. Select this option for these and enter the name of the user who created the token as **Username** and the token itself as **Password**.
    
    * **OIDC (OpenID Connect)**: Use short-lived credentials from a cloud identity provider instead of storing long-lived secrets. When you select this option, choose a provider and fill in the provider-specific fields. For more information, see [Configuring OIDC authentication for a private registry](#configuring-oidc-authentication-for-a-private-registry).
    
@@ -88,13 +90,13 @@ When you configure access to one or more private registries, Dependabot can prop
 
 
 ### Automatic access to GitHub-hosted registries
- 
-For packages stored in GitHub Packages and Container registry, Dependabot can authenticate automatically without personal access tokens or `dependabot.yml` registry configuration. 
+
+For packages stored in GitHub Packages and Container registry, Dependabot can authenticate automatically without personal access tokens or `dependabot.yml` registry configuration.
 
 Dependabot uses its `GITHUB_TOKEN` to request read access, reusing the same package access grants that GitHub Actions workflows use.
- 
+
 To enable this, grant the repository **Read** access to each package in the package settings. Once access is granted, Dependabot can pull from those packages automatically, and you can remove any personal access token-based registry entries you previously configured for them.
- 
+
 See [Configure Access To Private Registries](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/manage-your-dependency-security/configure-access-to-private-registries#configuring-private-github-hosted-registries).
 
 
@@ -124,7 +126,7 @@ For more information about how OIDC works, see [Openid Connect](https://docs.git
 
 ### Configuring an anonymous private registry
 
-Some registries, such as internal mirrors, don't require authentication. You can add these registries at the organization level with the **Anonymous** authentication method so that Dependabot and code scanning default setup can use them without a token, password, or OIDC configuration. 
+Some registries, such as internal mirrors, don't require authentication. You can add these registries at the organization level with the **Anonymous** authentication method so that Dependabot and code scanning default setup can use them without a token, password, or OIDC configuration.
 
 {% ifversion dependabot-egress-allowlist %}
 Dependabot update jobs can only connect to hosts on an egress allowlist. Adding an anonymous registry allows Dependabot to reach the registry's host for jobs in repositories that have access to the registry, without storing a secret or sending credentials. For more information, see [Resolve A Blocked Host](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/manage-your-dependency-security/resolve-a-blocked-host).

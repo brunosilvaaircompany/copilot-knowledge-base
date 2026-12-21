@@ -19,12 +19,10 @@ The following options are currently available:
 * Auto 
 * Claude Opus 5.5
 * Claude Sonnet 5.5
-* Claude Haiku 4.5
 * Claude Haiku 5.5
-* Gemini 3.8 Flash
-* Gemini 4 Argon
 * Gemini 4 Carbon
 * Gemini 4 Hydrogen
+* Gemini Helium
 * Gemini 4 Neon
 * GPT-5.6 Luna
 * GPT-5.6 Sol
@@ -37,9 +35,7 @@ The following options are currently available:
 * GPT-6.2 Sol
 * GPT-6.3 Astra
 * Grok 4.5
-* Grok 4.6
 * Grok 4.7
-* MAI Code 1.1 Flash
 * MAI Code 2
 * MAI Code 2 Flash
 

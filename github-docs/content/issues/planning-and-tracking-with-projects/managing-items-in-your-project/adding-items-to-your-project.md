@@ -83,20 +83,6 @@ You can also add an issue or pull request to your project from within the issue 
 1. Select the project that you want to add the issue or pull request to.
 1. Optionally, populate the custom fields.
 
-### Using the command palette to add an issue or pull request
-
-You can use the command palette when viewing your project to quickly add items.
-
-1. To open the project command palette, press <kbd>Command</kbd>+<kbd>K</kbd> (Mac) or <kbd>Ctrl</kbd>+<kbd>K</kbd> (Windows/Linux).
-
-1. Start typing "Add items" and press <kbd>Return</kbd>.
-1. Optionally, to change the repository, click the dropdown and select a repository. You can also search for specific issues and pull requests.
-
-   ![Screenshot showing the "Add from repository" form. The repository dropdown and search field are highlighted with an orange outline.](/assets/images/help/projects-v2/add-bulk-select-repo.png)
-1. Select the issues and pull requests you want to add.
-1. Click **Add selected items**.
-
-
 ## Creating issues
 
 You can quickly create issues without leaving your project. When using a view that is grouped by a field, creating an issue in that group will automatically set the new issue's field to the group's value. For example, if you group your view by "Status", when you create an issue in the "Todo" group, the new issue's "Status" will automatically be set to "Todo."

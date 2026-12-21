@@ -67,15 +67,13 @@ If you use the `sessionStart` example below, create a `logs` directory in the ro
      For a full reference on the input JSON from agent sessions along with sample scripts, see [Hooks Reference](https://docs.github.com/en/copilot/reference/hooks-reference).
 
 
-1. Start or restart Copilot CLI in a trusted repository to load the hook. You don't need to commit or merge the file for the hook to run locally.
-
 ## Creating a user-level hook
 
 User-level hooks are configured just like repository-level hooks, but the hook files are stored locally, below your home directory.
 
 The following examples for macOS and Windows show how to configure hooks that will play a sound and display a message box when the CLI finishes responding to a prompt, and when you quit Copilot CLI. Hooks for Linux would be similar to the macOS example, but would use Linux tools for playing sounds and displaying messages.
 
-When you quit the CLI, the `sessionEnd` hooks for a session share a 1.5-second limit, even if `timeoutSec` is longer. After deleting a user-level hook file, restart the CLI. Hooks can continue to run in sessions that loaded the file, including as the session ends.
+Submit at least one prompt before quitting to test a user-level `sessionEnd` hook. When you quit the CLI, the `sessionEnd` hooks for a session share a 1.5-second limit, even if `timeoutSec` is longer, so a notification might not finish. After deleting a user-level hook file, restart the CLI. Hooks can continue to run in sessions that loaded the file, including as the session ends.
 
 ### User-level example for macOS
 

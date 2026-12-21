@@ -32,10 +32,15 @@ Public monitoring includes tools to help security teams triage alerts and connec
 
 For API details, see [List public monitoring alerts for an enterprise](/rest/secret-scanning/secret-scanning#list-public-monitoring-alerts-for-an-enterprise). For webhook payload details, see the [`<TOKEN_REDACTED>` event](/webhooks/webhook-events-and-payloads#<TOKEN_REDACTED>).
 
-For more information about viewing and triaging alerts, see [Viewing Public Monitoring Alerts](https://docs.github.com/en/code-security/how-tos/view-and-interpret-data/analyze-organization-data/viewing-public-monitoring-alerts).
+See [Viewing Public Monitoring Alerts](https://docs.github.com/en/code-security/how-tos/view-and-interpret-data/analyze-organization-data/viewing-public-monitoring-alerts) to learn how to view and triage alerts.
 
 ## Requirements
 
-To use public monitoring, your enterprise must:
+To enable public monitoring, your enterprise must have one of the following:
 
-* Have GitHub Advanced Security or GitHub Secret Protection enabled
+* An active GitHub Secret Protection trial
+* A paid license for GitHub Advanced Security or GitHub Secret Protection
+
+If your enterprise pays for secret scanning through metered billing, it must have at least one license for either product in use. Enable Secret Protection on at least one private or internal repository with a committer who was active in the past 90 days. Public repositories don't count toward metered license usage. Activity in archived repositories doesn't count toward the active committer requirement.
+
+Enterprises with volume/subscription licenses don't need to have a license in use to enable public monitoring. See [GitHub Advanced Security](https://docs.github.com/en/billing/concepts/product-billing/github-advanced-security).

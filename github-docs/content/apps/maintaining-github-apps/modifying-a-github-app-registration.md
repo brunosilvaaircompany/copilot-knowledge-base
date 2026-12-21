@@ -120,6 +120,18 @@ The specific webhook events that you can select for your GitHub App registration
 1. Under "Subscribe to Events," select the webhook events you would like your GitHub App to receive.
 1. Click **Save changes**.
 
+
+
+## Allowing trusted sources to authenticate with OIDC
+
+You can create workload federation policies for supported apps. A workload federation policy defines which workloads can use their OIDC token to authenticate as your app in place of a JWT signed with the app's private key.
+
+Currently, GitHub Actions is the only supported issuer for workload federation. **The app must be owned by an organization and "private"** (can be installed "Only on this account").
+
+ Each workload federation policy allows workflow runs from a specific repository, workflow file, and branch to authenticate as the app. See [Creating A Workload Federation Policy For A GitHub App](https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/creating-a-workload-federation-policy-for-a-github-app).
+
+
+
 ## Changing the visibility of a GitHub App
 
 You can change the visibility settings of your GitHub App to control who can install it. Public apps cannot be made private if they're installed on other accounts. See [Making A GitHub App Public Or Private](https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/making-a-github-app-public-or-private).

@@ -734,6 +734,7 @@ Only settings with a public description can be changed with `/settings KEY VALUE
 
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
+| `aiSecretDetection` | `boolean` | `false` | Enable GitHub secret scanning detectors when running the `security-review` agent. When enabled, the scan uses provider patterns and a fine-tuned model to detect secrets in current changes. The default changes to `true` for eligible on-demand security reviews on January 29, 2027. See [Use Secret Scanning In Security Review](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-secret-scanning-in-security-review#billing-notice-for-on-demand-security-reviews). |
 | `allowedUrls` | `string[]` | `[]` | URLs or domains allowed without prompting. Supports exact URLs, domain patterns, and wildcard subdomains (for example, `"*.github.com"`). |
 | `askUser` | `boolean` | `true` | Allow the agent to ask clarifying questions. Set to `false` for fully autonomous operation. Can also be set with `--no-ask-user`. |
 | `autoTier` | `"efficiency"` \| `"balance"` \| `"intelligence"` | unset | Default Auto routing tier for new conversations when the selected model is `auto`. See the `/model` slash command. `"fast"` is no longer selectable and falls back to `"balance"` with a warning if set. |
@@ -782,6 +783,7 @@ Only settings with a public description can be changed with `/settings KEY VALUE
 | `programmaticToolCalling` | `boolean` | `false` | Turn on programmatic tool calling, which lets Copilot call tools from a short program that it writes. Takes effect after you restart Copilot CLI. Can't be set in repository settings. See [Programmatic Tool Calling](https://docs.github.com/en/copilot/concepts/prompting-and-context/programmatic-tool-calling). |
 | `proxyKerberosServicePrincipal` | `string` | unset | Service principal name (SPN) for Kerberos/Negotiate proxy authentication, overriding the derived `HTTP/<proxy-host>`. |
 | `proxyUrl` | `string` | unset | Proxy URL for HTTP(S) requests (for example, `http://proxy.corp.example:3128`). Must use an `http`, `https`, or SOCKS scheme, include a host, and use a port from 1 to 65535. Invalid values are rejected when saved. Overridden by the `HTTP_PROXY` or `HTTPS_PROXY` environment variables (any casing). |
+| `reasoningSummary` | `"auto"` \| `"none"` \| `"concise"` \| `"detailed"` | `"auto"` | Choose reasoning summaries across models. Set to `"none"` to suppress summaries without disabling reasoning. Restart the CLI to apply changes. |
 | `remoteSessions` | `boolean` | `false` | Enable remote control by default for interactive sessions when remote control is available. Use `/remote on` or `/remote off` to change remote control for the current session. This is separate from the `remoteExport` setting for session syncing. |
 | `renderHexColors` | `boolean` | `true` | Show six-digit hex color codes written as inline code (for example, `` `#FF0000` ``) as color swatches. |
 | `renderMarkdown` | `boolean` | `true` | Render Markdown in terminal output. |

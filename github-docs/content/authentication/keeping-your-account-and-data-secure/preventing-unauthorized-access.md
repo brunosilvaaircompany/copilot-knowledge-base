@@ -41,3 +41,13 @@ If you own a personal account and can't sign in because an attacker changed your
 1. Contact GitHub Support.
 
 During its review, GitHub Support may temporarily suspend your account. GitHub Support may remove authentication settings changed by the attacker and send you a password-reset link that expires after 24 hours. After you regain access, complete the steps at the beginning of this article to secure your account.
+
+### Recovering repository contents after a compromise
+
+After you regain access and secure your personal account, you can recover the contents of an affected repository's default branch from a trusted commit. Changing the default branch does not remove untrusted commits or restore other branches.
+
+1. On GitHub.com, navigate to the affected repository. Use **Activity** or **Commits** to review changes and identify the last trusted commit before the compromise.
+1. View the repository at the trusted commit. In the commit history, next to the commit, click **Browse repository at this point**. Alternatively, open `https://{% ifversion fpt or ghec %}github.com/OWNER/REPO/tree/COMMIT-SHA`, replacing `OWNER`, `REPO`, and `COMMIT-SHA` with the repository owner, repository name, and trusted commit SHA.
+1. Check that the files are the expected version, then use the branch dropdown to create a recovery branch from that commit. See [Managing Branches Within Your Repository](https://docs.github.com/en/pull-requests/how-tos/commit-changes/managing-branches-within-your-repository#creating-a-branch-using-the-branch-dropdown).
+1. In the repository's **Settings**, change the default branch to the recovery branch. See [Changing The Default Branch](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/changing-the-default-branch).
+{% endif %}

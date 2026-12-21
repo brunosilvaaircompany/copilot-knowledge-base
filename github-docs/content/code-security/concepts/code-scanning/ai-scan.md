@@ -2,7 +2,7 @@
 
 AI Scan is a set of AI-powered scanning capabilities that complement CodeQL. The capabilities differ in their scope:
 
-* **AI Scan for repositories** scans a repository’s default branch on demand across all languages, including languages already supported by CodeQL.
+* **AI Scan for repositories** scans a repository’s default branch across all languages, including languages already supported by CodeQL.
 * **AI Scan for pull requests** currently finds general security vulnerabilities in selected languages and frameworks not covered by CodeQL.
 * **AI applications scanning** finds risks specific to AI applications and agents, such as indirect prompt injection, independently of CodeQL language coverage.
 
@@ -12,16 +12,25 @@ Each feature has its own coverage, availability, and billing requirements.
 
 ## AI Scan for repositories
 
-AI Scan for repositories is in public preview and subject to change.
-
-
 AI Scan for repositories finds security vulnerabilities across your repository's default branch, in any language. It extends coverage beyond CodeQL-supported languages and can find additional vulnerabilities in languages CodeQL already analyzes.
 
-Users with write access run scans on demand. Findings are added to your code scanning backlog alongside CodeQL alerts, where you can assign them, link them to issues, include them in security campaigns, or use agentic autofix to help fix them.
+{% ifversion ai-scan-cryptography %}
+
+It also flags selected uses of weak and classical cryptography that may need review as you prepare for post-quantum cryptography (PQC).
+
+> [!NOTE]
+> Cryptographic strength and post-quantum cryptography (PQC) migration alerts are in public preview and subject to change.
+
+
+
+
+People with write access can run scans on demand. Repository administrators and security managers can turn on weekly scans for individual repositories.
+
+Findings are added to your code scanning backlog alongside CodeQL alerts, where you can assign them, link them to issues, include them in security campaigns, or use agentic autofix to help fix them.
 
 For more information, including availability, billing, limitations, and enablement guidance, see [Ai Scan For Repositories](https://docs.github.com/en/code-security/concepts/code-scanning/ai-scan-for-repositories).
 
-
+{% endif %}
 
 ## AI scanning on pull requests
 

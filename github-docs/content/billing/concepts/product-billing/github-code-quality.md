@@ -38,6 +38,37 @@ Users can contribute to multiple repositories or organizations. Usage is measure
 
 To see which committers and repositories contribute to your license usage, download the Code Quality CSV report from the **Licensing** page. See [Download License Use](https://docs.github.com/en/billing/how-tos/products/download-license-use).
 
+## Billing prerequisites
+
+Code Quality is available only for repositories owned by organizations. Personal repositories (public or private) cannot enable Code Quality. Plan and billing requirements depend on repository visibility and whether you use AI features.
+
+### Billing requirements by repository visibility
+
+For GitHub Team and GitHub Enterprise Cloud, if your organization or enterprise isn't on an active Code Quality trial, billing must be set up and active before you can enable Code Quality on private or internal repositories. Public repositories owned by organizations can enable Code Quality without a paid plan or an active billing path.
+
+If billing lapses or is removed after Code Quality is already enabled, this check leaves existing settings unchanged on already-enabled repositories. New enablement on private or internal repositories is blocked until billing is restored.
+
+To check or update your billing settings, see [Manage Payment Info](https://docs.github.com/en/billing/how-tos/set-up-payment/manage-payment-info). To enable Code Quality after resolving a billing issue, see [Enable Code Quality](https://docs.github.com/en/code-security/how-tos/maintain-quality-code/enable-code-quality).
+
+
+
+### Behavior on GitHub Free
+
+Organizations on GitHub Free can enable Code Quality on public repositories. Enabling Code Quality on private or internal repositories requires a paid organization plan.
+
+Code Quality skips CodeQL scans on private or internal repositories, such as when a repository's visibility changes to private or an organization downgrades to GitHub Free. Existing settings are kept so scans can resume with the same settings if you upgrade your organization to a paid plan or make the repository public. See [Upgrade Plan](https://docs.github.com/en/billing/how-tos/manage-plan-and-licenses/upgrade-plan).
+
+
+
+### Billing checks for AI features
+
+Because AI features consume AI credits, GitHub checks billing eligibility for all repositories, including public repositories, before you turn on **AI findings** scans or assign findings to Copilot.
+
+When billing is unavailable or does not allow additional usage:
+
+* Turning on **AI findings** scans in repository settings or through the REST API is blocked. You can still turn off **AI findings** scans on a repository where they are already enabled.
+* Assigning findings to Copilot is disabled on both the **Standard findings** and **AI findings** pages, with a banner and message explaining that AI usage is unavailable. You can still view and dismiss findings.
+
 ## Further reading
 
 * [Catch Issues Before Merge](https://docs.github.com/en/code-security/tutorials/improve-code-quality/catch-issues-before-merge)

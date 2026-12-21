@@ -34,6 +34,8 @@ You can delegate remediation work to Copilot or open a pull request yourself.
 You need a Copilot license to assign work to Copilot cloud agent.
 <br><a href="https://github.com/features/copilot/plans?ref_product=copilot&ref_type=purchase&ref_style=button&utm_campaign=code-quality-ga-july-2026&utm_medium=docs&utm_source=docs-fix-findings-merge-copilot-signup" target="_blank" class="btn btn-primary mt-3 mr-3 no-underline"><span>Sign up for Copilot</span> {% octicon "link-external" height:16 aria-label="link-external" %}</a>
 
+Your organization or enterprise must also have active billing set up for Code Quality. If billing blocks AI usage, **Assign to Copilot** is unavailable. You can still view findings and open a pull request yourself. See [GitHub Code Quality](https://docs.github.com/en/billing/concepts/product-billing/github-code-quality).
+
 1. Select the file or files you want to include for the fix, then click **Assign to Copilot**.
 1. There is a delay while Copilot sets up the work. When the pull request is open and work is in progress, a banner is displayed with a link to the pull request.
 1. Track Copilot's work:

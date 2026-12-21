@@ -109,7 +109,7 @@ GitHub CLI uses the `GH_TOKEN` environment variable first, then `GITHUB_TOKEN`, 
    env -u GH_TOKEN -u GITHUB_TOKEN gh auth login --hostname github.com --web --scopes codespace
    ```
 
-   If GitHub CLI asks for your preferred protocol for Git operations, choose **HTTPS**. When it asks whether to authenticate Git with your GitHub credentials, answer **No**. If you answer yes, the token can be saved to a Git credential helper, and `gh auth logout` doesn't remove it from there.
+   If GitHub CLI asks for your preferred protocol for Git operations, choose **HTTPS**. When it asks whether to authenticate Git with your GitHub credentials, answer **No**. If you answer yes, Git can save the token in a credential helper. After removing the local credential, GitHub CLI 2.106.0 and later asks the helper to remove saved HTTPS credentials for the host and warns you if that request fails. Earlier versions leave the helper's copy in place.
 
 1. Run the `gh secret` command you need with the `--user` flag, again unsetting the environment variables for that command. For example, to add or update a secret and give a repository access to it, run the following command, replacing `SECRET-NAME` and `OWNER/REPO`. To give more than one repository access, use a comma-separated list of repositories, each in the `OWNER/REPO` format. GitHub CLI prompts you for the secret value.
 
@@ -125,9 +125,9 @@ GitHub CLI uses the `GH_TOKEN` environment variable first, then `GITHUB_TOKEN`, 
    env -u GH_TOKEN -u GITHUB_TOKEN gh auth logout --hostname github.com --user USERNAME
    ```
 
-   Signing out only removes the credential that GitHub CLI stored in the codespace. If you had already signed in to GitHub CLI in the codespace with the same account and hostname, signing in again replaced that stored credential, and signing out doesn't restore your previous sign-in.
+   A successful logout removes the credential that GitHub CLI stored in the codespace. If you had already signed in to GitHub CLI in the codespace with the same account and hostname, signing in again replaced that stored credential, and signing out doesn't restore your previous sign-in.
 
-   Signing out doesn't revoke the token, so it doesn't protect you if code in the codespace has already copied the credential. If you think a credential might have been exposed, you can revoke your authorization for GitHub CLI. Revoking the authorization invalidates all GitHub CLI tokens that it granted, so you may also be signed out of GitHub CLI on other machines, including your local machine. See [Reviewing Your Authorized OAUTH Apps](https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/reviewing-your-authorized-oauth-apps).
+   With GitHub CLI 2.106.0 and later, a successful default logout also revokes the OAuth token from this sign-in. Copies of that token stop working. Tokens from separate sign-ins remain valid. If the CLI reports that it kept your local credentials because it could not confirm revocation, run the same logout command again. Copies remain valid if you use an earlier version of GitHub CLI or use `--no-revoke` with version 2.106.0 or later. If you think a credential might have been exposed, you can revoke your authorization for GitHub CLI. Revoking the authorization invalidates all GitHub CLI tokens that it granted, so you may also be signed out of GitHub CLI on other machines, including your local machine. See [Reviewing Your Authorized OAUTH Apps](https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/reviewing-your-authorized-oauth-apps).
 
 > [!WARNING]
 > Don't include a secret value or a token in a command. Commands can be saved in your shell history and are visible to other processes.

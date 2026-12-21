@@ -75,8 +75,8 @@ Group members with the same ownership share persistent artifact storage, while a
    * **Whether activity from Copilot in the cloud can trigger this automation**: From the **Can be triggered by** dropdown, pick **Anyone except Copilot in the cloud** to ignore events triggered by Copilot, including automations. Pick **Anyone** to listen for all events, including events triggered by Copilot.
    * **Whether users with only read access to the repository can trigger this automation**: By default, automations ignore activity from users who don't have write access to the repository. Uncheck the **Ignore events triggered by users without write access to this repository** box to listen for these events. Depending on your repository configuration, the **Ignore events triggered by users without write access to this repository** option may be locked in an enabled state.
 
-> [!NOTE]
-> Some events created by GitHub Apps cannot trigger automations. An app-authored label, assignment, closure, comment, and review events are filtered out, regardless of the app's repository permissions. Granting the app write access does not allow the event to trigger automations.
+   > [!NOTE]
+   > Some events created by GitHub Apps cannot trigger automations. An app-authored label, assignment, closure, comment, and review events are filtered out, regardless of the app's repository permissions. Granting the app write access does not allow the event to trigger automations.
 
 1. In the **prompt** field, describe the task you want Copilot to perform each time the automation runs.
 
@@ -85,9 +85,9 @@ Group members with the same ownership share persistent artifact storage, while a
 1. Optionally, select the **model** and **reasoning level** you want Copilot to use. See [Changing The Ai Model](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/changing-the-ai-model).
 1. Select the **tools** Copilot can use when the automation runs, such as pushing changes, updating issue labels, or creating a pull request.
 
-    You can select GitHub tools, and tools from any MCP servers configured in the repository's MCP settings. To make an external system's tools available, a repository administrator must first configure its MCP server for the repository. See [Configure MCP Servers](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/configure-mcp-servers).
+   You can select GitHub tools, and tools from any MCP servers configured in the repository's MCP settings. To make an external system's tools available, a repository administrator must first configure its MCP server for the repository. See [Configure MCP Servers](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/configure-mcp-servers).
 
-    Select only the tools the task requires. The tools you select control what actions Copilot can take in your repository. Optionally, you can use the **Suggest tools** button to ask Copilot to suggest tools based on your prompt. See [About Automations](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations#tools-and-actions).
+   Select only the tools the task requires. The tools you select control what actions Copilot can take in your repository. Optionally, you can use the **Suggest tools** button to ask Copilot to suggest tools based on your prompt. See [About Automations](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations#tools-and-actions).
 
 1. Optionally, under **AI credit limits**, set limits on how many AI credits the automation can consume. See [Setting AI credits limits](#setting-ai-credits-limits).
 1. Save the automation by clicking **Create automation**.
@@ -137,6 +137,13 @@ From the **Automations** pane in a repository, you can:
 * Delete an automation you no longer need.
 
 To see all of your automations across every repository, and navigate to manage each one, use the Automations view at the user level.
+
+## Sharing and copying automations
+
+You can reuse an automation in another repository. In the **Automations** pane, next to the automation, click {% octicon "kebab-horizontal" aria-label="Automation options" %}, then choose one of the following options:
+
+* **Copy** to another repository: Pick a repository, click **Next**, and review the details before you create the copy.
+* **Share** with a share link: Click **Copy share link** and send the link to someone. When they open the link, they pick a repository, click **Next**, and review the details before they create their own copy. The share link takes a snapshot of the automation, so if you make changes to the automation after sharing and want to share those updates, you will have to create a new link.
 
 ## See it in action
 

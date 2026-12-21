@@ -24,26 +24,29 @@ To authenticate as an installation with an installation access token, first use 
 
 ### Generating an installation access token
 
-1. Generate a JSON web token (JWT) for your app. For more information, see [Generating A Json Web Token JWT For A GitHub App](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-json-web-token-jwt-for-a-github-app).
+1. Generate a JSON web token (JWT) for your app. For more information, see [Obtaining A Json Web Token JWT For A GitHub App](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/obtaining-a-json-web-token-jwt-for-a-github-app).
 1. Get the ID of the installation that you want to authenticate as.
 
    If you are responding to a webhook event, the webhook payload will include the installation ID.
 
-   You can also use the REST API to find the ID for an installation of your app. For example, you can get an installation ID with the `GET /users/{username}/installation`, `GET /repos/{owner}/{repo}/installation`, `GET /orgs/{org}/installation`, or `GET /app/installations` endpoints. The latter is required to find installations on an enterprise account. For more information, see [Apps](https://docs.github.com/en/rest/apps/apps).
+   You can also use the REST API to find the ID for an installation of your app. For example, you can get an installation ID with the `GET /users/{username}/installation`, `GET /repos/{owner}/{repo}/installation`, `GET /orgs/{org}/installation`, or `GET /app/installations` endpoints. The latter is required to find installations on an enterprise account. If you use an OIDC token instead of a JWT signed with a private key, `GET /app/installations` isn't supported. For more information, see [Apps](https://docs.github.com/en/rest/apps/apps).
 
    You can also find the app ID on the settings page for your app. The app ID is different from the client ID. For more information about navigating to the settings page for your GitHub App, see [Modifying A GitHub App Registration](https://docs.github.com/en/apps/maintaining-github-apps/modifying-a-github-app-registration#navigating-to-your-github-app-settings).
 
 1. Send a REST API `POST` request to `/app/installations/INSTALLATION_ID/access_tokens`. Include your JSON web token in the `Authorization` header of your request. Replace `INSTALLATION_ID` with the ID of the installation that you want to authenticate as.
 
-   For example, send this curl request. Replace `INSTALLATION_ID` with the ID of the installation and `JWT` with your JSON web token:
+   For example, send this curl request. Replace `INSTALLATION_ID` with the ID of the installation and `JWT` with your JSON web token, and `YOUR_CLIENT_ID` with your app's client ID:
 
    ```shell
    curl --request POST \
-   --url "https://api.github.com{% elsif ghes %}http(s)://HOSTNAME/api/v3/app/installations/INSTALLATION_ID/access_tokens" \
+   --url "https://api.github.com{% elsif ghes %}http(s)://HOSTNAME/api/v3/app/installations/INSTALLATION_ID/access_tokens?client_id=YOUR_CLIENT_ID" \
    --header "Accept: application/vnd.github+json" \
    --header "Authorization: Bearer JWT" \
    --header "X-GitHub-Api-Version: {{ allVersions[currentVersion].latestApiVersion }}"
    ```
+
+   The `client_id` query parameter is required when you use an OIDC token. If you use a JWT signed with a private key, the parameter is optional and ignored.
+
 
    Optionally, you can use the `repositories` or `repository_ids` body parameters to specify individual repositories that the installation access token can access. If you don't use `repositories` or `repository_ids` to grant access to specific repositories, the installation access token will have access to all repositories that the installation was granted access to. The installation access token cannot be granted access to repositories that the installation was not granted access to. You can list up to 500 repositories.
 
@@ -58,7 +61,7 @@ To authenticate as an installation with an installation access token, first use 
    For more information about this endpoint, see [Apps](https://docs.github.com/en/rest/apps/apps).
 
    > [!NOTE]
-   > In most cases, you can use `Authorization: Bearer` or `Authorization: token` to pass a token. However, if you are passing a JSON web token (JWT), you must use `Authorization: Bearer`.
+   > In most cases, you can use `Authorization: Bearer` or `Authorization: token` to pass a token. However, in this case, you must use `Authorization: Bearer`.
 
 
 

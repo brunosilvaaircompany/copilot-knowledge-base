@@ -10,14 +10,13 @@ To simplify administration at scale, you can create enterprise teams. Enterprise
 * Be **added to organizations**, where organization administrators can grant the team additional access and permissions.
 * Receive **bypass access** on rulesets.
 
-* Be mentioned, assigned, or requested for review in **issues and pull requests**.
+* Be mentioned, assigned, or requested for review in **issues and pull requests** (mentions require special syntax, see [Basic Writing And Formatting Syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#mentioning-enterprise-teams)).
 
 
 
 Adding a user to a team grants them the privileges associated with the team. Removing a user from a team removes those privileges, but does not remove the user from the enterprise account.
 
 There are **limits on enterprise teams**. You can create up to 2,500 teams for a single enterprise and add up to 5,000 users to each team. Each team can be assigned to a maximum of 15,000 organizations.
-
 
 
 ## 1. Navigate to the enterprise teams page
@@ -79,7 +78,7 @@ If an IdP group goes over the team size limit of 5,000 users, the team will stop
 For example:
 
 * An enterprise team is initially synced with an IdP group of 5 users.
-* 5,000 more users are added to the IdP group. Because the IdP group now has 5,005 users, the group isn't synced and the enterprise team remains at 5 members.
+* 5,000 more users are added to the IdP group. Because the IdP group now has more users than the limit, the group isn't synced and the enterprise team remains at 5 members.
 * 5 users are removed from the IdP group to bring it to 5,000 users. Syncing resumes and the enterprise team now contains the same 5,000 users as the IdP group.
 
 

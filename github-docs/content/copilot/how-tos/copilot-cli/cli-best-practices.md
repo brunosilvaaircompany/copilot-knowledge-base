@@ -327,6 +327,8 @@ Pair with Copilot CLI to develop tests.
 * ``/review Use Claude Opus 5.5 and GPT-5.3-Codex to review the changes in my current branch against `main`. Focus on potential bugs and security issues.``
 * Triage high-severity findings first, validate your fixes, then continue through your normal pull request review workflow.
 
+To include GitHub secret scanning detectors in a security review, enable `aiSecretDetection` with `/settings aiSecretDetection on`. Starting January 29, 2027, secret scanning will be on by default for eligible on-demand security reviews. For more information, see [Use Secret Scanning In Security Review](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-secret-scanning-in-security-review).
+
 ### Git operations
 
 Copilot excels at Git workflows:

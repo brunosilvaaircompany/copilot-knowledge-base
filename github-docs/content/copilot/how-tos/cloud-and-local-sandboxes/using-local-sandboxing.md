@@ -18,7 +18,7 @@ When you enable local sandboxing, Copilot CLI runs most of the commands and tool
 
 By default, sandboxed commands and tools can write within your current working directory and temporary folders. In a Git repository, the repository's Git metadata is also writable, while the rest of the repository above your current working directory is readable but not writable. Selected system and developer-tool locations are readable, and some build and package caches are writable. This does not grant access to your entire home directory. Other paths are blocked unless you grant access.
 
-Outbound internet access is on by default. Local network access is off. How these settings affect commands depends on your operating system. See [Configuring Local Sandbox Settings](https://docs.github.com/en/copilot/how-tos/cloud-and-local-sandboxes/configuring-local-sandbox-settings#configuring-network-settings).
+Outbound internet access and local network access are on by default. How these settings affect commands depends on your operating system. See [Configuring Local Sandbox Settings](https://docs.github.com/en/copilot/how-tos/cloud-and-local-sandboxes/configuring-local-sandbox-settings#configuring-network-settings).
 
 Authentication for Git and GitHub CLI (`gh`) is enabled by default, but operations such as `git push` and `gh pr create` depend on your network settings and tool compatibility. Sandboxed commands and scripts receive placeholder Git and `gh` credentials. A local proxy replaces these with your real credentials only for approved HTTPS destinations.
 
@@ -193,11 +193,21 @@ These commands turn sandboxing on or off immediately, unless enterprise managed 
 
 When local sandboxing is off, agent-run commands can access the same files, networks, and credentials as your user account.
 
+While sandboxing is on for a session, you can't use a terminal that Copilot opens for that session. Your own terminal tabs aren't affected.
+
 You cannot use local sandboxing for a cloud sandbox session or a session that runs on a remote host.
 
 > [!NOTE]
-> * If you enter either of the above commands before a session starts—for example, by clicking **New**, selecting a repository or local folder, and then entering the command—the command changes the default sandboxing setting for the selected repository or folder. Alternatively, you can set the default in your settings. See [Configuring Local Sandbox Settings](https://docs.github.com/en/copilot/how-tos/cloud-and-local-sandboxes/configuring-local-sandbox-settings#enabling-local-sandboxing-for-a-repository).
+> * These commands require an active session. To change the default sandboxing setting for new sessions in a repository or folder, use the settings. See [Configuring Local Sandbox Settings](https://docs.github.com/en/copilot/how-tos/cloud-and-local-sandboxes/configuring-local-sandbox-settings#enabling-local-sandboxing-for-a-repository).
 > * Unlike in the CLI, entering `/sandbox` without `on` or `off` does not open a configuration interface.
+
+### Checking whether a command ran in the sandbox
+
+The details of each shell command in the conversation include a **Sandbox** entry:
+
+* **Enforced**: The command ran inside the sandbox.
+* **Not enforced**: The command ran without the sandbox.
+* **Ran outside sandbox**: You approved running the command outside the sandbox.
 
 ### Running a tool outside the sandbox
 

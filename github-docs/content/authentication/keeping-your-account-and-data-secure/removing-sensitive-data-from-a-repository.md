@@ -130,19 +130,21 @@ If the data can't be revoked or otherwise rendered non-sensitive, contact us thr
 
 Support will then provide further guidance on the remaining steps required.
 
+For eligible requests, including for private repositories, Support may remove only the internal references to affected pull requests. This can retain the pull requests and their conversations, but the affected old commits and diffs will no longer be viewable through those pull requests. Deleting an entire pull request instead removes its conversation, reviews, and diffs.
+
+Review retained pull request bodies and comments separately for quoted sensitive data, and remove it where necessary. Removing internal references does not remove this text.
+
 
 If you have successfully cleaned up all references other than PRs, and no forks have references to the sensitive data, your site administrator will then:
 
 * Dereference or delete any affected pull requests on GitHub. Deleting an entire pull request removes its conversation, reviews, and diffs.
-
-  {% ifversion fpt or ghec %}GitHub Support may offer to remove only a pull request's internal references ("dereferencing"). This can preserve the pull request body and comment history while making affected historical diffs inaccessible. Dereferencing does not remove sensitive data quoted in retained bodies or comments.
 
 * Run a garbage collection on the server to expunge the sensitive data from storage.
 * Remove cached views.
 * If LFS Objects are involved, delete and/or purge the orphaned LFS objects.
 
 For more information about how site administrators can remove unreachable Git objects, see [Command Line Utilities](https://docs.github.com/en/admin/administering-your-instance/administering-your-instance-from-the-command-line/command-line-utilities#ghe-repo-gc). For more information about how site administrators can identify reachable commits, see [Identifying reachable commits](#identifying-reachable-commits).
-{% endif %}
+
 > [!IMPORTANT] GitHub Support won't remove non-sensitive data, and will only assist in the removal of sensitive data in cases where we determine that the risk can't be mitigated by rotating affected credentials.
 
 Collaborators must [rebase](https://git-scm.com/book/en/v2/Git-Branching-Rebasing), _not_ merge, any branches they created off of your old (tainted) repository history. One merge commit could reintroduce some or all of the tainted history that you just went to the trouble of purging.  They may need to take additional steps as well; see [Make sure other copies are cleaned up: clones of colleagues](https://htmlpreview.github.io/?https://github.com/newren/git-filter-repo/blob/docs/html/git-filter-repo.html#_make_sure_other_copies_are_cleaned_up_clones_of_colleagues) in the `git-filter-repo` manual.

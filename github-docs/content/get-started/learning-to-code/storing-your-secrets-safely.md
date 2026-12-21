@@ -119,7 +119,7 @@ We can now store our new token safely in our repository.
 
    ![Screenshot of a repository header showing the tabs. The "Settings" tab is highlighted by a dark orange outline.](/assets/images/help/repository/repo-actions-settings.png)
 
-1. In the "Security" section of the sidebar, select **{% octicon "key-asterisk" aria-hidden="true" aria-label="key-asterisk" %} Secrets and variables**, then click **Actions**.
+1. In the "Security and quality" section of the sidebar, select **{% octicon "key-asterisk" aria-hidden="true" aria-label="key-asterisk" %} Secrets and variables**, then click **Actions**.
 
 1. Under "Repository secrets," click **New repository secret**.
 1. In the **Name** field, type the name for your secret. For this exercise, we'll use `MY_TOKEN`.

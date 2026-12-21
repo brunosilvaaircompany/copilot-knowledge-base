@@ -8,16 +8,19 @@ If a REST API endpoint requires you to authenticate as an app, the documentation
 
 ## Using a JSON Web Token (JWT) to authenticate as a GitHub App
 
-1. Generate a JSON Web Token (JWT) for your app. For more information, see [Generating A Json Web Token JWT For A GitHub App](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-json-web-token-jwt-for-a-github-app).
-1. Include the JWT in the `Authorization` header of your request. In the following example, replace `YOUR_JWT` with your JWT.
+1. Obtain a JSON Web Token (JWT) for your app. For more information, see [Obtaining A Json Web Token JWT For A GitHub App](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/obtaining-a-json-web-token-jwt-for-a-github-app).
+1. Include the JWT in the `Authorization` header of your request. In the following example, replace `YOUR_JWT` with your JWT, and `YOUR_CLIENT_ID` with your app's client ID.
 
    ```shell
    curl --request GET \
-   --url "https://api.github.com{% elsif ghes %}http(s)://HOSTNAME/api/v3/app/installations" \
+   --url "https://api.github.com{% elsif ghes %}http(s)://HOSTNAME/api/v3/app?client_id=YOUR_CLIENT_ID" \
    --header "Accept: application/vnd.github+json" \
    --header "Authorization: Bearer YOUR_JWT" \
    --header "X-GitHub-Api-Version: {{ allVersions[currentVersion].latestApiVersion }}"
    ```
+
+   The `client_id` query parameter is required when you use an OIDC token. If you use a JWT signed with a private key, the parameter is optional and ignored.
+
 
 ## Using the Octokit.js SDK to authenticate as a GitHub App
 

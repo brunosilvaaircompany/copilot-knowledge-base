@@ -16,7 +16,7 @@ By default, code scanning analyzes your code periodically on the default branch 
 
 
 
-AI Scan for repositories adds alerts from on-demand scans of your default branch to the same alert list as CodeQL. You can use existing alert assignment, remediation, security campaign, and issue-linking workflows with these alerts. See [Ai Scan For Repositories](https://docs.github.com/en/code-security/concepts/code-scanning/ai-scan-for-repositories).
+AI Scan for repositories adds alerts from scans of your default branch to the same alert list as CodeQL. You can use your existing workflows to assign and remediate these alerts, include them in security campaigns, and link them to issues. See [Ai Scan For Repositories](https://docs.github.com/en/code-security/concepts/code-scanning/ai-scan-for-repositories).
 
 
 

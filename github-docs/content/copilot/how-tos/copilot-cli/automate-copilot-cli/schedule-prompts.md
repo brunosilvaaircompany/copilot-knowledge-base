@@ -17,7 +17,7 @@ In an interactive Copilot CLI session, type `/every` followed by the prompt you 
 /every [INTERVAL] PROMPT
 ```
 
-If you specify an interval, the prompt will be submitted after the interval has elapsed and then again on the same cadence until you delete the schedule entry or you end the interactive CLI session.
+If you specify an interval, the prompt will be submitted after the interval has elapsed and then again on the same cadence until you delete the schedule entry or you end the interactive CLI session. Copilot may also stop the schedule and report why if it can't continue, for example if the conversation becomes too large to send.
 
 ### Examples
 
@@ -62,6 +62,8 @@ The prompt fires once, after the delay has elapsed, and is then removed from the
 ## Scheduling a skill
 
 You can use `/every` and `/after` to schedule a skill. To do this, you can reference the skill explicitly by using its slash command, or you can use natural language to tell Copilot to run the skill.
+
+In a remote session, you can't start the prompt with the skill's slash command when you specify an interval, delay, or time. Use natural language to ask Copilot to run the skill instead. This doesn't work for skills that have `disable-model-invocation: true` in their frontmatter, because Copilot can't invoke those skills itself.
 
 > [!NOTE]
 > Only user-invocable skills and a subset of built-in slash commands can be scheduled. Commands that start a self-contained piece of work—such as `/plan`, `/review`, `/research`, or `/security-review`—are schedulable. Commands that change your session or configuration (for example, `/model`, `/clear`, `/compact`, `/permissions`, or `/sandbox`), that only display information (such as `/usage` or `/context`), or that manage scheduling itself (`/every` and `/after`) can't be scheduled, and Copilot rejects them when you try.

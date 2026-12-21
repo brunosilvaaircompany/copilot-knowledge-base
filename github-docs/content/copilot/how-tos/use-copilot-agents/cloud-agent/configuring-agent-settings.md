@@ -69,3 +69,19 @@ You must be a repository administrator to configure these settings.
 1. In the sidebar, under "Code, planning, and automation",
  click **Copilot** then **cloud agent**.
 1. On the "Copilot in the cloud" page, in the "Policies" section, disable the **Require approval for workflow runs** setting.
+
+## Choosing a sandbox size
+
+By default, sessions that run in a cloud sandbox use the Small size, with 2 vCPUs and 8 GB of memory. If your builds or tests need more resources, you can choose a larger size for the repository. For all sizes, see [About Cloud Sandboxes](https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/about-cloud-sandboxes#sandbox-sizes).
+
+You must be a repository administrator to configure this setting.
+
+1. On GitHub, navigate to the main page of the repository.
+
+1. Under your repository name, click **{% octicon "gear" aria-hidden="true" aria-label="gear" %} Settings**. If you cannot see the "Settings" tab, select the **{% octicon "kebab-horizontal" aria-label="More" %}** dropdown menu, then click **Settings**.
+
+   ![Screenshot of a repository header showing the tabs. The "Settings" tab is highlighted by a dark orange outline.](/assets/images/help/repository/repo-actions-settings.png)
+
+1. In the sidebar, under "Code, planning, and automation",
+ click **Copilot** then **Cloud agent**.
+1. On the "Copilot in the cloud" page, in the "Sandbox resources" section, click the **Sandbox size** dropdown menu, then click the size you want. GitHub saves your choice automatically.

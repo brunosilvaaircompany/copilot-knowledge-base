@@ -97,7 +97,7 @@ Chat is preconfigured with tools for tasks such as creating branches, updating f
 
 ### Agentic work
 
-Copilot can research a repository, plan changes, and implement them in the background. It can edit files and run tests and linters in a cloud development environment, rather than your local IDE.
+Copilot can research a repository, plan changes, and implement them in the background. It can edit files and run tests and linters in a cloud development environment, rather than your local IDE. In this environment, Copilot can also use computer use to interact with desktop applications and a web browser, for example to check how your changes look and behave. See [Computer Use](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use#computer-use-in-cloud-sessions).
 
 When you ask for changes, Copilot works against the repository and branch you provided. You can review the proposed changes and ask for refinements before creating a pull request, or request a pull request in your prompt.
 
@@ -113,7 +113,7 @@ Copilot can also generate a summary of your changes directly in a pull request d
 
 ### Getting pull requests ready to merge
 
-With Agent Merge, Copilot watches a pull request and works on the blockers you select: failed GitHub Actions workflows, merge conflicts, or both. Enable it with **Watch and fix** in the pull request's merge box. You can also enable it automatically for pull requests you create. See [Get Pull Requests Ready To Merge](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/get-pull-requests-ready-to-merge).
+With Agent Merge, Copilot watches a pull request and works on the blockers you select, such as failed GitHub Actions workflows, merge conflicts, review feedback, and security issues. Enable it with **Watch and fix** in the pull request's merge box. You can also enable it automatically for pull requests you create, or for every pull request in a repository or organization. See [Get Pull Requests Ready To Merge](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/get-pull-requests-ready-to-merge).
 
 ### Automations and agentic workflows
 
@@ -190,7 +190,7 @@ The newer Copilot in the cloud experience differs from the older Copilot cloud a
 | | Copilot cloud agent plus Copilot Chat experience | Copilot in the cloud |
 | --- | --- | --- |
 | **Default environment** | All web entry points for agents, including a repository's **Agents** tab, default to an GitHub Actions-based environment. | Cloud is the default where an environment choice is offered. Defaults can vary by workflow, so check the selected environment before starting. |
-| **Policies** | Separate policies for Copilot features such as cloud agent and Copilot Chat in GitHub. | A single organization and enterprise policy for Copilot in the cloud on GitHub.com and GitHub Mobile. |
+| **Policies** | Separate policies for Copilot features such as cloud agent and Copilot Chat in GitHub. | The **Copilot in the cloud** policy controls access on GitHub.com. On GitHub Mobile, both that policy and its **Copilot in GitHub Mobile** child policy must allow access. |
 | **Session choice** | Chat conversations and delegated cloud agent tasks are separate sessions. Agent tasks started from Copilot Chat run in an GitHub Actions-based environment. | You can choose where the chat and agent session runs, either in a cloud sandbox or an GitHub Actions-based environment. |
 
 ### Session context

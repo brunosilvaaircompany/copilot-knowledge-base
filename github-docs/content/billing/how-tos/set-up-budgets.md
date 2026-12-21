@@ -22,7 +22,7 @@ For Copilot under usage-based billing, user-level budgets add another layer to c
 
 For Advanced Security AI features, choose the budget that matches the spending you want to control:
 
-* Use a **Bundled AI credits budget** to set one spending limit across all features that use AI credits. If **Stop usage when budget limit is reached** is enabled, usage by another product can exhaust this budget and stop AI Scan and agentic autofix.
+* Use an **AI credits budget** to set one spending limit across all features that use AI credits. If **Stop usage when budget limit is reached** is enabled, usage by another product can exhaust this budget and stop AI Scan and agentic autofix.
 * Use a **Code Security AI Credits** SKU-level budget to set an independent spending limit for AI Scan and agentic autofix.
 
 Usually, choose one of these budgets as your primary control. If both hard budgets apply, exhausting either budget blocks further Code Security AI Credits usage.
@@ -44,12 +44,11 @@ The personal-account guidance for Code Security AI Credits does not apply to rep
 
 1. Click **Budgets and alerts**.
 1. To create a new budget, click **New budget**.
-1. Under "Budget Type" select **Product-level budget**, **SKU-level budget**, or **Bundled AI credits budget**.
+1. Under "Budget Type" select **AI credits budget**, **Product-level budget**, or **SKU-level budget**.
 
+   * To limit spending across all AI-credit SKUs, select **AI credits budget**.
    * To limit spending at a Product-level, in "Product-level budget" choose a product from the dropdown, for example: Codespaces.
-   * To limit spending at a SKU-level, in "SKU-level budget" choose a Product and then a SKU, for example: Codespaces and Codespaces storage.
-   * To limit spending across all AI-credit SKUs, select **Bundled AI credits budget**.
-   * To limit spending for one SKU, select **SKU-level budget**. Examples include Copilot AI credits, Spark AI credits, Copilot cloud agent, and Code Security AI Credits.
+   * To limit spending at a SKU level, in "SKU-level budget" choose a product and a SKU. Examples include Codespaces storage, Copilot AI credits, Spark AI credits, Copilot cloud agent, and Code Security AI Credits.
 
 1. Under "Budget scope", set the scope of spending for this budget.
 1. Under "Budget", set a budget amount.
@@ -85,7 +84,7 @@ You can set budgets and receive alerts when your usage of a product or license t
 * **Enterprise budget scopes**:
   * Metered products: the whole enterprise, a single organization, a single repository, or a single cost center
   * Enterprise licenses (metered): the whole enterprise or a single cost center
-  * AI credits (bundled): the whole enterprise, a single organization, a single cost center, or per user
+  * AI credits budget: the whole enterprise, a single organization, a single cost center, or per user
 
 ### Viewing budgets
 
@@ -106,18 +105,18 @@ If you are an organization owner, enterprise owner, or billing manager, all of y
 As the owner of an enterprise or organization account, or as a billing manager, you can set a budget at the account level, or at any level below this.
 
 1. In the "Budgets and alerts" view, click **New budget**.
-1. Under "Budget Type" select **Product-level budget**, **SKU-level budget**, or **Bundled AI credits budget**.
+1. Under "Budget Type" select **AI credits budget**, **Product-level budget**, or **SKU-level budget**.
 
+   * **AI credits budget**: Limits total overage spending across all SKUs that consume AI credits, including Copilot, Copilot cloud agent, Spark, and Advanced Security AI features. Each SKU uses the shared AI credits allowance before generating overage. After the allowance is exhausted, overage from every SKU counts toward the applicable **All AI credits** budget. To also limit overage for a specific SKU, create a SKU-level budget for that SKU. Available where overage spend is enabled.
    * **Product-level budget**: Limits spending on a single product (for example, Codespaces).
    * **SKU-level budget**: Limits spending on a specific SKU within a product, such as Secret Protection AI credits or GitHub Secret Protection within GitHub Advanced Security. For AI Scan and agentic autofix, select Advanced Security and the **Code Security AI Credits** SKU.
-   * **Bundled AI credits budget**: Limits total overage spending across all SKUs that consume AI credits, including Copilot, Copilot cloud agent, Spark, and Advanced Security AI features. Each SKU uses the shared AI credits allowance before generating overage. After the allowance is exhausted, overage from every SKU counts toward the applicable **All AI credits** budget. To also limit overage for a specific SKU, create a SKU-level budget for that SKU. Available where overage spend is enabled.
 
 1. Under "Budget scope", set the scope of spending for this budget.
 
    * **Enterprise**: Tracks spending across all organizations, repositories, and cost centers in the enterprise.
    * **Organization**: Tracks spending for all repositories in the organization.
    * **Cost center**: Tracks spending for a single cost center.
-   * **Users**: Sets a per-user budget. Available when you select **Bundled AI credits budget** as the budget type.
+   * **Users**: Sets a per-user budget. Available when you select **AI credits budget** as the budget type.
      * Leave the user field empty to create a universal budget that applies to all Copilot-licensed users.
      * Select a cost center to create a user-level budget that applies to every user in that cost center. This sets one per-user amount for all current and future members, and overrides the universal budget for them.
      * Select a specific user to create an individual budget that overrides both the universal budget and any cost center user-level budget for that user.

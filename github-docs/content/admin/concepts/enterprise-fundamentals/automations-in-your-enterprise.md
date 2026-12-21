@@ -57,6 +57,11 @@ GitHub Actions and GitHub Apps are deeply connected:
 
 * Workflow permissions map directly to GitHub App permissions.
 * Workflows can authenticate as a specific GitHub App using `actions/create-github-app-token`.
+
+  With workload federation, trusted workflows can authenticate as the app using an OIDC token instead of signing a JWT with a stored private key, and app managers control exactly which workflows are trusted. Currently, GitHub Actions is the only supported issuer for workload federation. **The app must be owned by an organization and "private"** (can be installed "Only on this account").
+
+ See [Workload Federation In GitHub Apps](https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/workload-federation-in-github-apps).
+
 * GitHub Apps can trigger workflows through events such as `repository_dispatch`.
 
 ## External automations and services

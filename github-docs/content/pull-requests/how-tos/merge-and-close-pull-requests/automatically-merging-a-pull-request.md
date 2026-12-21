@@ -10,7 +10,7 @@ Auto-merge is disabled if someone without write permissions pushes new changes t
 
 
 
-To have Copilot fix failed GitHub Actions workflows and merge conflicts before auto-merge completes, you can also enable Agent Merge. Agent Merge fixes the blockers you select, while auto-merge waits for all merge requirements to be met. See [Get Pull Requests Ready To Merge](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/get-pull-requests-ready-to-merge).
+To have Copilot fix failed GitHub Actions workflows, merge conflicts, and review feedback before auto-merge completes, you can also enable Agent Merge. Agent Merge fixes the blockers you select, while auto-merge waits for all merge requirements to be met. See [Get Pull Requests Ready To Merge](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/get-pull-requests-ready-to-merge).
 
 
 

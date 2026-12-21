@@ -256,6 +256,9 @@ If your repositories are configured with GitHub Code Quality, you can use rulese
 * Analysis fails for any reason, for example: you have exhausted your budget for actions minutes.
 * Code Quality found a result of a severity of the level defined in the ruleset, or a higher severity.
 
+When Code Quality is enabled on a repository and an active ruleset includes the **Require code quality results** rule, GitHub also blocks direct pushes (including API branch updates without a pull request) and Git CLI merges to targeted branches. This applies even if the ruleset doesn't include the **Require a pull request before merging** rule. Changes to targeted branches must be merged through a pull request via the GitHub UI, the GitHub API, or a merge queue. Roles, teams, or GitHub Apps with "Always allow" bypass permissions on the ruleset can still bypass this rule.
+
+
 For more information, see [Code Quality](https://docs.github.com/en/code-security/concepts/code-quality/code-quality) and [Set Pr Thresholds](https://docs.github.com/en/code-security/how-tos/maintain-quality-code/set-pr-thresholds).
 
 ## Require license compliance results before merging

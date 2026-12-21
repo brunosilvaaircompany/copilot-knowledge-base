@@ -278,7 +278,7 @@ If you are authenticating with a GitHub App, you can create an installation acce
    ```
 
    > [!NOTE]
-   > In most cases, you can use `Authorization: Bearer` or `Authorization: token` to pass a token. However, if you are passing a JSON web token (JWT), you must use `Authorization: Bearer`.
+   > In most cases, you can use `Authorization: Bearer` or `Authorization: token` to pass a token. However, in this case, you must use `Authorization: Bearer`.
 
 
 ## Using `curl` commands in GitHub Actions

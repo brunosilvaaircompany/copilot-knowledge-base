@@ -15,7 +15,7 @@ Model usage draws on your Copilot plan's AI credits, while sandbox compute uses 
 
 ## What changed for administrators?
 
-* **One policy controls access.** The **Copilot in the cloud** policy now covers web and mobile conversations and delegated work. You can enable it for all or selected organizations.
+* **One policy controls access, with a separate mobile control.** The **Copilot in the cloud** policy covers web and mobile conversations and delegated work. You can enable it for all or selected organizations. Its **Copilot in GitHub Mobile** child policy lets you turn off mobile access without affecting other surfaces.
 
 * **Repository access controls both activities.** The organization's existing repository selection now determines which repositories people can chat about as well as delegate work in. See [How your existing settings were migrated](#how-your-existing-settings-were-migrated).
 
@@ -31,6 +31,17 @@ Your organization's **Repository access** selection carried over. If you previou
 ### If you can no longer chat with Copilot about a repository
 
 If the cloud policy is enabled but people can't chat about a repository, ask an organization owner to check **Repository access** under **Copilot** > **Cloud** in the organization's settings. To restore access to one repository, include it in **Selected repositories**. You don't need to enable every repository or change the enterprise policy. See [Configuring repository access](/copilot/how-tos/administer-copilot/manage-for-organization/manage-copilot-in-the-cloud#disabling-the-cloud-agent-in-your-repositories).
+
+### If you want to turn off Copilot in GitHub Mobile
+
+**Copilot in GitHub Mobile** is a child policy of **Copilot in the cloud**. It controls all Copilot features in the GitHub Mobile app, including starting, continuing, and viewing cloud sessions. People can use Copilot in GitHub Mobile only when both policies allow it.
+
+The mobile policy starts enabled and doesn't restore choices from the former mobile policy. To block mobile access, turn off the mobile policy. Copilot in the cloud stays available on other surfaces.
+
+When you turn off the mobile policy, sessions already open in the app can continue until they reconnect or the user reopens the app.
+
+
+Enterprise owners can set the mobile policy under **Copilot in the cloud** in the enterprise's **AI controls** tab. See [Manage Copilot In The Cloud](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-agents/manage-copilot-in-the-cloud#managing-the-copilot-in-the-cloud-policy). If the enterprise lets organizations decide, organization owners can set it in the organization's Copilot policies. See [Manage Copilot In The Cloud](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-copilot-in-the-cloud#enabling-copilot-in-the-cloud-for-your-members).
 
 ## What developers can do in a cloud session
 
@@ -48,13 +59,15 @@ Use the **sandbox** or **GitHub Actions** column in the policy reference for the
 
 ## Controls for security and governance
 
-The **Copilot in the cloud** policy controls access to the cloud experience as a whole. You can restrict Copilot access to repositories, and it's use of tools and integrations without disabling the feature. You cannot separately disable individual features and surfaces, such as chatting and delegated work, web and mobile, or GitHub Actions sessions and cloud sandboxes.
+The **Copilot in the cloud** policy controls access to the cloud experience as a whole. Its **Copilot in GitHub Mobile** child policy controls access in the mobile app. You can restrict Copilot's access to repositories, and its use of tools and integrations, without disabling the feature. You cannot separately disable other features and surfaces, such as chatting and delegated work, or GitHub Actions sessions and cloud sandboxes.
 
 The defaults below are not a record of how your settings migrated. If a feature policy is unconfigured, your **Default policy for new features and clients** can determine its effective setting. See [Default availability of features](/copilot/concepts/enterprise/default-availability#default-availability-of-features).
 
 Choose controls based on what you need to restrict or monitor:
 
 * **Feature access**: Use the **Copilot in the cloud** policy to control access for your enterprise, or let organizations decide. The feature is enabled for eligible members unless restricted by policy. See [Review your cloud policy](#review-your-cloud-policy).
+
+* **Mobile access**: Use the **Copilot in GitHub Mobile** child policy to turn off Copilot in the mobile app while keeping other cloud access available. The policy starts enabled and doesn't restore choices from the former mobile policy. See [Turn off Copilot in GitHub Mobile](#if-you-want-to-turn-off-copilot-in-github-mobile).
 
 * **Repository access**: Organization owners use **Repository access** to choose which repositories allow chatting and delegated work. All repositories are included by default unless a selection is in place. See [Restore repository access](#if-you-can-no-longer-chat-with-copilot-about-a-repository).
 
@@ -122,4 +135,4 @@ Set a separate product- or SKU-level cloud sandbox budget. Select **Stop usage w
 
 ## Review your cloud policy
 
-In your enterprise's **AI controls** tab, review **Copilot in the cloud**. To roll it out to a subset of your enterprise, choose **Enabled for selected organizations**, then have those organization owners review **Repository access**. See [Manage Copilot In The Cloud](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-agents/manage-copilot-in-the-cloud).
+In your enterprise's **AI controls** tab, review **Copilot in the cloud**. To roll it out to a subset of your enterprise, choose **Enabled for selected organizations**, then have those organization owners review **Repository access**. Then review **Copilot in GitHub Mobile**. It defaults to enabled. You can disable it if you don't want people to use Copilot in GitHub Mobile. See [Manage Copilot In The Cloud](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-agents/manage-copilot-in-the-cloud).

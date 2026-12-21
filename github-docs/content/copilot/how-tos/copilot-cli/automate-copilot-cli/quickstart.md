@@ -17,7 +17,7 @@ When you want to pass Copilot CLI a prompt without initiating an interactive ses
 copilot -p "Summarize what this file does: ./README.md"
 ```
 
-Any prompt you would type in an interactive session works with `-p`.
+The CLI processes the prompt and exits when the run finishes.
 
 ## Use Copilot CLI in a script
 
@@ -37,7 +37,10 @@ Let's create a script that finds all files larger than 10 MB in the current dire
     
     while IFS= read -r -d '' file; do
         size=$(du -h "$file" | cut -f1)
-        description=$(copilot -p "Describe this file briefly: $file" -s 2>/dev/null)
+        if ! description=$(copilot -p "Describe this file briefly: $file" -s); then
+            printf 'Could not describe %s\n' "$file" >&2
+            exit 1
+        fi
         BODY+="File: $file"$'\n'"Size: $size"$'\n'"Description:     $description"$'\n\n'
     done < <(find . -type f -size +10M -print0)
     

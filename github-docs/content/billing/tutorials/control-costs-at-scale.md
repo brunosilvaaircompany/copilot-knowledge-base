@@ -84,9 +84,9 @@ Create one budget for each product, SKU, or group of SKUs that you want to contr
 
 1. On the  "Billing and licensing tab", click {% octicon "bell" aria-hidden="true" aria-label="bell" %} **Budgets and alerts** to display the existing budgets.
 1. Click **New budget** to open the "New monthly budget" page.
-1. Under "Budget Type" select **Product-level budget**, **SKU-level budget**, or **Bundled AI credits budget**.
+1. Under "Budget Type" select **AI credits budget**, **Product-level budget**, or **SKU-level budget**.
 
-   * To limit spending for all AI credits, use the "Bundled AI credits budget".
+   * To limit spending across all AI-credit SKUs, select **AI credits budget**.
    * To limit spending at the product level, in "Product-level budget", choose a product from the dropdown (for example, Codespaces).
    * To limit spending at the SKU level, in "SKU-level budget", choose a product and a SKU (for example, Copilot and Copilot AI credits).
 

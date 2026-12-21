@@ -25,6 +25,8 @@ To unblock your pull request, you need to fix or dismiss the findings that meet 
 1. Fix or dismiss the relevant findings. For detailed instructions, see [Fix Findings On A Pr](https://docs.github.com/en/code-security/how-tos/maintain-quality-code/fix-findings-on-a-pr).
 1. Verify the merge block banner is no longer present in the "Checks" section of your pull request.
 
+Once your pull request is unblocked, merge it using the GitHub UI, the GitHub API, or a merge queue. Pushing directly to a targeted branch or merging a pull request through the Git CLI is blocked with the message `Code quality checks require merging via API or UI.`
+
 ## Resolving a coverage threshold block
 
 If your pull request is blocked by a coverage threshold rule, you'll see a merge block banner in the "Checks" section with a message describing which threshold was not met. For example:

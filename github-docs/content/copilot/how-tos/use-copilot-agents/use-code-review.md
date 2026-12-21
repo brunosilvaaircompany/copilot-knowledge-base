@@ -12,6 +12,8 @@ Copilot code review uses GitHub Actions to run agentic capabilities. For more in
 
 Copilot code review is also available for organization members without a Copilot license, when enabled by an enterprise administrator or organization owner. See [Copilot code review for organization members without a Copilot license](/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#copilot-code-review-without-a-copilot-license).
 
+To enable secret scanning during pull request reviews, see [Configure Code Review](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review#enabling-secret-protection-ai-scan).
+
 ## Using Copilot code review
 
 These instructions explain how to use Copilot code review in the GitHub website. To see instructions for other popular coding environments, click the appropriate tab at the top of the page.
@@ -68,9 +70,7 @@ With review effort levels, you can choose the level of thoroughness of Copilot's
 * **Balanced**: Deeper analysis of complex logic, security-sensitive code, and cross-service changes, using a higher-reasoning model.
 * **Max**: The highest-effort review. Uses multiple high-reasoning models for the most intensive review of pull requests that require the most scrutiny.
 
-Alternatively, you can select **Adaptive** to let Copilot choose Lite, Balanced, or Max based on the complexity and risk of your pull request. Adaptive never picks a level above the maximum review effort level set for your enterprise, organization, or repository. Unless you set a different default, the review effort level defaults to Balanced, not Adaptive.
-
-> [!NOTE] Adaptive is currently in public preview and subject to change.
+Alternatively, you can select **Adaptive** to let Copilot choose Lite, Balanced, or Max based on the complexity and risk of your pull request. Adaptive never picks a level above the maximum review effort level set for your enterprise, organization, or repository. Unless you set a different default, the review effort level defaults to Balanced.
 
 Higher effort levels consume more AI credits. As a rough guide, a review costs approximately $0.25 USD on average with Lite, $1.50 USD with Balanced, and $10 USD with Max. Actual costs vary by review, depending on factors such as pull request size. For estimated ranges, see [Code Review](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#estimated-consumption).
 

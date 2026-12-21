@@ -757,7 +757,7 @@ This trigger only receives events when the workflow file is on the default branc
 The triggered workflow receives the inputs in the `inputs` context. For more information, see [Contexts](/actions/reference/workflows-and-actions/contexts#inputs-context).
 
 > [!NOTE]
-> * The workflow will also receive the inputs in the `github.event.inputs` context. The information in the `inputs` context and `github.event.inputs` context is identical except that the `inputs` context preserves Boolean values as Booleans instead of converting them to strings. The `choice` type resolves to a string and is a single selectable option.
+> * For `workflow_dispatch`, the workflow also receives the inputs in the `github.event.inputs` context, where all input values are strings. In the `inputs` context, `boolean` inputs are Booleans, and all other declared types, including `number`, are strings. The `choice` type resolves to a string and is a single selectable option.
 > * The maximum number of top-level properties for `inputs` is 25 . 
 > * The maximum payload for `inputs` is 65,535 characters.
 
@@ -808,6 +808,10 @@ A boolean specifying whether the input must be supplied.
 ## `on.workflow_dispatch.inputs.<input_id>.type`
 
 The value of this parameter is a string specifying the data type of the input. This must be one of: `boolean`, `choice`, `number`, `environment` or `string`.
+
+The `environment` type populates a dropdown in the **Run workflow** dialog with existing repository environments and supplies the selected environment name as a string. Unlike `choice`, it does not accept `options`.
+
+Selecting an environment input does not associate a job with that environment. To apply the intended preconfigured environment's deployment protection rules and control access to its secrets, set the job's environment to that name. For more information, see [`jobs.<job_id>.environment`](#jobsjob_idenvironment).
 
 ## `on.workflow_dispatch.inputs.<input_id>.description`
 

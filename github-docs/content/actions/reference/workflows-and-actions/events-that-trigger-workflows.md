@@ -1313,8 +1313,10 @@ on: workflow_dispatch
 
 You can configure custom-defined input properties, default input values, and required inputs for the event directly in your workflow. When you trigger the event, you can provide the `ref` and any `inputs`. When the workflow runs, you can access the input values in the `inputs` context. For more information, see [Contexts](https://docs.github.com/en/actions/reference/workflows-and-actions/contexts).
 
+For the supported input types, see [`on.workflow_dispatch.inputs.<input_id>.type`](/actions/reference/workflows-and-actions/workflow-syntax#onworkflow_dispatchinputsinput_idtype).
+
 > [!NOTE]
-> * The workflow will also receive the inputs in the `github.event.inputs` context. The information in the `inputs` context and `github.event.inputs` context is identical except that the `inputs` context preserves Boolean values as Booleans instead of converting them to strings. The `choice` type resolves to a string and is a single selectable option.
+> * For `workflow_dispatch`, the workflow also receives the inputs in the `github.event.inputs` context, where all input values are strings. In the `inputs` context, `boolean` inputs are Booleans, and all other declared types, including `number`, are strings. The `choice` type resolves to a string and is a single selectable option.
 > * The maximum number of top-level properties for `inputs` is 25 . 
 > * The maximum payload for `inputs` is 65,535 characters.
 

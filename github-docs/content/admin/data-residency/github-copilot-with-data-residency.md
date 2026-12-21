@@ -53,12 +53,10 @@ Users will be able to see available models for your region in the model selector
 * GPT-4o mini
 * GPT-4o
 * GPT-5.3-Codex
-* Claude Haiku 4.5
 * Claude Haiku 5.5
 * Claude Sonnet 5
 * Claude Sonnet 5.5
 * Claude Opus 5.5
-* Gemini 4 Argon
 
 * Gemini 4 Carbon
 * Gemini 4 Hydrogen
@@ -78,12 +76,10 @@ Users will be able to see available models for your region in the model selector
 * GPT-6.2 Astra
 * GPT-6.2 Sol
 * GPT-6.3 Astra
-* Claude Haiku 4.5
 * Claude Haiku 5.5
 * Claude Opus 5.5
 * Claude Sonnet 5
 * Claude Sonnet 5.5
-* Gemini 4 Argon
 * Gemini 4 Carbon
 * Gemini 4 Hydrogen
 * Gemini 4 Neon

@@ -6,10 +6,12 @@ Data residency makes it easy to separate open source and enterprise work, and he
 
 The available regions are:
 
-* EU (includes Azure regions in EFTA countries, currently Norway and Switzerland)
 * Australia
-* US
+* Brazil
+* EU (includes Azure regions in EFTA countries, currently Norway and Switzerland)
+* India
 * Japan
+* US
 
 In the future, GitHub plans to offer data residency in more regions.
  To learn how GitHub handles data storage, see [About Storage Of Your Data With Data Residency](https://docs.github.com/en/admin/data-residency/about-storage-of-your-data-with-data-residency).

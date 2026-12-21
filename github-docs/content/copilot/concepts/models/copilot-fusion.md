@@ -8,40 +8,54 @@
 
 ## Overview
 
-Copilot Fusion is an intelligent runtime model router and orchestrator. It chooses models and execution patterns for your task, then returns a single response. For example, it can choose one model to draft a solution and a separate model for review.
+Copilot Fusion is an intelligent runtime model router and orchestrator. It chooses models and workflow patterns for your task, then returns a single response. For example, it can choose one model to draft a solution and a separate model for review.
 
-You select Copilot Fusion in the model picker, but you aren't selecting a specific model. You're choosing a system that routes and orchestrates models at runtime. You don't need to switch models during a task or decide which model suits each step. For each request, Copilot Fusion selects the right execution pattern and the models that run it.
+You select Copilot Fusion in the model picker, but you aren't selecting a specific model. You're choosing a system that routes and orchestrates models at runtime. You don't need to switch models during a task or decide which model suits each step. For each request, Copilot Fusion selects the right workflow pattern and the models that run it.
 
 Copilot Fusion also considers real-time system health and availability when choosing models. Routing occurs along natural cache boundaries and large changes in conversation complexity to avoid additional cache-related costs without quality improvements.
 
-### How Copilot Fusion works
+## How Copilot Fusion works
 
-Copilot Fusion evaluates each task and uses capability signals for reasoning, code generation, debugging, and tool use, to select the most efficient execution pattern that meets the quality bar for your chosen effort level.
+You choose the effort level for Copilot Fusion. Copilot Fusion evaluates each task and uses capability signals for reasoning, code generation, debugging, and tool use to select a workflow pattern based on your selected effort level.
 
-Depending on the effort level and task, Copilot Fusion chooses one of three execution patterns:
+Copilot Fusion draws on a mix of models: versatile models for straightforward work, and models with stronger reasoning for harder problems. Copilot Fusion sets each model's reasoning effort for its role in the workflow. This model-specific setting is separate from the Copilot Fusion effort level you select. The model pool changes as new models become available and as GitHub evaluates which models perform best.
 
-| Execution pattern | Description |
+While Copilot Fusion works, you can follow the progress of each step and the models being used. Intermediate drafts might be revised or discarded, so Copilot Fusion only shows you the final response.
+
+Copilot Fusion doesn't have a context window of its own. Each model used during a turn operates within its own context limits. The context window shown for Copilot Fusion is a conservative value based on the smallest limits among the models it uses.
+
+A turn starts when you send a prompt and ends when Copilot finishes its response. When the response is provided, you can hover over the effort level name below the response to see a list of models used.
+
+### Workflow patterns
+
+For each turn in a conversation, Copilot Fusion chooses a workflow pattern and the models that run it, based on the effort level you select. Choosing a workflow pattern adds minimal latency.
+
+Depending on the task and your selected effort level, Copilot Fusion uses one of three workflow patterns:
+
+| Workflow pattern | Description |
 | --- | --- |
-| Single | One model completes the task. |
-| Cascade | An efficient model drafts a solution, and a judge inspects the draft and decides whether to accept it or escalate to a stronger model. |
-| Critique | One model drafts a response while multiple models independently critique it in parallel. Their feedback is aggregated, and the original model revises its response based on the combined feedback. |
+| Single | One model handles the turn. |
+| Cascade | An efficient model drafts a response, and a read-only judge reviews the draft. The judge either accepts the draft or escalates the work to a stronger model, which revises the draft. |
+| Critique | One model drafts a response. Models from a different model family than the drafting model review the draft independently and in parallel. The drafting model then revises its response based on their combined feedback. |
 
-Copilot Fusion chooses an execution pattern when needed, for each prompt, so different prompts in the same session can use different execution patterns. For example, if your first prompt uses the single pattern, a follow-up prompt can use the critique pattern.
+The effort level you select influences Copilot Fusion's choice of workflow pattern and models. Fusion Standard uses only the single pattern, while Fusion High and Fusion Max can also use cascade or critique. If you select Fusion Max, Copilot Fusion can use the most capable models at their highest reasoning effort.
 
-Choosing an execution pattern is a lightweight step that adds minimal latency.
+When choosing a workflow pattern, Copilot Fusion evaluates your recent messages in the conversation, not only your latest prompt. Because the pattern is chosen for each turn, different turns in the same conversation can use different patterns. For example, if you select Fusion High or Fusion Max, a quick fix might use the single pattern, and a follow-up request to refactor code across several files might use the cascade or critique pattern.
 
-Copilot Fusion only adds model calls when a task warrants them. This means a straightforward task doesn't wait or use AI credits for a review it doesn't need.
+Copilot Fusion uses the single pattern for most turns. It uses cascade or critique when a review is likely to improve the result, so a straightforward task doesn't wait or use AI credits for a review it doesn't need.
 
-* The single execution pattern behaves like a request to one model.
+* The single workflow pattern behaves like a request to one model.
 * Cascade and critique take longer because they include model calls for review.
 
-Copilot Fusion draws on a mix of models: versatile models for straightforward work, and models with stronger reasoning for harder problems. Reasoning effort and model choice are set per step. The model pool changes as new models become available and as GitHub evaluates which models perform best.
+### Prompt caching
 
-While Copilot Fusion works, you can follow the progress of each step and the model being used. Intermediate drafts might be revised or discarded, so Copilot Fusion only shows you the final response.
+Copilot Fusion keeps the main conversation on the same model whenever possible so that the model can reuse its cached context.
 
-Copilot Fusion doesn't have a context window of its own. Each step runs within the context limits of the model running it. The context window shown for Copilot Fusion is a conservative value based on the smallest limits among the models it uses.
+While Copilot Fusion works, you can follow the progress of each step and the model being used. The conversation timeline may display a preview response from a first pass. A preview isn't the final response and Copilot might revise or discard it.
 
-When the response is provided, you can hover over the effort level name below the response to see a list of models used.
+To avoid unnecessary switches, judges and critics review the work without taking over the main conversation. For follow-up turns, Copilot Fusion prefers to keep the current main model and workflow pattern. It weighs the cost of switching against changes in the task, such as a quick fix becoming a refactor across several files.
+
+When the main model's cache is reused across turns, input costs can be lower in longer conversations, while Copilot Fusion can still use other models for review or switch models when the task requires it.
 
 ## Copilot Fusion effort levels
 
@@ -137,7 +151,7 @@ Copilot Fusion keeps your main conversation on the same model whenever possible,
 
 * Copilot Fusion works separately from subagents and doesn't start them.
 * If Copilot Fusion discards a draft, changes that the draft already made in your workspace, such as file edits, aren't undone automatically. Review changes before you commit them.
-* The execution patterns and model pool used may change over time.
+* The workflow patterns and model pool used may change over time.
 
 ## Further reading
 

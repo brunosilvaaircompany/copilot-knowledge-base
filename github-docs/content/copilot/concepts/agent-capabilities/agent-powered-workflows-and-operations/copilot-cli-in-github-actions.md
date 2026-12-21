@@ -4,7 +4,7 @@
 
 When you run Copilot CLI in a GitHub Actions workflow, you can authenticate using either a personal access token (PAT) or the built-in `GITHUB_TOKEN`.
 
-* **Using a PAT**: The workflow authenticates as the user who created the PAT. AI credits are drawn from that user's Copilot seat entitlements, and their license determines which models and features are available. This works in any repository but introduces operational and security risks for organizations running automations at scale.
+* **Using a PAT**: Use a fine-grained personal access token with the "Copilot Requests" permission. The workflow authenticates as the user who created the PAT. AI credits are drawn from that user's Copilot seat entitlements, and their license determines which models and features are available. This works in any repository but introduces operational and security risks for organizations running automations at scale.
 * **Using `GITHUB_TOKEN`**: The workflow authenticates as an installation, with no individual user associated with the request. How AI credits are billed depends on where the workflow runs:
 
   * In a **personally-owned repository**, usage is billed to the repository owner's Copilot seat.

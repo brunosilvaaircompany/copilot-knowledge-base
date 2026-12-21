@@ -108,6 +108,14 @@ When you use your own LLM provider, GitHub Desktop sends prompts and repository 
 
 Always review generated commit messages and conflict-resolution suggestions before committing. For more information, see [Responsible Use](https://docs.github.com/en/copilot/responsible-use).
 
+## Turning off Copilot in GitHub Desktop
+
+Using Copilot in GitHub Desktop is optional. For accounts on GitHub.com, open [Copilot feature settings](https://github.com/settings/copilot/features) and turn off **Copilot in GitHub Desktop**. This setting affects Copilot only in GitHub Desktop. It doesn't change your access to other Copilot features.
+
+If your organization or enterprise manages your Copilot settings and you can't change this setting, contact your administrator.
+
+To disable Copilot Free across GitHub.com, see [Disable Copilot Free](https://docs.github.com/en/copilot/how-tos/manage-your-account/disable-copilot-free).
+
 ## Further reading
 
 * [Committing And Reviewing Changes To Your Project In GitHub Desktop](https://docs.github.com/en/desktop/making-changes-in-a-branch/committing-and-reviewing-changes-to-your-project-in-github-desktop)

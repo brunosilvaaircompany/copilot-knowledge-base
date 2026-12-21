@@ -8,7 +8,7 @@ Before enabling Copilot, choose the billing model that fits your enterprise's ne
 
 **Enterprise owners** can set up Copilot and control access across their enterprise. Activation depends on the plan:
 
-* For **Copilot access**, your enterprise must work with a GitHub or Microsoft account team. Check eligibility and activation or transition options in [Whats Changing With GitHub Enterprise And Copilot](https://docs.github.com/en/copilot/get-started/whats-changing-with-github-enterprise-and-copilot). Contact your account team to activate a new enterprise or transition an existing enterprise.
+* For **Copilot access**, contact your GitHub or Microsoft account team to activate access for a new enterprise or an existing enterprise without a Copilot Business or Copilot Enterprise plan. If your enterprise already uses Copilot Business or Copilot Enterprise, see [Whats Changing With GitHub Enterprise And Copilot](https://docs.github.com/en/copilot/get-started/whats-changing-with-github-enterprise-and-copilot) to check eligibility and learn how to schedule a transition.
 
 * For **Copilot Business or Copilot Enterprise on GitHub.com**, if you pay by credit card or PayPal, you can [subscribe here](https://github.com/github-copilot/purchase?ref_product=copilot&ref_type=purchase&ref_style=button&utm_source=reusable-subscribe-enterprise-doc-purchase&utm_medium=docs&utm_campaign=universe-2026).
 
@@ -61,7 +61,11 @@ For instructions, see [Grant Access](https://docs.github.com/en/copilot/how-tos/
 
 ## Help developers get started
 
-Ask developers to sign in to their IDE with the account that has enterprise-provided access, then complete their first task. They can follow [Quickstart For Using GitHub Copilot In Your Ide](https://docs.github.com/en/copilot/get-started/quickstart-for-using-github-copilot-in-your-ide).
+After developers receive a seat, ask them to sign in with the GitHub account that has access to Copilot through your enterprise. Share a quickstart for their first task:
+
+* **IDE**: Developers can ask a question about their code in their editor. See [Quickstart For Using GitHub Copilot In Your Ide](https://docs.github.com/en/copilot/get-started/quickstart-for-using-github-copilot-in-your-ide).
+* **Copilot app**: If your policies allow the GitHub Copilot app, developers can start an agent session to make a small code change. See [Quickstart Copilot App](https://docs.github.com/en/copilot/get-started/quickstart-copilot-app).
+
 
 ## Review usage and spending
 

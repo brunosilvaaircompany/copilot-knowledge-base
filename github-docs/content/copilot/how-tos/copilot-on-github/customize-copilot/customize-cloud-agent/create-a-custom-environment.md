@@ -1,10 +1,15 @@
 # Creating a custom environment for agents
 
+> [!NOTE]
+> Custom environments are in public preview and subject to change.
+
 As an alternative to using GitHub Actions or cloud sandboxes managed by GitHub, you can provide a custom environment for GitHub Copilot sessions. A custom environment is a Linux machine or codespace running the Copilot host, `copilotd`.
 
 You create the host and register it with your GitHub account. You can then select it as an environment in a client that supports custom environments. Registration makes an existing host available to clients.
 
-You need a Copilot license and access to custom environments. You are responsible for the machine, its workspace and tools, and keeping the host running and up to date. Closing a client connection does not stop the host or the machine.
+A custom environment is for a single user. Only you can start sessions on a machine or codespace that you register, and others can't share it.
+
+Custom environments are available with all Copilot plans and are enabled by default. You are responsible for the machine, its workspace and tools, and keeping the host running and up to date. Closing a client connection does not stop the host or the machine.
 
 ## Using a Linux machine
 
@@ -12,7 +17,7 @@ Use Copilot CLI to run and register the host on a Linux machine.
 
 ### 1. Prepare the host
 
-You need a Linux machine and npm or Homebrew to install the prerelease version of Copilot CLI. For installation requirements and other installation methods, see [Install Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli).
+You need a Linux machine and npm or Homebrew to install the prerelease version of Copilot CLI. During the public preview, custom environments require the prerelease version. For installation requirements and other installation methods, see [Install Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli).
 
 1. On the machine you want to use, prepare the workspace and install the tools and dependencies that your agent sessions need.
 1. Install the prerelease version of Copilot CLI with npm:
@@ -37,12 +42,6 @@ The host registers as an environment owned by the account you authenticate with.
    copilot login
    ```
 
-1. Start Copilot CLI so that your account settings and feature flags load, then exit the interactive session:
-
-   ```shell
-   copilot
-   ```
-
 1. Start the environment host. Replace `HOST-NAME` with a name that you will recognize in the environment selector.
 
    ```shell
@@ -56,7 +55,7 @@ The host registers as an environment owned by the account you authenticate with.
 Connect from a client that supports selecting registered environments.
 
 1. Sign in to the client with the same GitHub account you used to register the host.
-1. Open **Environments** and select the host by the name you registered.
+1. Before you create a session, open **Environments** and select the host by the name you registered.
 
    The client connects to the running host, where your agent sessions execute.
 
@@ -112,7 +111,7 @@ The feature starts `copilotd` and registers the codespace automatically when the
 Use a client that supports selecting registered environments. The token used to sign in to the client must include the `codespace` scope.
 
 1. Sign in to the client with the GitHub account that owns the codespace.
-1. Open **Environments** and select the codespace.
+1. Before you create a session, open **Environments** and select the codespace.
 
    If the codespace is stopped, connecting wakes it and starts `copilotd` automatically.
 

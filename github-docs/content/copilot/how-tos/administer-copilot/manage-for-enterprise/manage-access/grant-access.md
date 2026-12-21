@@ -97,7 +97,11 @@ For billing and access effects, see [License Changes](https://docs.github.com/en
 
 ## Next steps
 
-After assigning access, ask developers to sign in with the account that has their enterprise-provided license. See [Quickstart For Using GitHub Copilot In Your Ide](https://docs.github.com/en/copilot/get-started/quickstart-for-using-github-copilot-in-your-ide).
+After developers receive a seat, ask them to sign in with the GitHub account that has access to Copilot through your enterprise. Share a quickstart for their first task:
+
+* **IDE**: Developers can ask a question about their code in their editor. See [Quickstart For Using GitHub Copilot In Your Ide](https://docs.github.com/en/copilot/get-started/quickstart-for-using-github-copilot-in-your-ide).
+* **Copilot app**: If your policies allow the GitHub Copilot app, developers can start an agent session to make a small code change. See [Quickstart Copilot App](https://docs.github.com/en/copilot/get-started/quickstart-copilot-app).
+
 
 > [!TIP]
 > To plan policies, guardrails, and feature rollout across your enterprise, see [Enterprise Ai Governance](https://docs.github.com/en/copilot/get-started/enterprise-ai-governance).

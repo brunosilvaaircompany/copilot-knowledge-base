@@ -91,7 +91,7 @@ When you create a budget for cloud sandboxes, you can choose between two budget 
 If you enable **Stop usage when budget limit is reached**, additional cloud sandbox usage is blocked once the budget reaches 100%, and a banner notifies users in the affected scope.
 
 > [!NOTE]
-> Cloud sandboxes for GitHub Copilot are not part of the "Bundled AI credits" budget type. Bundled AI credits budgets apply only to SKUs that consume AI credits (such as GitHub Copilot AI credits, cloud agent AI credits, and GitHub Spark AI credits). To control cloud sandbox spending, use a product-level or SKU-level budget.
+> Cloud sandboxes for GitHub Copilot aren't covered by an AI credits budget. This budget type applies only to SKUs that consume AI credits (such as GitHub Copilot AI credits, cloud agent AI credits, and GitHub Spark AI credits). To control cloud sandbox spending, use a product-level or SKU-level budget.
 
 ## Viewing your cloud sandbox usage
 

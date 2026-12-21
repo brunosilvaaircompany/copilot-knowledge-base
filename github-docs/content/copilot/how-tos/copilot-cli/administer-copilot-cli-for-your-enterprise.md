@@ -22,7 +22,7 @@ You can control the use of Copilot CLI by configuring a policy.
 
 ## How do other AI controls affect Copilot CLI?
 
-Not all enterprise-level AI controls and policies apply to Copilot CLI. These are the controls that **do apply**:
+Not all enterprise-level AI controls and policies apply to Copilot CLI. The following controls **apply**:
 
 ### Copilot CLI enablement
 
@@ -42,7 +42,10 @@ Enterprise-configured custom agents are available to use with Copilot CLI.
 
 ### Content exclusion
 
-Content exclusion policies configured at the enterprise, organization, and repository levels apply to Copilot CLI. Excluded files are not used as context. For more information, see [Content Exclusion](https://docs.github.com/en/copilot/concepts/context/content-exclusion).
+Content exclusion policies configured at the enterprise, organization, and repository levels apply to Copilot CLI. Before Copilot's file tools read a file, the CLI checks the file against the exclusion rules it has available. If the CLI cannot fetch the latest rules, some file reads can proceed based on cached rules, or without exclusions if no rules are available.
+
+Even with the latest rules, these checks do not screen every file that can reach Copilot's context. When you use a Copilot agent in an IDE, GitHub Copilot CLI, or the GitHub Copilot app, content exclusion prevents the agent from accessing excluded files through Copilot tools and checks identifiable file paths in commands and scripts before running them, but might not detect indirect file access. Content exclusion is not a substitute for operating-system permissions or other access controls.
+ For more information, see [Content Exclusion](https://docs.github.com/en/copilot/concepts/context/content-exclusion).
 
 ### MCP server policies
 
@@ -62,9 +65,7 @@ Users must have an assigned GitHub Copilot seat to access Copilot CLI.
 
 ### Controls that do not apply
 
-All other controls do **not** affect Copilot CLI, notably:
-
-* **IDE-specific policies**: Policies configured for specific IDEs or editor extensions
+Policies configured for specific IDEs or editor extensions do not apply to Copilot CLI. This includes the `vscode` block in enterprise-managed settings. For supported managed settings, see [Enterprise Managed Settings](https://docs.github.com/en/copilot/reference/enterprise-administrators/enterprise-managed-settings#client-support-by-key).
 
 ## Applying guardrails so teams follow organizational policies
 

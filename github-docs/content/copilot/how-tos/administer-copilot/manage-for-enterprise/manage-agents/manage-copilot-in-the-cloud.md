@@ -4,8 +4,9 @@ Copilot in the cloud is a connected experience that lets users start and resume 
 
 The **Copilot in the cloud** policy determines:
 
-* Whether users can access the chat interface or assign work to Copilot on the GitHub website and GitHub Mobile
+* Whether users can access the chat interface or assign work to Copilot on the GitHub website
 * Whether users can start sessions in cloud sandboxes from local clients (Copilot CLI and the Copilot app)
+* Whether the **Copilot in GitHub Mobile** child policy can allow access in GitHub Mobile
 
 The feature is enabled by default for eligible members, subject to enterprise and organization policies. By default, a chat session is scoped to one organization or the user's personal repositories. If an organization requires single sign-on (SSO), users must authenticate with SSO to access session data associated with its repositories.
 
@@ -29,6 +30,13 @@ Before enabling Copilot in the cloud, you may want to review your enterprise pol
 
 ## Managing the Copilot in the cloud policy
 
+**Copilot in GitHub Mobile** is a child policy of **Copilot in the cloud**. It controls all Copilot features in the GitHub Mobile app, including starting, continuing, and viewing cloud sessions. People can use Copilot in GitHub Mobile only when both policies allow it.
+
+The mobile policy starts enabled and doesn't restore choices from the former mobile policy. To block mobile access, turn off the mobile policy. Copilot in the cloud stays available on other surfaces.
+
+When you turn off the mobile policy, sessions already open in the app can continue until they reconnect or the user reopens the app.
+
+
 
 1. In the top-right corner of GitHub Enterprise Server, click your profile picture, then click **Enterprise settings**.
 
@@ -41,6 +49,12 @@ Before enabling Copilot in the cloud, you may want to review your enterprise pol
 1. Select a global policy for Copilot in the cloud, then communicate your decision with your organizations.
 
    If you select **Enabled for selected organizations**, click **Manage organizations**, then **Select organizations**. In the "Copilot in the cloud" dialog, select the organizations to enable, then click **Save**.
+
+1. Under **Copilot in the cloud**, select a policy for **Copilot in GitHub Mobile**.
+
+   * **Let organizations decide:** Each organization owner chooses whether to allow mobile access.
+   * **Enabled everywhere:** People can use Copilot in GitHub Mobile in every organization where Copilot in the cloud is enabled. Organization owners can't disable it.
+   * **Disabled everywhere:** No one who receives a license from your enterprise can use Copilot in GitHub Mobile. Other Copilot in the cloud access is unaffected. Organization owners can't enable it.
 
 1. Ask organization owners to review **Repository access** in the selected organizations. A repository must be included for people to chat about it or delegate work there. See [Configuring repository access](/copilot/how-tos/administer-copilot/manage-for-organization/manage-copilot-in-the-cloud#disabling-the-cloud-agent-in-your-repositories).
 

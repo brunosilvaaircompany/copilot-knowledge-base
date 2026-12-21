@@ -32,7 +32,9 @@ When you create an automation, you define:
 
 You can add automations to automation groups which share context and can suggest improvements to themselves based on outcomes. Automations in a group with the same ownership share persistent storage for artifacts, such as results, decisions, and feedback. These artifacts let automations use information recorded by other group members and previous runs to evaluate outcomes and propose improvements.
 
-For instructions on creating and managing automations, see [Create Automations](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/create-automations).
+To reuse an automation in another repository, you can copy it to a repository or share it with a link.
+
+For instructions on creating, managing, and sharing automations, see [Create Automations](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/create-automations).
 
 ## Availability and permissions
 
@@ -109,6 +111,8 @@ You can choose from two kinds of tools:
 * **GitHub tools**, which let Copilot work with your repository on GitHub. For example, GitHub tools let Copilot:
 
   * Upload attachments
+  * Switch to an existing branch or create a new one, so that recurring runs can add changes to the same pull request
+  * Create artifacts on issues and pull requests, so that output is kept alongside the work it relates to
   * Hide and unhide comments and reviews
   * Add and remove reactions
   * Read discussions and their comments, and comment on discussions

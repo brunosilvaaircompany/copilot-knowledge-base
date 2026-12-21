@@ -43,6 +43,10 @@ To assign multiple alerts at once:
 
 One assignment creates one agent session and one pull request for the selected alerts. See [Fixing Alerts In Security Campaign](https://docs.github.com/en/code-security/how-tos/manage-security-alerts/remediate-alerts-at-scale/fixing-alerts-in-security-campaign).
 
+### Using agentic autofix with the GitHub API
+
+You can assign between 1 and 25 alerts to agentic autofix using the GitHub REST API. See [Code Scanning](https://docs.github.com/en/rest/code-scanning/code-scanning#send-code-scanning-alerts-to-agentic-autofix).
+
 ### What happens after you assign an alert
 
 * Copilot typically opens a pull request within a few minutes.
@@ -51,8 +55,6 @@ One assignment creates one agent session and one pull request for the selected a
 * You can also ask Copilot to iterate by mentioning it in a pull request comment.
 
 Copilot validates fixes on a best-effort basis. If it can't validate a fix, or thinks the alert might be a false positive, it says so in the pull request. Before you merge, confirm the fix actually resolves the alert. See [Reviewing Agentic Autofix Pull Requests](https://docs.github.com/en/code-security/tutorials/manage-security-alerts/reviewing-agentic-autofix-pull-requests).
-
-You can also assign an alert with the REST API. Set the alert's assignee to `github-agentic-autofix[bot]`. See [Code Scanning](https://docs.github.com/en/rest/code-scanning/code-scanning#update-a-code-scanning-alert).
 
 
 

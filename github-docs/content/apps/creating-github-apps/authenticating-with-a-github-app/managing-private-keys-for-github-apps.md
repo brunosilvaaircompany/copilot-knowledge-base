@@ -2,7 +2,13 @@
 
 ## About private keys for GitHub Apps
 
-After you create a GitHub App, you'll need to generate a private key in order to make requests to the GitHub API as the application itself. For example, you need a private key to sign a JSON Web Token (JWT) in order to request an installation access token. For more information, see [Generating A Json Web Token JWT For A GitHub App](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-json-web-token-jwt-for-a-github-app)
+
+To make requests to the GitHub API as the application itself, your app needs a JSON Web Token (JWT). In most cases, you sign the JWT with one of the app's private keys. For example, you can use a private key to sign a JWT in order to request an installation access token. For more information, see [Obtaining A Json Web Token JWT For A GitHub App](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/obtaining-a-json-web-token-jwt-for-a-github-app).
+
+A source that the app trusts may not need a private key at all. Instead, it can authenticate as the app with an OIDC token, which avoids storing the key as a secret. Currently, GitHub Actions is the only supported issuer for workload federation. **The app must be owned by an organization and "private"** (can be installed "Only on this account").
+
+ See [Workload Federation In GitHub Apps](https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/workload-federation-in-github-apps).
+
 
 You can create up to 25 private keys for an app. You should use multiple keys in order to rotate keys without downtime in the event of a key compromise. If your application has 25 or more keys, you must delete some before you can create more.
 

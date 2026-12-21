@@ -4,7 +4,9 @@ You can enable Code Quality for a single repository, or for every repository in 
 
 ## Prerequisites
 
+* The repository must belong to an organization. Personal repositories (public or private) cannot enable Code Quality.
 * An enterprise owner must have allowed Code Quality in your enterprise. See [Allow GitHub Code Quality In Enterprise](https://docs.github.com/en/code-security/how-tos/secure-at-scale/configure-enterprise-security/configure-specific-tools/allow-github-code-quality-in-enterprise).
+* To enable Code Quality on a private or internal repository, your organization must be on GitHub Team or GitHub Enterprise Cloud with active billing set up for your organization or enterprise. Public repositories owned by organizations can enable Code Quality without a paid plan or an active billing path. See [GitHub Code Quality](https://docs.github.com/en/billing/concepts/product-billing/github-code-quality).
 * GitHub Actions must be enabled because Code Quality uses actions to run each CodeQL analysis.
 * To get the full benefit of the feature, your repository should include one of the languages supported for quality analysis by CodeQL. See [Supported languages](/code-security/concepts/code-quality/code-quality#supported-languages).
 
@@ -49,6 +51,22 @@ For the available access options, and how filtering and enforcement work, see [E
 Your changes are saved automatically and begin to propagate immediately. In large organizations, it can take several minutes for the changes to apply across all repositories.
 
 If you're rolling out the feature across many teams, we recommend you pilot on a small group and tune your quality thresholds before you enable everywhere. See [Roll Out At Scale](https://docs.github.com/en/code-security/how-tos/maintain-quality-code/roll-out-at-scale).
+
+## Resolving billing blocks
+
+When you enable Code Quality on a private or internal repository, GitHub verifies that billing is set up and allows usage for your organization or enterprise. If billing blocks the request, new enablement is prevented while existing Code Quality settings on already-enabled repositories stay unchanged. When you enable Code Quality at the organization level, repositories that fail the billing check are skipped.
+
+GitHub also checks billing across all repositories, including public repositories, when you turn on **AI findings** scans in repository settings. If billing blocks AI usage, turning on **AI findings** scans is unavailable. You can still turn off **AI findings** scans on a repository where they are already enabled.
+
+If billing blocks Code Quality enablement on a private or internal repository:
+
+
+1. If your organization is on GitHub Free, upgrade to a paid plan or make the repository public. See [Upgrade Plan](https://docs.github.com/en/billing/how-tos/manage-plan-and-licenses/upgrade-plan).
+
+1. Confirm that billing and payment information are set up and active for your organization or enterprise, or ask your billing administrator to check your billing settings. See [Manage Payment Info](https://docs.github.com/en/billing/how-tos/set-up-payment/manage-payment-info).
+1. Return to the repository or organization "Code quality" settings page and enable Code Quality again.
+
+If billing blocks you from enabling AI scans or assigning findings to Copilot, resolve the billing issue and retry that action.
 
 ## Scan frequency after enablement
 

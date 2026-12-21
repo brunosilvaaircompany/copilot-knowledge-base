@@ -51,19 +51,11 @@ Enterprise teams can:
 * Be **added to organizations**, where organization administrators can grant the team additional access and permissions.
 * Receive **bypass access** on rulesets.
 
-* Be mentioned, assigned, or requested for review in **issues and pull requests**.
+* Be mentioned, assigned, or requested for review in **issues and pull requests** (mentions require special syntax, see [Basic Writing And Formatting Syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#mentioning-enterprise-teams)).
 
 
 
-
-
-To @-mention an enterprise team, or request a review from the team, use the team's slug in the format `@/ent:TEAM-SLUG`. GitHub generates the slug from the team's name and adds the `ent:` prefix, so an enterprise team named `Platform SRE` has the slug `ent:platform-sre`.
-
-To mention the team from an organization it is assigned to, such as `octo-org`, use `@octo-org/ent:platform-sre`. You can mention an enterprise team from any organization the team is assigned to.
-
-
-
-However, unlike organization teams, enterprise teams currently do **not** support:
+Unlike organization teams, enterprise teams currently do **not** support:
 
 
 

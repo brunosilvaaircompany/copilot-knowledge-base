@@ -34,4 +34,6 @@ A dedicated policy exists to enable or disable each supported feature or surface
 
 "Copilot in the cloud" refers to cloud sessions running on cloud sandboxes or GitHub Actions. Users can start cloud sessions from local clients. The columns for local clients in the table refer to local sessions in those clients.
 
+The **Copilot in the cloud** policy has a child policy, **Copilot in GitHub Mobile**, that controls Copilot features in the GitHub Mobile app. People can use Copilot in GitHub Mobile only when both policies allow it. See [Manage Copilot In The Cloud](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-agents/manage-copilot-in-the-cloud).
+
 Coverage of policies and enterprise managed settings currently varies between environments. Where users can choose between these environments, cloud sandboxes are the default. However, currently, some interfaces can only run on GitHub Actions (such as assigning an issue to Copilot or mentioning `@Copilot` in a pull request).

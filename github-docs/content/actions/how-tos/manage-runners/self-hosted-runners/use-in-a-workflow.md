@@ -21,7 +21,7 @@ If you have `repo: write` access to a repository, you can view a list of the run
 
 1. In the left sidebar, under the "Management" section, click **{% octicon "server" aria-hidden="true" aria-label="server" %} Runners**.
 
-1. Click the **Self hosted** tab at the top of the list of runners.
+1. Click the **Self-hosted runners** tab at the top of the list of runners.
 1. Review the list of available self-hosted runners for the repository. This list includes both self-hosted runners and runner scale sets created with Actions Runner Controller. For more information, see [Actions Runner Controller](https://docs.github.com/en/actions/concepts/runners/actions-runner-controller).
 1. Optionally, to copy a runner's label to use it in a workflow, click {% octicon "kebab-horizontal" aria-label="More options" %} to the right of the runner, then click **Copy label**.
 

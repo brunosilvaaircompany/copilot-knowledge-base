@@ -11,7 +11,7 @@
 > [!NOTE]
 > If you use an email address for the invitation, the invitee will only be able to accept the invitation if the email address matches with a verified email address associated with the invitee's personal account on GitHub. For more information, see [Verifying Your Email Address](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/verifying-your-email-address).
 >
-> If an invitee's personal account has been flagged, the invitee won't be able to accept any new or pending invitations to join organizations.
+> If an invitee's personal account has been flagged, the invitee won't be able to accept any new or pending invitations to join organizations. If an invitee cannot sign in to their account, they can request help from GitHub Support without signing in. See [Unable to sign in](https://support.github.com/contact/cannot_sign_in).
 
 If your organization has a paid per-user subscription, an unused license must be available before you can invite a new member to join the organization or reinstate a former organization member. For more information, see [GitHub License Users](https://docs.github.com/en/billing/reference/github-license-users).
 

@@ -51,7 +51,7 @@ jobs:
 Key details about this example:
 
 * The `fetch-depth: 2` option fetches the current commit and its parent, allowing `git show HEAD` to calculate the changes introduced by the current commit.
-* The `--allow-tool='shell(git show:*)'` option allows Copilot CLI to run `git show` commands without requesting approval. Non-interactive (`-p`) runs can't display an interactive approval prompt, so any action that isn't pre-approved is denied automatically.
+* The `--allow-tool='shell(git show:*)'` option allows Copilot CLI to run `git show` commands without requesting approval. Non-interactive (`-p`) runs can't display an interactive approval prompt.
 * The `copilot-requests: write` permission is required for the workflow to make Copilot requests.
 * The `GITHUB_TOKEN` provided by GitHub Actions handles authentication automatically. No additional secrets are needed.
 

@@ -14,6 +14,7 @@ The following features are currently unavailable on GHE.com, but may be planned 
 | Feature | Details | More information |
 | :- | :- | :- |
 | Dependency insights | Organization-level and enterprise-level dependency insights are unavailable and display no data. | [Viewing Insights For Dependencies In Your Organization](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/viewing-insights-for-dependencies-in-your-organization) |
+| GitHub Codespaces | Currently unavailable in Brazil. | [GitHub Codespaces](#github-codespaces) |
 | macOS runners for GitHub Actions | Currently unavailable. | [GitHub Hosted Runners](https://docs.github.com/en/actions/concepts/runners/github-hosted-runners) |
 | Maven and Gradle support for GitHub Packages | Currently unavailable. | [Working With The Apache Maven Registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry) |
 | GitHub Marketplace | GitHub Marketplace, as a means of searching for, purchasing, and directly installing apps and actions, is unavailable. Ecosystem apps and actions can still be discovered and installed from their source, but they may require modification to work on GHE.com. | [GitHub Actions workflows from GitHub Marketplace](#github-actions-workflows-from-github-marketplace) |
@@ -96,7 +97,7 @@ To enable GitHub Connect, you must configure your GitHub Enterprise Server insta
 
 ### GitHub Codespaces
 
-GitHub Codespaces on GHE.com is available in all GitHub Enterprise Cloud with data residency regions.
+GitHub Codespaces on GHE.com is available in all GitHub Enterprise Cloud with data residency regions except Brazil.
 
 To use GitHub Codespaces from VS Code desktop with an enterprise on GHE.com, you must configure the `Github-enterprise: Uri` and `Github > Codespaces: Auth Provider` settings. For more information, see [Using GitHub Codespaces In Visual Studio Code](https://docs.github.com/en/codespaces/developing-in-a-codespace/using-github-codespaces-in-visual-studio-code#connecting-to-an-enterprise-on-ghecom).
 
