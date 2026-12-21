@@ -1,7 +1,17 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-20 13:08 UTC  
+> Atualizado em: 2026-12-21 16:45 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
+
+---
+
+## [Code scanning webhook for completed SARIF uploads](https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/)
+
+**Data:** 2026-12-21  **Categorias:** `Release`, `Application Security`
+
+You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it…
+
+The post [Code scanning webhook for completed SARIF uploads](https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
 

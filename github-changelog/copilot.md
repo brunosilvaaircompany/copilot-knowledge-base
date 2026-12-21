@@ -1,7 +1,17 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-20 13:08 UTC  
+> Atualizado em: 2026-12-21 16:45 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
+
+---
+
+## [GPT-Ada is now in private preview for GitHub Copilot](https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/)
+
+**Data:** 2026-12-21  **Categorias:** `Release`, `Copilot`
+
+OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.
+
+The post [GPT-Ada is now in private preview for GitHub Copilot](https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
 
@@ -52,15 +62,5 @@ The post [Corrected VS Code agent counts in Copilot usage metrics](https://blog.
 You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.
 
 The post [GitHub Copilot app versions now available in the usage metrics API](https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/) appeared first on [The GitHub Blog](https://blog.github.com).
-
----
-
-## [Customize GitHub Copilot in the cloud with dotfiles](https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/)
-
-**Data:** 2026-12-17  **Categorias:** `Release`, `Copilot`
-
-You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi…
-
-The post [Customize GitHub Copilot in the cloud with dotfiles](https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
