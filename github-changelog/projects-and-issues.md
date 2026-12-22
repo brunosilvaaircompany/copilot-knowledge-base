@@ -1,26 +1,16 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-15 03:24 UTC  
+> Atualizado em: 2026-12-22 14:52 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [Issue statuses and repository boards preview improvements](https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/)
+## [Issue timeline preview on by default and draft issue status](https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/)
 
-**Data:** 2026-12-10  **Categorias:** `Improvement`, `Projects and Issues`
+**Data:** 2026-12-21  **Categorias:** `Improvement`, `Projects and Issues`
 
-Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback.
+The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda…
 
-The post [Issue statuses and repository boards preview improvements](https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/) appeared first on [The GitHub Blog](https://blog.github.com).
-
----
-
-## [Issue artifacts are now generally available](https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/)
-
-**Data:** 2026-12-10  **Categorias:** `Release`, `Projects and Issues`
-
-Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio…
-
-The post [Issue artifacts are now generally available](https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/) appeared first on [The GitHub Blog](https://blog.github.com).
+The post [Issue timeline preview on by default and draft issue status](https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---

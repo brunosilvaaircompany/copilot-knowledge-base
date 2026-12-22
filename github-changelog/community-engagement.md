@@ -1,16 +1,16 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-02 04:13 UTC  
+> Atualizado em: 2026-12-22 14:52 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
 
-## [More predictable notifications on GitHub.com](https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/)
+## [Email notification fixes on github.com](https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/)
 
-**Data:** 2026-11-24  **Categorias:** `Improvement`, `Community Engagement`
+**Data:** 2026-12-21  **Categorias:** `Improvement`, `Community Engagement`
 
-Starting December 1, 2026, we’re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of…
+We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the "Pull Request pushes" email setting.
 
-The post [More predictable notifications on GitHub.com](https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/) appeared first on [The GitHub Blog](https://blog.github.com).
+The post [Email notification fixes on github.com](https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---

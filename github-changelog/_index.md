@@ -3,5 +3,7 @@
 ## Indice
 
 - [actions](actions.md): 1 entrada
-- [application-security](application-security.md): 3 entradas
-- [copilot](copilot.md): 6 entradas
+- [application-security](application-security.md): 2 entradas
+- [community-engagement](community-engagement.md): 1 entrada
+- [copilot](copilot.md): 5 entradas
+- [projects-and-issues](projects-and-issues.md): 1 entrada
