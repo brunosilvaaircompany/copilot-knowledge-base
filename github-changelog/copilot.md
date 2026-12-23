@@ -1,6 +1,6 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-22 14:52 UTC  
+> Atualizado em: 2026-12-23 14:44 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
@@ -42,15 +42,5 @@ The post [GitHub Copilot models deprecated on December 18, 2026](https://blog.gi
 Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…
 
 The post [Gemini Helium in GitHub Copilot](https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/) appeared first on [The GitHub Blog](https://blog.github.com).
-
----
-
-## [Separate policy for Copilot in GitHub Mobile](https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/)
-
-**Data:** 2026-12-18  **Categorias:** `Improvement`, `Copilot`, `Platform Governance`
-
-You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.
-
-The post [Separate policy for Copilot in GitHub Mobile](https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
