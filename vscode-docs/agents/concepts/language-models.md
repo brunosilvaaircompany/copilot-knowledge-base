@@ -19,6 +19,8 @@ Some key characteristics of language models include:
 
 Review explanations against their sources and validate generated code. A convincing response or a detailed reasoning summary is not a substitute for checking the result.
 
+Many language models accept images alongside text as input. In {% data variables.product.prodname_copilot_short %} sessions, generating or editing images uses a separate dedicated image-generation model with its own configuration and AI credit usage. Learn how to [generate and edit images](../../chat/chat-overview.md#generate-and-edit-images).
+
 ## Tokens
 
 Models process text in units called **tokens**. A token can represent a word, part of a word, punctuation, or another piece of text. Token counts are not the same as word or character counts and vary by model.
@@ -33,9 +35,15 @@ The context window is the amount of information a model can process in a single 
 
 A larger window can accommodate more information, but doesn't automatically include your whole repository or guarantee that the model uses every detail correctly. Focused, relevant context still matters.
 
-As a conversation approaches its limit, supported harnesses compact older content into a summary to make room. Details can be compressed or omitted, so a long conversation is not a perfect record of everything the model can still use.
+As a conversation approaches its limit, supported harnesses compact older content into a summary to make room. Learn more about [how {% data variables.product.prodname_vscode_shortname %} assembles and compacts context](context.md#context-window-and-compaction).
 
-Learn more about [how {% data variables.product.prodname_vscode_shortname %} assembles context](context.md) and [context compaction](../run/sessions/manage-sessions.md#compact-conversation-context).
+## Prompt caching
+
+Some model providers can reuse an unchanged prefix from an earlier request in the same session instead of processing all those input tokens again. Prompt caching is provider and model dependent, and when it hits it can reduce both latency and input token cost.
+
+Because caching matches from the beginning of the assembled prompt, changes to earlier components reduce how much of the prefix stays reusable. Switching models, editing shared instructions, or adding and removing MCP tools mid-session can trigger a cache miss on the next turn. Choose session options and required tools up front when practical, while still prioritizing response quality and task correctness over cache hit rate.
+
+To inspect cache reuse, token counts, and request duration, use the [Cache Explorer](../agent-troubleshooting/cache-explorer.md), [Agent Debug Logs](../agent-troubleshooting/chat-debug-view.md), or [OpenTelemetry monitoring](../guides/monitoring-agents.md).
 
 ## Thinking and reasoning
 
@@ -60,9 +68,9 @@ Learn how to [configure the thinking effort level](../../agent-customization/lan
 ## Choose the right model
 
 {% action-card title="Choose models for your tasks" display="sidebar" %}
-Start with Fusion, Auto, or an individual model, then evaluate results on your code.
+Get a starting recommendation based on your task, time, and usage budget.
 
-* [Compare and choose models](../guides/choose-a-model.md)
+* [Choose a model for your task](../guides/choose-a-model.md)
 {% /action-card %}
 
 Each model balances speed, reasoning depth, context size, and cost differently. As a general guideline:
@@ -71,26 +79,19 @@ Each model balances speed, reasoning depth, context size, and cost differently. 
 * **Reasoning models** excel at complex refactoring, architectural decisions, multi-step debugging, and tasks that require analyzing trade-offs.
 * **Large context models** accommodate more source material or conversation history. The agent still needs to find and include the relevant information.
 
-{% data variables.product.prodname_vscode_shortname %} supports four approaches to choosing models, depending on how much control you want:
+You can select an individual model, let [Copilot Fusion](#copilot-fusion) or [Auto](#auto-model-selection) choose models, or define a [model router](#model-routers) with your own preferences.
 
-| Approach | Who chooses | How it runs | Best for |
-|----------|-------------|-------------|----------|
-| **[Auto](#auto-model-selection)** | {% data variables.product.prodname_copilot_short %} | Selects one model per request based on task complexity and availability. | Everyday coding without manually switching models. |
-| **[Copilot Fusion](#copilot-fusion)** | {% data variables.product.prodname_copilot_short %} | Selects one model or orchestrates multiple models (for example, drafting, reviewing, and revising) for a task. | Substantial, well-scoped tasks where extra review is worth additional time and AI credits. |
-| **[Model routers](#model-routers)** `feature(model-routers)` | Your rules | Routes requests automatically across models you specify for recurring task types. | Developers who already prefer specific models for different kinds of work. |
-| **Individual model** | You | Uses the explicit model, thinking effort, and context size you choose in the picker. | Tasks needing a specific capability, cost profile, or consistent behavior. |
-
-You can switch approaches at any time. For setup steps, see [Choose and configure language models](../../agent-customization/language-models.md#options-for-choosing-a-model). For a hands-on evaluation workflow on your own codebase, see [Compare and choose models for your coding tasks](../guides/choose-a-model.md).
+For a starting recommendation, task-specific model recommendations, and guidance on when to switch, see [Choose a model for your task](../guides/choose-a-model.md). For setup steps, see [Change and configure models](../../agent-customization/language-models.md#options-for-choosing-a-model).
 
 ### Auto model selection
 
 Auto model selection in {% data variables.product.prodname_copilot %} routes each request to a single model based on task complexity and availability. It respects your organization's [model access settings](https://docs.github.com/en/copilot/how-tos/use-ai-models/configure-access-to-ai-models) and avoids models excluded by administrator or data-residency policies.
 
-In [{% data variables.product.prodname_copilot_short %} harness sessions](../run/agent-harnesses.md#copilot), **Copilot Fusion** can replace **Auto** when dynamic Auto tiers are enabled and offered to your account. Learn how to [use auto model selection](../../agent-customization/automatic-model-selection.md#use-auto-model-selection) or read [About Copilot auto model selection](https://docs.github.com/en/copilot/concepts/auto-model-selection) in the GitHub documentation.
+In [{% data variables.product.prodname_copilot_short %} harness sessions](../run/agent-harnesses.md#copilot), **Copilot Fusion** replaces **Auto** when offered to your account. Learn how to [use auto model selection](../../agent-customization/automatic-model-selection.md#use-auto-model-selection) or read [About Copilot auto model selection](https://docs.github.com/en/copilot/concepts/models/auto-model-selection) in the {% data variables.product.prodname_github %} documentation.
 
 ### Copilot Fusion
 
-Copilot Fusion is a model orchestration system rather than an individual model. Unlike Auto, which picks one model per request, Fusion can coordinate multiple models across passes, such as drafting, critiquing, and revising, and return one final response. Because each pass processes tokens, Fusion can take longer and consume more [AI credits](#ai-credits-and-model-costs) than a single-model request.
+Copilot Fusion is a model routing and orchestration system rather than an individual model. Standard selects one model for a task. High and Max can coordinate multiple models across passes, such as drafting, critiquing, and revising, and return one final response. Each pass processes tokens, so these additional calls can take longer and consume more [AI credits](#ai-credits-and-model-costs).
 
 Learn how to [use Copilot Fusion](../../agent-customization/automatic-model-selection.md#use-copilot-fusion) or read [GitHub Copilot Fusion](https://docs.github.com/en/copilot/concepts/models/copilot-fusion) in the GitHub documentation.
 
@@ -102,13 +103,13 @@ A model router selects from routes you define for recurring work. Each route des
 
 Use a router when you already have model preferences for different tasks and want to reuse them. For example, choose a reasoning model for multi-file changes and a faster model for small edits. Routing and guidance are model-driven, not guarantees about the result or its cost.
 
-Model routers are available in {% data variables.product.prodname_vscode_shortname %} Insiders for Copilot harness sessions. Learn how to [create and use a model router](../../agent-customization/automatic-model-selection.md#use-model-routers).
+Model routers are available for {% data variables.product.prodname_copilot_short %} harness sessions on desktop and are off by default. Learn how to [create and use a model router](../../agent-customization/automatic-model-selection.md#use-model-routers).
 
 ### AI credits and model costs
 
 {% data variables.product.prodname_copilot %} plans use [AI credits](https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-individuals) to measure usage. Consumption depends on the model's rates and the tokens processed, not only the number of messages you send. Check your plan for its allowance and usage limits.
 
-Copilot Fusion can use multiple model passes for a task, such as drafting, critique, and revision. Each pass contributes to AI credit consumption, so an orchestrated workflow can take longer and use more credits than a single-model request.
+Copilot Fusion High and Max can use multiple model passes for a task, such as drafting, critique, and revision. Each pass contributes to AI credit consumption, so an orchestrated workflow can take longer and use more credits than a single-model request.
 
 Long context, reasoning, and repeated tool-and-model steps can increase usage. Prompt caching can reduce the cost of processing input reused from an earlier request. A lower-cost model isn't always cheaper for the whole task if it needs more retries or corrective work. For practical guidance, see [optimize AI credit usage](../guides/optimize-usage.md).
 

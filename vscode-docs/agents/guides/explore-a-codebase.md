@@ -20,6 +20,8 @@ Review the [security guidance for working with agents](../run/security.md) befor
 
 Start with a broad view of the project so you know where application code, shared modules, configuration, and tests live.
 
+For a large repository or monorepo, start with one component rather than requesting a repository-wide map. Follow [Work with AI in a large codebase](work-with-large-codebases.md) for a bounded investigation that follows relevant dependencies.
+
 1. Open the [{% data variables.copilot.chat_view %}](../run/chat-view.md) and start a new chat.
 1. Keep **{% data variables.product.prodname_copilot_short %}** selected as the **Session Target**, **Agent** as the role, and **Manual permissions** enabled.
 

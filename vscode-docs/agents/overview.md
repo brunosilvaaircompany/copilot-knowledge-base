@@ -84,7 +84,7 @@ For a first agent task, [use the quickstart](quickstart.md) without configuring 
 
 | Choice | Options |
 |--------|---------|
-| **Models** | Choose [models from multiple providers](../agent-customization/language-models.md) through {% data variables.product.prodname_copilot %}, or use your own [API key (BYOK)](../agent-customization/model-providers.md#bring-your-own-language-model-key) or a supported local model. For help deciding, [compare and choose models for your tasks](guides/choose-a-model.md). |
+| **Models** | Start with [Choose a model for your task](guides/choose-a-model.md) for a recommendation. Then [change or configure models](../agent-customization/language-models.md) available through {% data variables.product.prodname_copilot %}, or add your own [API key (BYOK)](../agent-customization/model-providers.md#bring-your-own-language-model-key) or a supported local model. |
 | **Agent harnesses** | Choose between {% data variables.product.prodname_copilot_short %}, {% data variables.product.prodname_anthropic_claude_short %}, or {% data variables.product.prodname_openai_codex_short %} based on its [tools and workflows](run/agent-harnesses.md#compare-agent-harnesses). |
 | **Access and billing** | Use your existing {% data variables.product.prodname_copilot %} plan, a supported provider account, or an API key. Check [requirements for your harness](run/agent-harnesses.md#requirements-and-setup). |
 | **Customization** | Tailor agents with [plugins](../agent-customization/agent-plugins.md), [project instructions](guides/customize-copilot-guide.md), and [skills](../agent-customization/agent-skills.md). Connect external tools through [Model Context Protocol (MCP) servers](../agent-customization/mcp-servers.md). |
