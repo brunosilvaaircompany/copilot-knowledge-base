@@ -1,7 +1,17 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-23 14:44 UTC  
+> Atualizado em: 2026-12-24 14:44 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
+
+---
+
+## [Secret scanning adds CrowdStrike and GoDaddy detectors](https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/)
+
+**Data:** 2026-12-23  **Categorias:** `Improvement`, `Application Security`
+
+This update expands secret scanning's detection coverage:
+
+The post [Secret scanning adds CrowdStrike and GoDaddy detectors](https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
 

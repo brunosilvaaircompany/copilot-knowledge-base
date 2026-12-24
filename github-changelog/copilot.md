@@ -1,6 +1,6 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-23 14:44 UTC  
+> Atualizado em: 2026-12-24 14:44 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
 
 ---
@@ -32,15 +32,5 @@ The post [GPT-Ada is now in private preview for GitHub Copilot](https://blog.git
 As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).
 
 The post [GitHub Copilot models deprecated on December 18, 2026](https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/) appeared first on [The GitHub Blog](https://blog.github.com).
-
----
-
-## [Gemini Helium in GitHub Copilot](https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/)
-
-**Data:** 2026-12-18  **Categorias:** `Release`, `Copilot`
-
-Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…
-
-The post [Gemini Helium in GitHub Copilot](https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
