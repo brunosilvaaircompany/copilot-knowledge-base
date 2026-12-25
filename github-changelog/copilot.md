@@ -1,7 +1,17 @@
 # GitHub Changelog
 
-> Atualizado em: 2026-12-24 14:44 UTC  
+> Atualizado em: 2026-12-25 14:37 UTC  
 > Fonte: <https://github.blog/changelog/feed/>
+
+---
+
+## [Automations cron trigger and more in Copilot for JetBrains](https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/)
+
+**Data:** 2026-12-24  **Categorias:** `Release`, `Copilot`
+
+This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y…
+
+The post [Automations cron trigger and more in Copilot for JetBrains](https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/) appeared first on [The GitHub Blog](https://blog.github.com).
 
 ---
 
